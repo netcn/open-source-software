@@ -1,0 +1,6498 @@
+{
+  "v": 2,
+  "n": 227,
+  "entries": [
+    {
+      "id": "firefox",
+      "slug": "firefox",
+      "name": "Firefox",
+      "category": "browser",
+      "license": "MPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Chrome / Edge",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "browser",
+        "浏览器",
+        "火狐"
+      ],
+      "desc": {
+        "zh": "以隐私和开放为底色的开源浏览器：跟踪保护、容器标签、丰富扩展生态，支持全平台同步。",
+        "en": "An open-source browser built on privacy and openness: tracking protection, container tabs, a rich extension ecosystem and cross-platform sync."
+      },
+      "why": {
+        "zh": "不想把浏览数据全交给一家公司，Firefox 是较成熟的开源选择：默认阻止跨站跟踪与加密挖矿、指纹防护、容器标签隔离登录态，扩展生态齐全，且由非营利组织驱动。",
+        "en": "If you'd rather not hand all your browsing data to one company, Firefox is a mature open-source choice: cross-site tracking and cryptomining blocked by default, fingerprinting protection, container tabs to isolate logins, a full extension ecosystem, and a non-profit behind it."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "libreoffice",
+      "slug": "libreoffice",
+      "name": "LibreOffice",
+      "category": "office",
+      "license": "MPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Microsoft Office / WPS",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "office suite",
+        "办公软件",
+        "Word Excel 替代"
+      ],
+      "desc": {
+        "zh": "完整的办公套件：文字处理、表格、演示、绘图与数据库，默认 ODF 开放格式，兼容 DOCX/XLSX/PPTX。",
+        "en": "A complete office suite: word processing, spreadsheets, presentations, drawing and a database, defaulting to open ODF formats with DOCX/XLSX/PPTX compatibility."
+      },
+      "why": {
+        "zh": "日常写文档、做表格、放 PPT，LibreOffice 都能独立顶替 Office：界面布局接近传统 Office 习惯，DOCX/XLSX 双向兼容够用，支持扩展与宏，个人和企业使用都零授权费。",
+        "en": "For everyday documents, spreadsheets and slides, LibreOffice can stand on its own: the layout is close to traditional Office habits, DOCX/XLSX compatibility is good enough, extensions and macros are supported, and it's free for personal and commercial use."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "appflowy",
+      "slug": "appflowy",
+      "name": "AppFlowy",
+      "category": "notes",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Notion",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "ios",
+        "android"
+      ],
+      "aliases": [
+        "notes",
+        "knowledge base",
+        "Notion 替代"
+      ],
+      "desc": {
+        "zh": "本地优先的笔记与知识库，块编辑器 + 数据库视图（表格/看板/日历），支持实时协作与 AI 助手。",
+        "en": "A local-first notes and knowledge base: block editor plus database views (table/board/calendar), with real-time collaboration and an AI assistant."
+      },
+      "why": {
+        "zh": "想要 Notion 的体验但不想把资料交给云端，AppFlowy 是较接近的选择：数据默认本地存储、界面与 Notion 高度相似、/ 快捷指令和拖拽排版都在，Flutter + Rust 开发，迭代很快。",
+        "en": "If you want the Notion experience without handing your data to the cloud, AppFlowy is the closest fit: data stays local by default, the UI closely mirrors Notion, slash commands and drag-and-drop are all there, and it's built with Flutter + Rust with fast iteration."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "gimp",
+      "slug": "gimp",
+      "name": "GIMP",
+      "category": "design",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Adobe Photoshop",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "GNU Image Manipulation Program",
+        "图像编辑器",
+        "photo editor"
+      ],
+      "desc": {
+        "zh": "跨平台的专业级图像编辑器，覆盖修图、合成、插画与图标设计，支持图层、通道、插件与脚本扩展。",
+        "en": "A cross-platform, professional-grade image editor covering retouching, compositing, illustration and icon design, with layers, channels, plugins and scripting."
+      },
+      "why": {
+        "zh": "如果你需要的是「能干活」的图像工具而不是订阅制软件，GIMP 是较接近 Photoshop 的开源选择：图层、蒙版、色彩管理、批量处理都在，社区插件生态成熟，3.2 版后界面和操作习惯也大幅现代化。",
+        "en": "If you need a real workhorse rather than subscription software, GIMP is the closest open-source match to Photoshop: layers, masks, color management and batch processing are all there, the plugin ecosystem is mature, and the 3.2 line modernized the UI and workflow."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "inkscape",
+      "slug": "inkscape",
+      "name": "Inkscape",
+      "category": "design",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Adobe Illustrator / CorelDRAW",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "vector graphics",
+        "矢量图",
+        "SVG editor"
+      ],
+      "desc": {
+        "zh": "专业的矢量图形编辑器，围绕 SVG 标准构建，适合 Logo、插画、图表与印刷排版。",
+        "en": "A professional vector graphics editor built around the SVG standard, suited to logos, illustrations, diagrams and print layout."
+      },
+      "why": {
+        "zh": "做 Logo、图标、插画这类「放大不糊」的活，Inkscape 是开源里的标杆：贝塞尔曲线、路径运算、文字沿路径、渐变网格都齐全，输出 SVG/PDF/PNG 都很干净，1.4 以后性能和稳定性明显提升。",
+        "en": "For anything that must scale cleanly—logos, icons, illustrations—Inkscape is the open-source benchmark: bezier curves, path operations, text-on-path and gradient meshes are all there, and SVG/PDF/PNG output is clean. Performance improved a lot since 1.4."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "blender",
+      "slug": "blender",
+      "name": "Blender",
+      "category": "design",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Autodesk Maya / 3ds Max / Cinema 4D",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "3D modeling",
+        "三维建模",
+        "animation"
+      ],
+      "desc": {
+        "zh": "完整的 3D 创作套件：建模、雕刻、UV、绑定、动画、模拟、渲染、合成与视频剪辑一站式覆盖。",
+        "en": "A complete 3D creation suite: modeling, sculpting, UV, rigging, animation, simulation, rendering, compositing and video editing in one place."
+      },
+      "why": {
+        "zh": "Blender 已经把「开源 3D」从能用做到好用：Cycles 渲染器、Grease Pencil 二维三维混合、节点材质、Python 扩展接口都达到生产级，影视、广告、游戏行业都有实际产出，且完全免费无订阅。",
+        "en": "Blender has taken open-source 3D from usable to genuinely good: the Cycles renderer, Grease Pencil 2D-in-3D, node materials and Python API are production-grade, with real output in film, advertising and games—and it's completely free."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "vlc",
+      "slug": "vlc",
+      "name": "VLC",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Potplayer / 各类付费播放器",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "media player",
+        "播放器",
+        "video player"
+      ],
+      "desc": {
+        "zh": "几乎什么格式都能放的开源播放器：本地视频、流媒体、光盘、音频广播通吃，内置编解码器无需额外安装。",
+        "en": "An open-source player that plays almost any format: local video, streams, discs and radio, with built-in codecs—no extra packs needed."
+      },
+      "why": {
+        "zh": "VLC 的口碑来自「装完就能放」：不挑格式、不挑来源，还能转码、串流、调字幕、录屏。十几年持续维护，全平台覆盖，是多数人手里第一个该装的播放器。",
+        "en": "VLC's reputation comes from 'install and it just plays': format-agnostic, source-agnostic, plus transcoding, streaming, subtitle tuning and screen recording. Maintained for over a decade with full platform coverage."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "handbrake",
+      "slug": "handbrake",
+      "name": "HandBrake",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "各类付费转码软件",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "video transcoder",
+        "视频转换",
+        "转码"
+      ],
+      "desc": {
+        "zh": "开源视频转码器：把几乎任何格式转成手机、电视、网页都认的 MP4/MKV，支持 H.264/H.265/AV1 与硬件加速。",
+        "en": "An open-source transcoder: convert nearly any format into MP4/MKV that phones, TVs and browsers accept, with H.264/H.265/AV1 and hardware acceleration."
+      },
+      "why": {
+        "zh": "压视频、转格式、去隔行、加字幕，HandBrake 一个工具全包：预设丰富（按设备选即可）、支持 NVENC/QSV/AMF 硬件编码提速、批量队列省心，是创作者和整理党的常客。",
+        "en": "Compression, conversion, deinterlacing and subtitles—HandBrake does it all: rich presets (pick by device), NVENC/QSV/AMF hardware encoding for speed, and batch queues. A staple for creators and media hoarders."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "obs-studio",
+      "slug": "obs-studio",
+      "name": "OBS Studio",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "各类付费录屏/直播软件",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "screen recorder",
+        "live streaming",
+        "录屏",
+        "直播"
+      ],
+      "desc": {
+        "zh": "免费的录屏与直播推流软件：多场景、多源混合、绿幕抠图、硬件编码，支持推流到各大直播平台。",
+        "en": "Free screen recording and live streaming: multi-scene, multi-source mixing, chroma key and hardware encoding, with streaming to major platforms."
+      },
+      "why": {
+        "zh": "录课、录游戏、做直播，OBS 是广泛使用：场景切换、快捷键、虚拟摄像头、插件生态都很成熟，无水印无时长限制，硬件编码几乎不占 CPU，主播和网课老师的标配。",
+        "en": "For recording lessons, gameplay or streaming, OBS is the de-facto standard: scene switching, hotkeys, virtual camera and a mature plugin ecosystem, with no watermark or time limits and hardware encoding that barely touches the CPU."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "7-zip",
+      "slug": "7-zip",
+      "name": "7-Zip",
+      "category": "system",
+      "license": "LGPL-2.1+",
+      "pricing": "open-source",
+      "replaces": "WinRAR / WinZip",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "archiver",
+        "压缩软件",
+        "zip"
+      ],
+      "desc": {
+        "zh": "高压缩比的开源文件压缩工具：7z 格式压缩率有优势，支持 AES-256 加密，兼容 ZIP/GZIP/TAR 等常见格式。",
+        "en": "A high-compression open-source archiver: the 7z format leads in ratio, with AES-256 encryption and support for ZIP/GZIP/TAR and more."
+      },
+      "why": {
+        "zh": "要压得小、解得开，7-Zip 是 Windows 上的默认答案：LZMA 压缩率比 ZIP 高 2–10%，免费无广告无捆绑，命令行版还能进脚本和批处理。",
+        "en": "For smaller archives that still open everywhere, 7-Zip is the default answer on Windows: LZMA beats ZIP by 2–10%, it's free with no ads or bundling, and the CLI version slots into scripts and batch jobs."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "virtualbox",
+      "slug": "virtualbox",
+      "name": "VirtualBox",
+      "category": "system",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "VMware Workstation / Parallels",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "virtual machine",
+        "虚拟机",
+        "VM"
+      ],
+      "desc": {
+        "zh": "通用桌面虚拟化软件：在同一台机器上同时跑多个操作系统，适合测试、学习与隔离环境。",
+        "en": "General-purpose desktop virtualization: run several operating systems side by side on one machine—ideal for testing, learning and isolated environments."
+      },
+      "why": {
+        "zh": "想试一个新系统、跑个老软件、或者把危险操作关进沙箱，VirtualBox 都够用：图形界面友好、快照回滚方便、跨平台一致，个人和企业使用都免费（扩展包为 PUEL 许可）。",
+        "en": "To try a new OS, run legacy software, or sandbox risky work, VirtualBox is enough: friendly GUI, convenient snapshots and rollback, consistent across platforms, and free for personal and enterprise use (the Extension Pack is under PUEL)."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "sharex",
+      "slug": "sharex",
+      "name": "ShareX",
+      "category": "utilities",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "各类付费截图/贴图工具",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "screenshot",
+        "screen capture",
+        "截图",
+        "录屏"
+      ],
+      "desc": {
+        "zh": "Windows 上的截图与效率全家桶：区域截图、滚动截屏、GIF 录制、标注编辑、OCR、二维码、自动上传与快捷键工作流。",
+        "en": "An all-in-one screenshot and productivity tool for Windows: region capture, scrolling capture, GIF recording, annotation, OCR, QR codes, auto-upload and hotkey workflows."
+      },
+      "why": {
+        "zh": "截图只是起点：标注、打码、OCR、上传、短链、快捷键一条龙，开发者、客服、教程作者的效率利器；十几年持续维护，完全免费无广告。",
+        "en": "Screenshots are just the start: annotate, redact, OCR, upload, shorten links and bind hotkeys in one flow—a productivity workhorse for developers, support and tutorial authors. Maintained for 18+ years, completely free."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "chrome",
+      "slug": "chrome",
+      "name": "Google Chrome",
+      "category": "browser",
+      "license": "Proprietary（免费闭源）",
+      "pricing": "free",
+      "replaces": "IE / 老版浏览器",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "browser",
+        "浏览器",
+        "谷歌浏览器"
+      ],
+      "desc": {
+        "zh": "全球用户最多的浏览器：速度快、扩展生态最大、与 Google 服务无缝协作，跨平台同步书签与密码。",
+        "en": "The world's most-used browser: fast, the largest extension ecosystem, seamless with Google services, and cross-platform sync for bookmarks and passwords."
+      },
+      "why": {
+        "zh": "网页兼容性较好、扩展较丰富，绝大多数网站默认优化。配合 Google 账号可全平台同步，适合大多数普通用户。",
+        "en": "Strong web compatibility and a rich extension ecosystem; many sites are tuned for it by default. Sync across platforms with a Google account—ideal for many users."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "edge",
+      "slug": "edge",
+      "name": "Microsoft Edge",
+      "category": "browser",
+      "license": "Proprietary（免费闭源）",
+      "pricing": "free",
+      "replaces": "IE（已退役）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "browser",
+        "浏览器",
+        "edge"
+      ],
+      "desc": {
+        "zh": "Windows 11 默认浏览器：基于 Chromium 内核，内置 PDF 阅读、效率模式与 Bing 集成，与 Windows 深度整合。",
+        "en": "The default browser on Windows 11: Chromium-based, with built-in PDF reading, efficiency mode and Bing integration, deeply integrated with Windows."
+      },
+      "why": {
+        "zh": "现代 Windows 上开箱即用、性能优化好（效率模式省内存），Chromium 内核兼容所有 Chrome 扩展。系统自带，无需额外安装。",
+        "en": "Out of the box on modern Windows with good performance (efficiency mode saves memory); Chromium core means all Chrome extensions work. Pre-installed, no extra setup."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "brave",
+      "slug": "brave",
+      "name": "Brave Browser",
+      "category": "browser",
+      "license": "MPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Chrome（隐私增强）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "browser",
+        "浏览器",
+        "隐私",
+        "privacy"
+      ],
+      "desc": {
+        "zh": "基于 Chromium 的开源隐私浏览器：默认拦截广告与跟踪器、抗指纹，支持 BAT 打赏生态。",
+        "en": "A Chromium-based open-source privacy browser: blocks ads and trackers by default, resists fingerprinting, with the BAT tips ecosystem."
+      },
+      "why": {
+        "zh": "想要 Chrome 的兼容性又不想被广告和跟踪器打扰，Brave 是较佳折中：默认拦截一切跟踪、无需装扩展、速度快。",
+        "en": "If you want Chrome compatibility without ads and trackers, Brave is a balanced compromise: blocks all tracking by default, no extensions needed, fast."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "librewolf",
+      "slug": "librewolf",
+      "name": "LibreWolf",
+      "category": "browser",
+      "license": "MPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Firefox（隐私强化版）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "browser",
+        "浏览器",
+        "隐私",
+        "firefox"
+      ],
+      "desc": {
+        "zh": "Firefox 的隐私强化版：移除遥测与 Pocket、默认强隐私设置、uBlock 内置，专为隐私而生。",
+        "en": "A privacy-hardened Firefox fork: telemetry and Pocket removed, strict privacy settings by default, uBlock Origin built in—built for privacy."
+      },
+      "why": {
+        "zh": "Firefox 用户想要更极致的隐私：LibreWolf 默认禁用所有遥测、强制 HTTPS、防指纹，且独立于 Mozilla 运营。",
+        "en": "For Firefox users wanting more extreme privacy: LibreWolf disables all telemetry by default, enforces HTTPS, resists fingerprinting, and runs independently of Mozilla."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "onlyoffice",
+      "slug": "onlyoffice",
+      "name": "OnlyOffice",
+      "category": "office",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Microsoft Office（协作场景）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "aliases": [
+        "office",
+        "办公",
+        "文档",
+        "协作"
+      ],
+      "desc": {
+        "zh": "开源办公套件：界面高度接近 MS Office，DOCX/XLSX/PPTX 兼容性好，支持实时协作与自托管。",
+        "en": "An open-source office suite: UI closely mirrors MS Office, strong DOCX/XLSX/PPTX compatibility, with real-time collaboration and self-hosting."
+      },
+      "why": {
+        "zh": "需要和 Office 用户交换文档时，OnlyOffice 的格式兼容性较好：界面几乎一致、协作编辑支持、可自建服务器团队共享。",
+        "en": "When exchanging documents with Office users, OnlyOffice has strong format compatibility: near-identical UI, collaborative editing, and self-hosted team sharing."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "pdfsam",
+      "slug": "pdfsam",
+      "name": "PDFsam Basic",
+      "category": "office",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Adobe Acrobat（基础 PDF 操作）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "pdf",
+        "拆分",
+        "合并",
+        "pdf tool"
+      ],
+      "desc": {
+        "zh": "开源 PDF 拆分合并工具：拆分、合并、旋转、提取页面、加水印，轻量够用。",
+        "en": "An open-source PDF split/merge tool: split, merge, rotate, extract pages, add watermarks—lightweight and sufficient."
+      },
+      "why": {
+        "zh": "日常只需要拆分/合并 PDF 时，不必装几百 MB 的 Acrobat：PDFsam 几 MB 搞定，界面简单直观。",
+        "en": "When you only need to split/merge PDFs daily, no need for hundreds of MB of Acrobat: PDFsam does it in a few MB with a simple, intuitive UI."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "stirling-pdf",
+      "slug": "stirling-pdf",
+      "name": "Stirling PDF",
+      "category": "office",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "在线 PDF 工具（隐私顾虑）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "aliases": [
+        "pdf",
+        "本地",
+        "privacy",
+        "pdf tool"
+      ],
+      "desc": {
+        "zh": "可自托管的本地 PDF 工具箱：合并、拆分、压缩、转换、OCR、编辑，数据不出本地。",
+        "en": "A self-hosted local PDF toolbox: merge, split, compress, convert, OCR, edit—data never leaves your machine."
+      },
+      "why": {
+        "zh": "在线 PDF 工具要上传文件（隐私风险），Stirling 全部本地处理：功能覆盖日常 90% 需求，且开源可审计。",
+        "en": "Online PDF tools require uploading files (privacy risk); Stirling processes everything locally: covers 90% of daily needs and is open-source for auditing."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "wps-office",
+      "slug": "wps-office",
+      "name": "WPS Office",
+      "category": "office",
+      "license": "Proprietary（免费版）",
+      "pricing": "freemium",
+      "replaces": "Microsoft Office（个人用户）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "office",
+        "办公",
+        "文档",
+        "金山"
+      ],
+      "desc": {
+        "zh": "国产办公套件：界面与 MS Office 高度一致、兼容 docx/xlsx/pptx，个人免费版功能全面。",
+        "en": "A Chinese office suite: UI highly consistent with MS Office, docx/xlsx/pptx compatible, comprehensive free personal version."
+      },
+      "why": {
+        "zh": "对中文用户较友好的 Office 替代：模板库丰富、云同步、移动端体验好。个人用户免费版足够日常使用。",
+        "en": "Friendly to Chinese users Office replacement: rich template library, cloud sync, good mobile experience. The free personal version suffices for daily use."
+      },
+      "freeLimit": "免费版含广告、部分高级功能（PDF 编辑、大文件）需会员；个人日常使用完全够用。"
+    },
+    {
+      "id": "collabora-office",
+      "slug": "collabora-office",
+      "name": "Collabora Office",
+      "category": "office",
+      "license": "MPL-2.0",
+      "pricing": "open-source",
+      "replaces": "LibreOffice（企业协作）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "office",
+        "办公",
+        "libreoffice",
+        "协作"
+      ],
+      "desc": {
+        "zh": "基于 LibreOffice 的办公套件：由 Collabora 维护，企业级支持，兼容 ODF 与 MS Office 格式。",
+        "en": "An office suite based on LibreOffice: maintained by Collabora, enterprise-grade support, compatible with ODF and MS Office formats."
+      },
+      "why": {
+        "zh": "LibreOffice 的企业增强版：相同核心但更稳定的发布节奏、企业支持渠道，适合需要商业支持的组织。",
+        "en": "The enterprise-enhanced LibreOffice: same core but more stable release cadence and enterprise support channels, suitable for organizations needing commercial support."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "logseq",
+      "slug": "logseq",
+      "name": "Logseq",
+      "category": "notes",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Roam Research / Workflowy",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "notes",
+        "笔记",
+        "大纲",
+        "outliner",
+        "知识管理"
+      ],
+      "desc": {
+        "zh": "开源大纲笔记与知识管理：双向链接、本地 Markdown、图谱视图，适合非线性思维。",
+        "en": "An open-source outliner and knowledge manager: backlinks, local Markdown, graph view—great for non-linear thinking."
+      },
+      "why": {
+        "zh": "喜欢大纲式思考、双链笔记的人的常用：本地 Markdown 文件、数据完全掌控、插件生态活跃，且免费。",
+        "en": "A favorite for outliner thinkers and backlink note-takers: local Markdown files, full data control, active plugin ecosystem, and free."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "joplin",
+      "slug": "joplin",
+      "name": "Joplin",
+      "category": "notes",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Evernote",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "notes",
+        "笔记",
+        "markdown",
+        "evernote"
+      ],
+      "desc": {
+        "zh": "开源笔记应用：Markdown 编辑、端到端加密同步、网页剪藏、支持多端同步。",
+        "en": "An open-source note app: Markdown editing, end-to-end encrypted sync, web clipper, multi-device sync."
+      },
+      "why": {
+        "zh": "Evernote 的较佳开源替代：免费、开源、支持加密同步（可自建或 Dropbox/OneDrive）、移动端齐全。",
+        "en": "A strong open-source Evernote replacement: free, open-source, encrypted sync (self-hosted or Dropbox/OneDrive), complete mobile support."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "trilium",
+      "slug": "trilium",
+      "name": "Trilium Notes",
+      "category": "notes",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "个人 Wiki / OneNote（自托管）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "aliases": [
+        "notes",
+        "笔记",
+        "层级",
+        "自托管"
+      ],
+      "desc": {
+        "zh": "开源层级笔记与个人知识库：树状结构、代码笔记、画布、自托管同步，极客向。",
+        "en": "An open-source hierarchical note and personal knowledge base: tree structure, code notes, canvas, self-hosted sync—geek-oriented."
+      },
+      "why": {
+        "zh": "喜欢层级结构、需要代码片段管理、想完全自托管的用户可优先考虑：功能强大、数据完全本地、可自建服务器。",
+        "en": "A common choice for hierarchy lovers, code snippet managers, and full self-hosters: powerful features, fully local data, self-buildable server."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "standard-notes",
+      "slug": "standard-notes",
+      "name": "Standard Notes",
+      "category": "notes",
+      "license": "MIT（客户端）",
+      "pricing": "freemium",
+      "replaces": "加密笔记服务",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "notes",
+        "笔记",
+        "隐私",
+        "加密"
+      ],
+      "desc": {
+        "zh": "隐私优先的开源笔记：端到端加密、极简编辑器、全平台覆盖，数据只有你能读。",
+        "en": "A privacy-first open-source note app: end-to-end encryption, minimalist editor, full platform coverage—only you can read your data."
+      },
+      "why": {
+        "zh": "把隐私做到极致：默认端到端加密、无广告、无追踪、开源可审计。适合写日记、敏感笔记的用户。",
+        "en": "Privacy taken to the extreme: end-to-end encryption by default, no ads, no tracking, open-source for auditing. Great for diaries and sensitive notes."
+      },
+      "freeLimit": "免费版：无限笔记 + 端到端加密 + 3 台设备同步；付费版解锁更多设备与扩展。"
+    },
+    {
+      "id": "obsidian",
+      "slug": "obsidian",
+      "name": "Obsidian",
+      "category": "notes",
+      "license": "Proprietary（免费闭源）",
+      "pricing": "free",
+      "replaces": "Notion / OneNote（本地优先）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "notes",
+        "笔记",
+        "知识库",
+        "markdown",
+        "双链"
+      ],
+      "desc": {
+        "zh": "本地优先的 Markdown 知识笔记：双向链接、图谱视图、插件生态庞大，数据完全本地。",
+        "en": "A local-first Markdown knowledge base: backlinks, graph view, huge plugin ecosystem, data fully local."
+      },
+      "why": {
+        "zh": "知识管理的顶流：本地 Markdown 文件、双向链接、图谱视图、上千社区插件。个人/商用都免费，仅云同步付费。",
+        "en": "The top dog of knowledge management: local Markdown files, backlinks, graph view, thousands of community plugins. Free for personal and commercial use; only cloud sync is paid."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "notion",
+      "slug": "notion",
+      "name": "Notion",
+      "category": "notes",
+      "license": "Proprietary（免费增值）",
+      "pricing": "freemium",
+      "replaces": "Confluence / 各类笔记工具",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "notes",
+        "笔记",
+        "协作",
+        "workspace",
+        "数据库"
+      ],
+      "desc": {
+        "zh": "一体化协作 workspace：笔记、数据库、项目管理、Wiki 全在一个工具里，块编辑器灵活强大。",
+        "en": "An all-in-one collaboration workspace: notes, databases, project management and wiki in one tool, with a flexible block editor."
+      },
+      "why": {
+        "zh": "个人知识管理 + 小团队协作的通用工具：免费版对个人用户完全够用，模板生态庞大，跨平台同步。",
+        "en": "The universal tool for personal knowledge management + small team collaboration: the free version is fully sufficient for individuals, with a huge template ecosystem and cross-platform sync."
+      },
+      "freeLimit": "免费版：个人无限块、5MB 文件上传、7 天版本历史、10 访客；团队协作用途受限。"
+    },
+    {
+      "id": "krita",
+      "slug": "krita",
+      "name": "Krita",
+      "category": "design",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Corel Painter / Photoshop（绘画）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "painting",
+        "绘画",
+        "插画",
+        "illustration"
+      ],
+      "desc": {
+        "zh": "专业开源数字绘画软件：笔刷引擎强大、画布稳定、支持动画帧，专为插画与概念设计而生。",
+        "en": "Professional open-source digital painting: powerful brush engine, stable canvas, animation frames—built for illustration and concept design."
+      },
+      "why": {
+        "zh": "数字绘画领域 GIMP 都比不上的专业工具：笔刷压感、对称绘图、参考图层、动画时间轴，画师社区活跃。",
+        "en": "A professional tool that even GIMP can't match for digital painting: brush pressure, symmetry drawing, reference layers, animation timeline, with an active artist community."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "photopea",
+      "slug": "photopea",
+      "name": "Photopea",
+      "category": "design",
+      "license": "Proprietary（免费在线）",
+      "pricing": "free",
+      "replaces": "Photoshop（轻量在线）",
+      "platforms": [
+        "web"
+      ],
+      "aliases": [
+        "image",
+        "图像",
+        "在线",
+        "psd",
+        "web"
+      ],
+      "desc": {
+        "zh": "免费在线图像编辑器：完整支持 PSD，界面类似 Photoshop，无需安装打开浏览器即用。",
+        "en": "A free online image editor: full PSD support, Photoshop-like UI, no installation—just open your browser."
+      },
+      "why": {
+        "zh": "临时改个 PSD、不想装软件时的救星：浏览器直接打开，支持 40+ 格式，AI 抠图/生成都在。",
+        "en": "A lifesaver for quick PSD edits without installing software: opens directly in browser, supports 40+ formats, with AI cutout/generation."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "drawio",
+      "slug": "drawio",
+      "name": "DrawIO",
+      "category": "design",
+      "license": "Apache-2.0",
+      "pricing": "open-source",
+      "replaces": "Visio / Lucidchart",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "aliases": [
+        "diagram",
+        "流程图",
+        "图表",
+        "流程图"
+      ],
+      "desc": {
+        "zh": "开源流程图与图表工具：流程图、架构图、UML、网络图，桌面版与网页版并存。",
+        "en": "An open-source diagramming tool: flowcharts, architecture diagrams, UML, network diagrams—desktop and web versions."
+      },
+      "why": {
+        "zh": "Visio 的免费替代：模板丰富、支持实时协作（网页版）、可集成 Confluence/Jira，开发者画图常见选择。",
+        "en": "The free Visio replacement: rich templates, real-time collaboration (web version), Confluence/Jira integration—the developer's choice for diagrams."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "figma",
+      "slug": "figma",
+      "name": "Figma",
+      "category": "design",
+      "license": "Proprietary（免费增值）",
+      "pricing": "freemium",
+      "replaces": "Sketch / Adobe XD",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "aliases": [
+        "ui",
+        "ux",
+        "界面设计",
+        "协作"
+      ],
+      "desc": {
+        "zh": "基于浏览器的协作界面设计工具：实时多人编辑、组件库、原型交互，设计行业标准。",
+        "en": "A browser-based collaborative UI design tool: real-time multi-user editing, component libraries, prototype interaction—the industry standard."
+      },
+      "why": {
+        "zh": "界面设计的广泛使用：浏览器即用、实时协作、组件复用。个人免费版权益够用，团队场景体验较佳。",
+        "en": "Widely used for UI design: browser-based, real-time collaboration, component reuse. The free personal tier is sufficient; team scenarios work well."
+      },
+      "freeLimit": "Starter 免费版：无限草稿、3 个 Figma 文件、基础原型；团队项目与高级功能需付费。"
+    },
+    {
+      "id": "synfig",
+      "slug": "synfig",
+      "name": "Synfig Studio",
+      "category": "design",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Adobe Animate / Toon Boom",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "animation",
+        "2d 动画",
+        "矢量动画"
+      ],
+      "desc": {
+        "zh": "开源 2D 矢量动画软件：骨骼绑定、关键帧动画、粒子系统，适合独立动画制作。",
+        "en": "An open-source 2D vector animation tool: skeletal rigging, keyframe animation, particle systems—great for independent animation."
+      },
+      "why": {
+        "zh": "想免费做 2D 动画的少数选择：矢量骨骼动画、图层系统、支持脚本扩展，社区虽小但持续维护。",
+        "en": "One of the few free options for 2D animation: vector skeletal animation, layer system, scripting support. Small but maintained community."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "canva",
+      "slug": "canva",
+      "name": "Canva",
+      "category": "design",
+      "license": "Proprietary（免费增值）",
+      "pricing": "freemium",
+      "replaces": "Adobe Express / 设计模板工具",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "design",
+        "设计",
+        "海报",
+        "模板",
+        "在线"
+      ],
+      "desc": {
+        "zh": "在线图形设计平台：海量模板、拖放操作、一键多尺寸，非设计师也能做出专业设计。",
+        "en": "An online graphic design platform: massive templates, drag-and-drop, one-click multi-size—professionals without the training."
+      },
+      "why": {
+        "zh": "不懂设计也能做海报/PPT/社媒图：模板海量、上手零门槛、协作方便。免费版对个人用户足够。",
+        "en": "Make posters/slides/social images without design skills: massive templates, zero learning curve, easy collaboration. The free version suffices for individuals."
+      },
+      "freeLimit": "免费版：拖放编辑器、12 万+ 免费模板、5GB 云存储；高级模板/素材/AI 功能需 Pro。"
+    },
+    {
+      "id": "mpv",
+      "slug": "mpv",
+      "name": "mpv",
+      "category": "media",
+      "license": "LGPL-2.1+",
+      "pricing": "open-source",
+      "replaces": "VLC（极简场景）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "player",
+        "播放器",
+        "极简",
+        "命令行"
+      ],
+      "desc": {
+        "zh": "极简主义的跨平台播放器：无图形界面依赖、命令行驱动、画质优秀、资源占用低。",
+        "en": "A minimalist cross-platform player: no GUI dependency, command-line driven, excellent quality, low resource usage."
+      },
+      "why": {
+        "zh": "追求极致画质与较低资源占用的用户可优先考虑：支持高质量缩放算法、硬件解码、脚本扩展，极客常用。",
+        "en": "A common choice for users seeking max quality and min resources: high-quality scaling algorithms, hardware decoding, scripting—geek favorite."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "kodi",
+      "slug": "kodi",
+      "name": "Kodi",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Plex / Emby（本地媒体中心）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "media center",
+        "家庭影院",
+        "htpc"
+      ],
+      "desc": {
+        "zh": "开源家庭媒体中心：管理本地影视库、播放所有格式、插件生态丰富，电视端体验极佳。",
+        "en": "An open-source home media center: manage local video libraries, play all formats, rich plugin ecosystem, excellent TV experience."
+      },
+      "why": {
+        "zh": "把旧电脑/电视盒子变成媒体中心：海报墙、自动刮削、多设备同步，本地影视爱好者的终极方案。",
+        "en": "Turn an old PC/TV box into a media center: poster wall, auto-scraping, multi-device sync—a practical solution for local media lovers."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "audacity",
+      "slug": "audacity",
+      "name": "Audacity",
+      "category": "media",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Adobe Audition（基础）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "audio",
+        "音频",
+        "录音",
+        "编辑"
+      ],
+      "desc": {
+        "zh": "开源音频编辑与录音软件：多轨编辑、降噪、效果器、格式转换，播客与录音入门常见选择。",
+        "en": "An open-source audio editor and recorder: multi-track editing, noise reduction, effects, format conversion—the entry point for podcasts and recording."
+      },
+      "why": {
+        "zh": "免费音频编辑的全能选手：录音、剪辑、降噪、变声、导出 MP3 全覆盖，插件生态成熟，教程丰富。",
+        "en": "The all-rounder of free audio editing: recording, editing, noise reduction, voice changing, MP3 export—all covered, mature plugins, rich tutorials."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "ocenaudio",
+      "slug": "ocenaudio",
+      "name": "Ocenaudio",
+      "category": "media",
+      "license": "Proprietary（免费闭源）",
+      "pricing": "free",
+      "replaces": "Audacity（轻量场景）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "audio",
+        "音频",
+        "编辑",
+        "轻量"
+      ],
+      "desc": {
+        "zh": "轻量快速的音频编辑器：实时预览效果、操作流畅、界面现代，适合快速剪辑与降噪。",
+        "en": "A lightweight, fast audio editor: real-time effect preview, smooth operation, modern UI—great for quick edits and noise reduction."
+      },
+      "why": {
+        "zh": "Audacity 的轻量替代：打开大文件快、效果实时预览、界面友好。快速处理音频的常见选择。",
+        "en": "The lightweight Audacity alternative: fast large-file opening, real-time effect preview, friendly UI. The go-to for quick audio processing."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "shotcut",
+      "slug": "shotcut",
+      "name": "Shotcut",
+      "category": "media",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Adobe Premiere（入门）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "video editor",
+        "视频剪辑",
+        "剪辑"
+      ],
+      "desc": {
+        "zh": "开源视频编辑器：时间轴剪辑、滤镜、转场、格式支持广，跨平台且持续更新。",
+        "en": "An open-source video editor: timeline editing, filters, transitions, broad format support—cross-platform and actively updated."
+      },
+      "why": {
+        "zh": "免费视频剪辑的均衡之选：界面友好、功能齐全（剪辑/调色/字幕/导出）、无需付费。",
+        "en": "The balanced choice for free video editing: friendly UI, full features (edit/color/subtitle/export), no payment needed."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "kdenlive",
+      "slug": "kdenlive",
+      "name": "Kdenlive",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Adobe Premiere（Linux 用户）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "video editor",
+        "视频剪辑",
+        "linux"
+      ],
+      "desc": {
+        "zh": "KDE 出品的开源视频编辑器：多轨时间轴、关键帧、代理剪辑、效果丰富，Linux 体验较佳。",
+        "en": "An open-source video editor by KDE: multi-track timeline, keyframes, proxy editing, rich effects—strong Linux experience."
+      },
+      "why": {
+        "zh": "Linux 用户的视频剪辑常见选择：功能完整、代理剪辑流畅、开源且 KDE 社区支持。",
+        "en": "The video editing choice for Linux users: complete features, smooth proxy editing, open-source with KDE community support."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "davinci-resolve",
+      "slug": "davinci-resolve",
+      "name": "DaVinci Resolve",
+      "category": "media",
+      "license": "Proprietary（免费增值）",
+      "pricing": "freemium",
+      "replaces": "Adobe Premiere Pro（专业入门）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "video editor",
+        "剪辑",
+        "调色",
+        "免费版"
+      ],
+      "desc": {
+        "zh": "专业级视频编辑与调色软件：好莱坞级调色、剪辑、特效、音频 post 一站式，免费版功能强大。",
+        "en": "Professional video editing and color grading: Hollywood-level color, editing, effects, audio post in one—powerful free version."
+      },
+      "why": {
+        "zh": "免费版就能做出专业级作品：调色能力业界认可、剪辑功能完整。是少数\"免费版即生产力\"的专业软件。",
+        "en": "The free version produces professional-grade work: strong color grading, complete editing. One of the few \"free = productive\" professional tools."
+      },
+      "freeLimit": "免费版：完整剪辑/调色/特效功能（部分 AI 功能与分辨率限制）；Studio 版解锁全部高级功能。"
+    },
+    {
+      "id": "vscode",
+      "slug": "vscode",
+      "name": "Visual Studio Code",
+      "category": "dev",
+      "license": "MIT（源码）",
+      "pricing": "open-source",
+      "replaces": "Sublime Text / Atom",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "editor",
+        "编辑器",
+        "代码",
+        "ide"
+      ],
+      "desc": {
+        "zh": "微软开源的代码编辑器：智能补全、调试集成、扩展生态庞大，开发者广泛使用。",
+        "en": "Microsoft's open-source code editor: intelligent completion, debug integration, huge extension ecosystem—the developer standard."
+      },
+      "why": {
+        "zh": "代码编辑器的当下主流：免费、跨平台、扩展最多、调试体验好。几乎所有编程语言都支持。",
+        "en": "The current mainstream code editor: free, cross-platform, a rich extension ecosystem, great debugging. Supports almost every language."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "git",
+      "slug": "git",
+      "name": "Git",
+      "category": "dev",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "SVN / Mercurial",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "version control",
+        "版本控制",
+        "vcs"
+      ],
+      "desc": {
+        "zh": "分布式版本控制系统：代码管理的广泛使用，支持分支、合并、分布式协作。",
+        "en": "A distributed version control system: the code management standard, supporting branching, merging, distributed collaboration."
+      },
+      "why": {
+        "zh": "现代软件开发的基石：免费、开源、分布式、生态庞大（GitHub/GitLab 都基于它）。",
+        "en": "The cornerstone of modern software development: free, open-source, distributed, huge ecosystem (GitHub/GitLab are built on it)."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "insomnia",
+      "slug": "insomnia",
+      "name": "Insomnia",
+      "category": "dev",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "Postman",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "api",
+        "调试",
+        "rest",
+        "http"
+      ],
+      "desc": {
+        "zh": "开源 API 调试工具：REST/GraphQL 请求、环境变量、代码生成，轻量替代 Postman。",
+        "en": "An open-source API debugging tool: REST/GraphQL requests, environment variables, code generation—a lightweight Postman alternative."
+      },
+      "why": {
+        "zh": "Postman 的开源轻量替代：界面简洁、启动快、支持插件，开发者日常 API 调试够用。",
+        "en": "The open-source lightweight Postman alternative: clean UI, fast startup, plugin support—sufficient for daily API debugging."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "dbeaver",
+      "slug": "dbeaver",
+      "name": "DBeaver",
+      "category": "dev",
+      "license": "Apache-2.0",
+      "pricing": "open-source",
+      "replaces": "Navicat / SQL Server Management Studio",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "database",
+        "数据库",
+        "sql",
+        "客户端"
+      ],
+      "desc": {
+        "zh": "开源通用数据库工具：支持所有主流数据库、SQL 编辑、ER 图、数据导入导出。",
+        "en": "An open-source universal database tool: supports all major databases, SQL editing, ER diagrams, data import/export."
+      },
+      "why": {
+        "zh": "一个工具连所有数据库：免费、跨平台、功能全面（查询/建模/导出），数据库管理常见选择。",
+        "en": "One tool for all databases: free, cross-platform, comprehensive (query/modeling/export)—the database management choice."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "homebrew",
+      "slug": "homebrew",
+      "name": "Homebrew",
+      "category": "dev",
+      "license": "BSD-2-Clause",
+      "pricing": "open-source",
+      "replaces": "MacPorts / 手动编译",
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "package manager",
+        "包管理",
+        "macos",
+        "linux"
+      ],
+      "desc": {
+        "zh": "macOS/Linux 的包管理器：命令行安装软件、依赖自动处理，开发者装机必备。",
+        "en": "A package manager for macOS/Linux: install software via CLI, auto-handle dependencies—a must-have for developers."
+      },
+      "why": {
+        "zh": "让 macOS 像 Linux 一样装软件：一条命令安装、自动更新、社区包丰富，开发者效率利器。",
+        "en": "Makes macOS install software like Linux: one command to install, auto-update, rich community packages—the developer efficiency tool."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "postman",
+      "slug": "postman",
+      "name": "Postman",
+      "category": "dev",
+      "license": "Proprietary（免费增值）",
+      "pricing": "freemium",
+      "replaces": "API 调试工具（付费）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "aliases": [
+        "api",
+        "调试",
+        "协作",
+        "测试"
+      ],
+      "desc": {
+        "zh": "API 开发与协作平台：请求管理、自动化测试、文档生成、团队协作，API 生态标准。",
+        "en": "An API development and collaboration platform: request management, automated testing, doc generation, team collaboration—the API ecosystem standard."
+      },
+      "why": {
+        "zh": "API 调试的业界标准：功能较全、协作较好、文档自动生成。个人免费版够用，团队场景必备。",
+        "en": "The industry standard for API debugging: comprehensive features, strong collaboration, auto-generated docs. Free personal tier suffices; essential for teams."
+      },
+      "freeLimit": "免费版：无限请求历史、3 个环境、基础协作；团队/高级功能需付费。"
+    },
+    {
+      "id": "bleachbit",
+      "slug": "bleachbit",
+      "name": "BleachBit",
+      "category": "system",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "CCleaner",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "aliases": [
+        "cleanup",
+        "清理",
+        "磁盘清理",
+        "隐私"
+      ],
+      "desc": {
+        "zh": "开源系统清理工具：释放磁盘空间、清除隐私痕迹、安全删除，CCleaner 的开源替代。",
+        "en": "An open-source system cleaner: free disk space, clear privacy traces, secure deletion—the open-source CCleaner alternative."
+      },
+      "why": {
+        "zh": "CCleaner 的开源替代：无广告、无捆绑、隐私友好，支持上千种应用清理规则。",
+        "en": "The open-source CCleaner alternative: no ads, no bundling, privacy-friendly, with cleanup rules for thousands of apps."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "fancontrol",
+      "slug": "fancontrol",
+      "name": "FanControl",
+      "category": "system",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "主板 BIOS 风扇设置",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "fan",
+        "风扇",
+        "温控",
+        "散热"
+      ],
+      "desc": {
+        "zh": "开源风扇控制软件：自定义风扇曲线、温度监控、多传感器支持，让散热更智能。",
+        "en": "An open-source fan control tool: custom fan curves, temperature monitoring, multi-sensor support—smarter cooling."
+      },
+      "why": {
+        "zh": "BIOS 风扇设置的现代替代：可视化曲线、按温度调速、静音与散热平衡，玩家与办公族都受益。",
+        "en": "A modern replacement for BIOS fan settings: visual curves, temperature-based speed, silent-vs-cooling balance—benefits gamers and office users alike."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "wiztree",
+      "slug": "wiztree",
+      "name": "WizTree",
+      "category": "system",
+      "license": "Proprietary（个人免费）",
+      "pricing": "freemium",
+      "replaces": "WinDirStat / TreeSize",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "disk",
+        "磁盘",
+        "空间分析",
+        "大文件"
+      ],
+      "desc": {
+        "zh": "极速磁盘空间分析：直读 NTFS MFT，秒级扫描 TB 级硬盘，可视化树状图定位大文件。",
+        "en": "Ultra-fast disk space analysis: reads NTFS MFT directly, scans TB-level drives in seconds, visual treemap to locate large files."
+      },
+      "why": {
+        "zh": "比 WinDirStat 快 46 倍的磁盘分析：MFT 直读、准确处理硬链接、现支持三大平台。找大文件必备。",
+        "en": "46x faster than WinDirStat: MFT direct read, accurate hard-link handling, now on all three platforms. Essential for finding large files."
+      },
+      "freeLimit": "个人使用免费（含捐赠提示）；商业使用需购买支持者许可。"
+    },
+    {
+      "id": "everything",
+      "slug": "everything",
+      "name": "Everything",
+      "category": "system",
+      "license": "Proprietary（免费软件）",
+      "pricing": "free",
+      "replaces": "Windows 自带搜索",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "search",
+        "搜索",
+        "文件搜索",
+        "fast"
+      ],
+      "desc": {
+        "zh": "极速文件搜索工具：秒级索引百万文件、实时响应、支持正则与布尔搜索。",
+        "en": "An ultra-fast file search tool: indexes millions of files in seconds, real-time response, supports regex and boolean search."
+      },
+      "why": {
+        "zh": "Windows 文件搜索的终极方案：比系统搜索快数百倍、资源占用极低、免费无广告。装机必备。",
+        "en": "A practical Windows file search: hundreds of times faster than system search, minimal resource usage, free with no ads. A must-install."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "treesize-free",
+      "slug": "treesize-free",
+      "name": "TreeSize Free",
+      "category": "system",
+      "license": "Proprietary（个人免费）",
+      "pricing": "freemium",
+      "replaces": "WinDirStat（Windows）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "disk",
+        "磁盘",
+        "空间",
+        "分析"
+      ],
+      "desc": {
+        "zh": "磁盘空间分析工具：树状视图显示文件夹大小、快速定位占用大户，Windows 专属。",
+        "en": "A disk space analyzer: tree view of folder sizes, quickly locate space hogs, Windows-only."
+      },
+      "why": {
+        "zh": "Windows 上直观的磁盘分析：资源管理器集成、右键扫描、大文件高亮。免费版个人够用。",
+        "en": "Intuitive disk analysis on Windows: Explorer integration, right-click scan, large-file highlighting. Free version suffices for personal use."
+      },
+      "freeLimit": "个人免费（含广告）；商业使用需付费许可。"
+    },
+    {
+      "id": "cdburnerxp",
+      "slug": "cdburnerxp",
+      "name": "CDBurnerXP",
+      "category": "system",
+      "license": "Proprietary（免费闭源）",
+      "pricing": "free",
+      "replaces": "Nero（基础刻录）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "burn",
+        "刻录",
+        "光盘",
+        "cd"
+      ],
+      "desc": {
+        "zh": "免费光盘刻录工具：CD/DVD/Blu-ray 刻录、ISO 制作、音频提取，替代付费 Nero。",
+        "en": "A free disc burning tool: CD/DVD/Blu-ray burning, ISO creation, audio extraction—the free Nero replacement."
+      },
+      "why": {
+        "zh": "还需要刻录光盘时的免费方案：界面简单、功能完整、无广告无捆绑。",
+        "en": "The free solution when disc burning is still needed: simple UI, complete features, no ads or bundling."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "qbittorrent",
+      "slug": "qbittorrent",
+      "name": "qBittorrent",
+      "category": "network",
+      "license": "GPL-2.0+",
+      "pricing": "open-source",
+      "replaces": "uTorrent / BitTorrent",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "torrent",
+        "下载",
+        "bt",
+        "p2p"
+      ],
+      "desc": {
+        "zh": "开源 BT 下载客户端：无广告、内置搜索、IP 过滤、远程访问，uTorrent 的较佳替代。",
+        "en": "An open-source BT client: no ads, built-in search, IP filtering, remote access—a strong uTorrent replacement."
+      },
+      "why": {
+        "zh": "uTorrent 广告满屏年代的救星：免费开源无广告、轻量高效、功能完整（序列下载/队列/带宽控制）。",
+        "en": "A savior from the ad-filled uTorrent era: free, open-source, ad-free, lightweight and efficient, complete features (sequential download/queue/bandwidth control)."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "thunderbird",
+      "slug": "thunderbird",
+      "name": "Thunderbird",
+      "category": "network",
+      "license": "MPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Outlook / 网页邮箱",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "email",
+        "邮件",
+        "客户端"
+      ],
+      "desc": {
+        "zh": "开源邮件客户端：多账户管理、过滤、加密、日历集成，Mozilla 出品，隐私友好。",
+        "en": "An open-source email client: multi-account management, filtering, encryption, calendar integration—by Mozilla, privacy-friendly."
+      },
+      "why": {
+        "zh": "邮件客户端的开源标杆：免费、无广告、支持 GPG 加密、扩展丰富，比网页邮箱高效得多。",
+        "en": "The open-source benchmark for email clients: free, ad-free, GPG encryption support, rich extensions—far more efficient than webmail."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "rustdesk",
+      "slug": "rustdesk",
+      "name": "RustDesk",
+      "category": "network",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "TeamViewer / AnyDesk",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "remote desktop",
+        "远程桌面",
+        "远程"
+      ],
+      "desc": {
+        "zh": "开源远程桌面软件：自建中继服务器、端到端加密、跨平台，TeamViewer 的开源替代。",
+        "en": "An open-source remote desktop tool: self-hosted relay server, end-to-end encryption, cross-platform—the open-source TeamViewer alternative."
+      },
+      "why": {
+        "zh": "TeamViewer 商业化的开源反制：免费、可自建服务器（数据不出内网）、性能优秀、全平台覆盖。",
+        "en": "The open-source counter to TeamViewer's commercialization: free, self-buildable server (data stays on your network), excellent performance, full platform coverage."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "syncthing",
+      "slug": "syncthing",
+      "name": "Syncthing",
+      "category": "network",
+      "license": "MPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Dropbox / iCloud Drive",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "sync",
+        "同步",
+        "文件同步",
+        "p2p"
+      ],
+      "desc": {
+        "zh": "开源点对点文件同步：无需云端、设备直连、端到端加密，Dropbox 的去云端替代。",
+        "en": "An open-source peer-to-peer file sync: no cloud, direct device connection, end-to-end encryption—the cloud-free Dropbox alternative."
+      },
+      "why": {
+        "zh": "不想把文件交给云服务商的选择：设备间直接同步、数据不出本地、免费无限空间（取决于硬盘）。",
+        "en": "The choice for not handing files to cloud providers: direct device sync, data stays local, free unlimited space (depends on your disk)."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "wireguard",
+      "slug": "wireguard",
+      "name": "WireGuard",
+      "category": "network",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "OpenVPN / IPSec",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "vpn",
+        "隧道",
+        "安全",
+        "网络"
+      ],
+      "desc": {
+        "zh": "极简开源 VPN 协议：代码量少、速度快、加密强，现代 VPN 的广泛使用。",
+        "en": "A minimal open-source VPN protocol: small codebase, fast, strong encryption—the widely used option for modern VPNs."
+      },
+      "why": {
+        "zh": "VPN 协议的现代标杆：比 OpenVPN 快数倍、配置简单、安全审计充分。自建 VPN 的常见选择。",
+        "en": "The modern benchmark for VPN protocols: several times faster than OpenVPN, simple config, thoroughly audited. The choice for self-built VPNs."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "telegram",
+      "slug": "telegram",
+      "name": "Telegram",
+      "category": "network",
+      "license": "GPL-2.0（客户端）",
+      "pricing": "open-source",
+      "replaces": "WhatsApp / Signal（功能更多）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "messenger",
+        "即时通讯",
+        "聊天",
+        "im"
+      ],
+      "desc": {
+        "zh": "云端即时通讯：客户端开源、云端同步、大文件传输、频道与机器人生态，免费无广告。",
+        "en": "Cloud-based instant messaging: open-source clients, cloud sync, large file transfer, channel and bot ecosystem—free with no ads."
+      },
+      "why": {
+        "zh": "功能较全面的免费 IM：超大群、频道广播、机器人、文件传输无限制。客户端开源可审计（服务端闭源）。",
+        "en": "The feature-rich free IM: huge groups, channel broadcasting, bots, unlimited file transfer. Open-source clients for auditing (server is proprietary)."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "whatsapp",
+      "slug": "whatsapp",
+      "name": "WhatsApp",
+      "category": "network",
+      "license": "Proprietary（免费闭源）",
+      "pricing": "free",
+      "replaces": "短信 / SMS",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "messenger",
+        "即时通讯",
+        "聊天",
+        "im"
+      ],
+      "desc": {
+        "zh": "全球用户最多的即时通讯：端到端加密、免费消息通话、跨平台，Meta 旗下。",
+        "en": "The world's most-used instant messenger: end-to-end encryption, free messaging and calls, cross-platform—owned by Meta."
+      },
+      "why": {
+        "zh": "全球 30 亿用户的通讯标准：端到端加密、免费、跨平台。海外联系与跨国沟通的必备。",
+        "en": "The communication standard for 3 billion users worldwide: end-to-end encryption, free, cross-platform. Essential for international contact."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "teamviewer",
+      "slug": "teamviewer",
+      "name": "TeamViewer",
+      "category": "network",
+      "license": "Proprietary（免费增值）",
+      "pricing": "freemium",
+      "replaces": "付费远程桌面软件",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "remote desktop",
+        "远程桌面",
+        "远程支持"
+      ],
+      "desc": {
+        "zh": "老牌远程桌面软件：全平台覆盖、开箱即用、无需配置，个人免费版功能完整。",
+        "en": "A veteran remote desktop tool: full platform coverage, out-of-the-box, no configuration needed—the free personal version is complete."
+      },
+      "why": {
+        "zh": "远程桌面的开箱即用标杆：无需技术配置、全平台支持、连接稳定。个人用户免费版够用。",
+        "en": "The out-of-the-box benchmark for remote desktop: no technical config, full platform support, stable connections. Free personal version suffices."
+      },
+      "freeLimit": "个人免费版：设备间连接、文件传输、远程打印；商业使用需购买许可。"
+    },
+    {
+      "id": "bitwarden",
+      "slug": "bitwarden",
+      "name": "Bitwarden",
+      "category": "security",
+      "license": "GPL-3.0（客户端）",
+      "pricing": "open-source",
+      "replaces": "1Password / LastPass",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "password",
+        "密码",
+        "密码管理",
+        "vault"
+      ],
+      "desc": {
+        "zh": "开源密码管理器：端到端加密、全平台同步、自托管选项，1Password 的开源替代。",
+        "en": "An open-source password manager: end-to-end encryption, cross-platform sync, self-hosting option—the open-source 1Password alternative."
+      },
+      "why": {
+        "zh": "密码管理的开源标杆：免费、开源可审计、全平台覆盖、支持自托管。个人免费版功能已很完整。",
+        "en": "The open-source benchmark for password managers: free, auditable, full platform coverage, self-hosting. The free personal version is already complete."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "keepassxc",
+      "slug": "keepassxc",
+      "name": "KeePassXC",
+      "category": "security",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "KeePass（跨平台增强）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "password",
+        "密码",
+        "本地",
+        "离线"
+      ],
+      "desc": {
+        "zh": "纯本地密码管理器：数据完全本地、无云同步、开源免费，密码主权在用户手中。",
+        "en": "A purely local password manager: data fully local, no cloud sync, open-source and free—password sovereignty in the user's hands."
+      },
+      "why": {
+        "zh": "不想把密码交给任何云服务的用户可优先考虑：数据默认保存在本地、无账号、离线可用、加密强。",
+        "en": "A common choice for users who won't hand passwords to any cloud: local data by default, no account, offline-usable, strong encryption."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "veracrypt",
+      "slug": "veracrypt",
+      "name": "VeraCrypt",
+      "category": "security",
+      "license": "混合许可（CPAL + TrueCrypt）",
+      "pricing": "open-source",
+      "replaces": "TrueCrypt / BitLocker（开源）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "encryption",
+        "加密",
+        "磁盘加密",
+        "隐私"
+      ],
+      "desc": {
+        "zh": "开源磁盘加密工具：创建加密容器、全盘加密、隐藏卷，TrueCrypt 的官方继任者。",
+        "en": "An open-source disk encryption tool: create encrypted containers, full-disk encryption, hidden volumes—the official TrueCrypt successor."
+      },
+      "why": {
+        "zh": "磁盘加密的开源标准：算法强（AES/Twofish/Sevenfish）、隐藏卷 plausible deniability、跨平台。",
+        "en": "The open-source standard for disk encryption: strong algorithms (AES/Twofish/Sevenfish), hidden volumes for plausible deniability, cross-platform."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "ublock-origin",
+      "slug": "ublock-origin",
+      "name": "uBlock Origin",
+      "category": "security",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Adblock Plus / AdGuard",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "adblock",
+        "广告拦截",
+        "扩展",
+        "privacy"
+      ],
+      "desc": {
+        "zh": "开源广告拦截扩展：高效低内存、可自定义规则、支持所有主流浏览器。",
+        "en": "An open-source ad-blocking extension: efficient with low memory, customizable rules, supports all major browsers."
+      },
+      "why": {
+        "zh": "广告拦截的效率标杆：比同类拦截扩展省内存数倍、拦截率高、开源可审计。装机必装扩展。",
+        "en": "The efficiency benchmark for ad blocking: uses several times less memory than similar extensions, high block rate, open-source for auditing. A must-install extension."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "proton-pass",
+      "slug": "proton-pass",
+      "name": "Proton Pass",
+      "category": "security",
+      "license": "Proprietary（免费增值）",
+      "pricing": "freemium",
+      "replaces": "密码管理器（隐私增强）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "password",
+        "密码",
+        "隐私",
+        "加密"
+      ],
+      "desc": {
+        "zh": "隐私优先的密码管理器：端到端加密、零知识架构、邮箱别名，Proton 出品。",
+        "en": "A privacy-first password manager: end-to-end encryption, zero-knowledge architecture, email aliases—by Proton."
+      },
+      "why": {
+        "zh": "把隐私做到极致的密码管理：零知识加密、瑞士司法管辖、免费版就够用。Proton 生态用户可优先考虑。",
+        "en": "Privacy taken to the extreme for password management: zero-knowledge encryption, Swiss jurisdiction, free version suffices. The choice for Proton ecosystem users."
+      },
+      "freeLimit": "免费版：无限密码、1 个邮箱别名；付费版解锁无限别名与高级功能。"
+    },
+    {
+      "id": "malwarebytes-free",
+      "slug": "malwarebytes-free",
+      "name": "Malwarebytes",
+      "category": "security",
+      "license": "Proprietary（免费增值）",
+      "pricing": "freemium",
+      "replaces": "付费杀毒软件（基础扫描）",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "antimalware",
+        "恶意软件",
+        "杀毒",
+        "security"
+      ],
+      "desc": {
+        "zh": "恶意软件清除工具：深度扫描、顽固木马清除、与杀毒软件互补。",
+        "en": "A malware removal tool: deep scanning, stubborn trojan removal, complements antivirus software."
+      },
+      "why": {
+        "zh": "杀毒软件之外的第二道防线：免费版手动扫描够用，清除顽固恶意软件能力强。",
+        "en": "A second line of defense beyond antivirus: the free manual scan suffices, with strong stubborn malware removal."
+      },
+      "freeLimit": "免费版：手动扫描与清除（无实时保护）；付费版解锁实时防护。"
+    },
+    {
+      "id": "ditto",
+      "slug": "ditto",
+      "name": "Ditto",
+      "category": "utilities",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "系统剪贴板（增强）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "clipboard",
+        "剪贴板",
+        "clipboard manager"
+      ],
+      "desc": {
+        "zh": "开源剪贴板增强工具：剪贴板历史、搜索、粘贴格式转换、网络同步。",
+        "en": "An open-source clipboard enhancer: clipboard history, search, paste format conversion, network sync."
+      },
+      "why": {
+        "zh": "Windows 剪贴板的终极增强：无限历史、快捷键搜索、条目置顶。复制粘贴效率翻倍。",
+        "en": "A practical Windows clipboard enhancer: unlimited history, hotkey search, pinned items. Doubles copy-paste efficiency."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "copyq",
+      "slug": "copyq",
+      "name": "CopyQ",
+      "category": "utilities",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Ditto（跨平台）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "clipboard",
+        "剪贴板",
+        "跨平台"
+      ],
+      "desc": {
+        "zh": "跨平台剪贴板管理器：历史记录、标签、脚本扩展、编辑器集成。",
+        "en": "A cross-platform clipboard manager: history, tags, scripting, editor integration."
+      },
+      "why": {
+        "zh": "需要跨平台剪贴板管理时的选择：功能与 Ditto 相当但支持三大系统，脚本能力强大。",
+        "en": "The choice when you need cross-platform clipboard management: features comparable to Ditto but on all three systems, with powerful scripting."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "flameshot",
+      "slug": "flameshot",
+      "name": "Flameshot",
+      "category": "utilities",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "系统截图（增强）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "screenshot",
+        "截图",
+        "标注",
+        "linux"
+      ],
+      "desc": {
+        "zh": "开源截图标注工具：区域截图、箭头/文字/模糊标注、快速上传，Linux 用户体验极佳。",
+        "en": "An open-source screenshot annotation tool: region capture, arrows/text/blur annotation, quick upload—excellent Linux experience."
+      },
+      "why": {
+        "zh": "截图即标注：截完直接画箭头、加文字、打码，一键上传。Linux 用户的截图标配。",
+        "en": "Screenshot then annotate: draw arrows, add text, redact right after capture, one-click upload. The Linux user's screenshot standard."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "translucenttb",
+      "slug": "translucenttb",
+      "name": "TranslucentTB",
+      "category": "utilities",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "任务栏美化（付费工具）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "taskbar",
+        "任务栏",
+        "透明",
+        "美化"
+      ],
+      "desc": {
+        "zh": "开源任务栏美化工具：透明、模糊、动态效果，让 Windows 任务栏更清爽。",
+        "en": "An open-source taskbar beautifier: transparent, blur, dynamic effects—makes the Windows taskbar cleaner."
+      },
+      "why": {
+        "zh": "Windows 任务栏透明化的免费方案：开源、轻量、效果自然。微软商店即可安装。",
+        "en": "The free solution for Windows taskbar transparency: open-source, lightweight, natural effects. Available on Microsoft Store."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "powertoys",
+      "slug": "powertoys",
+      "name": "Microsoft PowerToys",
+      "category": "utilities",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "系统功能增强（第三方）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "utilities",
+        "系统增强",
+        "微软",
+        "效率"
+      ],
+      "desc": {
+        "zh": "微软官方系统增强工具集：FancyZones 窗口布局、ColorPicker、批量重命名等 20+ 实用工具。",
+        "en": "Microsoft's official system enhancement suite: FancyZones window layout, ColorPicker, batch rename and 20+ practical tools."
+      },
+      "why": {
+        "zh": "微软官方出品、开源免费：窗口管理、取色、批量重命名、快捷键重映射，Windows 效率提升全家桶。",
+        "en": "Official from Microsoft, open-source and free: window management, color picker, batch rename, key remapping—the Windows efficiency all-in-one."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "openttd",
+      "slug": "openttd",
+      "name": "OpenTTD",
+      "category": "game",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Transport Fever（开源）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "game",
+        "游戏",
+        "模拟",
+        "策略"
+      ],
+      "desc": {
+        "zh": "开源运输模拟经营游戏：建设交通网络、管理运输公司，深度策略玩法。",
+        "en": "An open-source transport simulation game: build transport networks, manage companies, deep strategic gameplay."
+      },
+      "why": {
+        "zh": "经典运输模拟的开源延续：免费、跨平台、模组丰富、持续更新 20 年。策略游戏爱好者必备。",
+        "en": "The open-source continuation of a classic transport sim: free, cross-platform, rich mods, updated for 20 years. A must for strategy fans."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "supertuxkart",
+      "slug": "supertuxkart",
+      "name": "SuperTuxKart",
+      "category": "game",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Mario Kart（开源）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "game",
+        "游戏",
+        "赛车",
+        "竞速"
+      ],
+      "desc": {
+        "zh": "开源卡丁车竞速游戏：多赛道、多角色、道具系统，轻松休闲的竞速体验。",
+        "en": "An open-source kart racing game: multiple tracks, characters, item system—casual and fun racing."
+      },
+      "why": {
+        "zh": "免费开源的马里奥赛车替代：轻松上手、支持本地/在线多人、全平台。家庭娱乐好选择。",
+        "en": "The free open-source Mario Kart replacement: easy to pick up, local/online multiplayer, all platforms. Great family entertainment."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "minetest",
+      "slug": "minetest",
+      "name": "Minetest",
+      "category": "game",
+      "license": "LGPL-2.1+",
+      "pricing": "open-source",
+      "replaces": "Minecraft（开源轻量）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "game",
+        "游戏",
+        "沙盒",
+        "voxel",
+        "minecraft"
+      ],
+      "desc": {
+        "zh": "开源体素沙盒游戏引擎：挖矿、建造、生存，轻量级、模组生态丰富、可自建服务器。",
+        "en": "An open-source voxel sandbox engine: mining, building, survival—lightweight, rich mod ecosystem, self-hostable servers."
+      },
+      "why": {
+        "zh": "Minecraft 的开源轻量替代：配置要求低、模组自由、多人服务器免费自建。低配电脑也能玩。",
+        "en": "The open-source lightweight Minecraft alternative: low system requirements, free mods, free self-hosted multiplayer. Runs on low-spec PCs."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "dolphin",
+      "slug": "dolphin",
+      "name": "Dolphin",
+      "category": "game",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "GameCube/Wii 实机",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "emulator",
+        "模拟器",
+        "gamecube",
+        "wii"
+      ],
+      "desc": {
+        "zh": "开源 GameCube/Wii 模拟器：在 PC/手机上运行经典主机游戏，支持高清补丁与金手指。",
+        "en": "An open-source GameCube/Wii emulator: run classic console games on PC/phone, with HD patches and cheats."
+      },
+      "why": {
+        "zh": "重温经典主机游戏的较佳方式：免费、开源、性能优化好、支持手柄。怀旧玩家必备。",
+        "en": "A practical way to revisit classic console games: free, open-source, well-optimized, controller support. A must for retro gamers."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "anki",
+      "slug": "anki",
+      "name": "Anki",
+      "category": "edu",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "纸质记忆卡 / Quizlet（付费）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "flashcard",
+        "记忆卡",
+        "学习",
+        "记忆"
+      ],
+      "desc": {
+        "zh": "开源间隔重复记忆软件：科学记忆算法、卡片模板、多平台同步，备考与语言学习利器。",
+        "en": "An open-source spaced repetition tool: scientific memory algorithm, card templates, cross-platform sync—great for exams and language learning."
+      },
+      "why": {
+        "zh": "记忆效率的科学方案：间隔重复算法经过验证、免费开源、插件生态丰富。医学生与语言学习者的标配。",
+        "en": "The scientific approach to memory: proven spaced repetition algorithm, free and open-source, rich plugin ecosystem. A staple for med students and language learners."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "geogebra",
+      "slug": "geogebra",
+      "name": "GeoGebra",
+      "category": "edu",
+      "license": "GPL-3.0（部分商业）",
+      "pricing": "freemium",
+      "replaces": "几何画板 / 数学软件（付费）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "math",
+        "数学",
+        "几何",
+        "教育"
+      ],
+      "desc": {
+        "zh": "动态数学软件：几何、代数、微积分、统计一体化，数学教学与学习的全能工具。",
+        "en": "Dynamic mathematics software: geometry, algebra, calculus and statistics in one—an all-rounder for math teaching and learning."
+      },
+      "why": {
+        "zh": "数学教育的免费标杆：动态几何、函数绘图、3D 可视图，老师备课与学生自学都好用。",
+        "en": "The free benchmark for math education: dynamic geometry, function plotting, 3D visualization—great for teacher prep and student self-study."
+      },
+      "freeLimit": "免费版：完整几何/代数/3D 功能；部分高级功能与商用需授权。"
+    },
+    {
+      "id": "freecad",
+      "slug": "freecad",
+      "name": "FreeCAD",
+      "category": "edu",
+      "license": "LGPL-2.1+",
+      "pricing": "open-source",
+      "replaces": "SolidWorks / Fusion 360（开源）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "cad",
+        "建模",
+        "工程",
+        "3d"
+      ],
+      "desc": {
+        "zh": "开源参数化 3D CAD 建模器：零件设计、装配、工程图，工程师与 makers 的免费 CAD。",
+        "en": "An open-source parametric 3D CAD modeler: part design, assembly, engineering drawings—the free CAD for engineers and makers."
+      },
+      "why": {
+        "zh": "开源 CAD 的成熟选择：参数化建模、工程图输出、Python 脚本扩展。学习与轻工业设计的免费方案。",
+        "en": "The mature open-source CAD choice: parametric modeling, engineering drawing output, Python scripting. The free option for learning and light industrial design."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "kalzium",
+      "slug": "kalzium",
+      "name": "Kalzium",
+      "category": "edu",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "化学软件（付费）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "chemistry",
+        "化学",
+        "元素周期表",
+        "教育"
+      ],
+      "desc": {
+        "zh": "开源化学工具：元素周期表、分子结构、化学计算，KDE 出品的化学学习助手。",
+        "en": "An open-source chemistry tool: periodic table, molecular structures, chemistry calculations—the KDE chemistry learning assistant."
+      },
+      "why": {
+        "zh": "化学学习的免费助手：交互式周期表、分子 3D 展示、计算工具。化学师生必备。",
+        "en": "The free chemistry learning assistant: interactive periodic table, 3D molecular display, calculation tools. Essential for chemistry students and teachers."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "localsend",
+      "slug": "localsend",
+      "name": "LocalSend",
+      "category": "network",
+      "license": "MPL-2.0",
+      "pricing": "open-source",
+      "replaces": "AirDrop / 微信文件传输",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "transfer",
+        "传输",
+        "局域网",
+        "airdrop"
+      ],
+      "desc": {
+        "zh": "开源局域网文件传输：设备间直接传输文件，无需互联网、无大小限制、跨平台。",
+        "en": "An open-source LAN file transfer: direct device-to-device file transfer, no internet needed, no size limits, cross-platform."
+      },
+      "why": {
+        "zh": "AirDrop 的跨平台开源替代：局域网直连、速度快、无大小限制、全平台覆盖。传文件不再依赖微信。",
+        "en": "The cross-platform open-source AirDrop alternative: LAN direct connection, fast, no size limits, full platform coverage. File transfer without relying on messaging apps."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "vscodium",
+      "slug": "vscodium",
+      "name": "VSCodium",
+      "category": "dev",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "VS Code（微软版）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "editor",
+        "编辑器",
+        "vscode",
+        "开源"
+      ],
+      "desc": {
+        "zh": "VS Code 的纯开源构建：移除微软遥测与品牌限制，MIT 许可，编辑体验与 VS Code 一致。",
+        "en": "A pure open-source build of VS Code: Microsoft telemetry and branding removed, MIT licensed, identical editing experience."
+      },
+      "why": {
+        "zh": "想要 VS Code 的体验但不想被遥测打扰：VSCodium 从构建阶段移除数据收集，用 Open VSX 扩展市场，真正自由。",
+        "en": "Want the VS Code experience without telemetry? VSCodium removes data collection at build time and uses the Open VSX registry—truly free."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "hoppscotch",
+      "slug": "hoppscotch",
+      "name": "Hoppscotch",
+      "category": "dev",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "Postman / Insomnia",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "aliases": [
+        "api",
+        "调试",
+        "rest",
+        "开源",
+        "postman"
+      ],
+      "desc": {
+        "zh": "开源 API 开发生态：请求调试、集合管理、环境变量、代码生成，网页/桌面/CLI 全形态。",
+        "en": "An open-source API development ecosystem: request debugging, collection management, environments, code generation—web/desktop/CLI."
+      },
+      "why": {
+        "zh": "Postman 的纯开源替代：MIT 许可、可自托管、界面现代、支持团队协作。个人与团队都免费。",
+        "en": "The pure open-source Postman alternative: MIT licensed, self-hostable, modern UI, team collaboration. Free for individuals and teams."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "gitkraken",
+      "slug": "gitkraken",
+      "name": "GitKraken",
+      "category": "dev",
+      "license": "Proprietary（免费增值）",
+      "pricing": "freemium",
+      "replaces": "Git 命令行（GUI 增强）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "git",
+        "客户端",
+        "gui",
+        "版本控制"
+      ],
+      "desc": {
+        "zh": "可视化 Git 客户端：图形化分支、提交历史、合并冲突处理，Git 操作不再 memorize 命令。",
+        "en": "A visual Git client: graphical branching, commit history, merge conflict handling—no more memorizing commands."
+      },
+      "why": {
+        "zh": "Git 命令记不住的选择：图形化分支树、拖拽合并、可视化 diff。免费版对公共仓库友好。",
+        "en": "For those who can't memorize Git commands: graphical branch tree, drag-and-drop merge, visual diff. Free version is friendly for public repos."
+      },
+      "freeLimit": "免费版：公共仓库免费、私有仓库有限制；高级功能（多仓库/工作流）需付费。"
+    },
+    {
+      "id": "docker-desktop",
+      "slug": "docker-desktop",
+      "name": "Docker Desktop",
+      "category": "dev",
+      "license": "Proprietary（免费增值）",
+      "pricing": "freemium",
+      "replaces": "手动环境配置",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "container",
+        "容器",
+        "docker",
+        "开发"
+      ],
+      "desc": {
+        "zh": "容器化开发环境：一键搭建开发环境、隔离依赖、镜像管理，开发者装机标配。",
+        "en": "A containerized development environment: one-click dev environments, isolated dependencies, image management—a developer staple."
+      },
+      "why": {
+        "zh": "「在我机器上能跑」的终结者：容器隔离环境、镜像可复现、生态庞大。个人与开源项目免费。",
+        "en": "The end of \"it works on my machine\": container isolation, reproducible images, huge ecosystem. Free for personal and open-source projects."
+      },
+      "freeLimit": "免费版：个人/教育/开源项目免费；大型企业（250+ 员工）需付费订阅。"
+    },
+    {
+      "id": "signal",
+      "slug": "signal",
+      "name": "Signal",
+      "category": "network",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "WhatsApp / SMS（隐私增强）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "messenger",
+        "加密",
+        "隐私",
+        "im"
+      ],
+      "desc": {
+        "zh": "端到端加密即时通讯：开源客户端、Signal 协议、不收集元数据，隐私通讯的标杆。",
+        "en": "End-to-end encrypted messaging: open-source clients, Signal protocol, no metadata collection—the benchmark for private communication."
+      },
+      "why": {
+        "zh": "隐私通讯的黄金标准：端到端加密、开源可审计、不收集元数据。记者与隐私爱好者的常见选择。",
+        "en": "The gold standard for private messaging: end-to-end encryption, open-source for auditing, no metadata collection. The choice for journalists and privacy enthusiasts."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "element",
+      "slug": "element",
+      "name": "Element",
+      "category": "network",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Slack / Discord（去中心化）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "messenger",
+        "matrix",
+        "去中心化",
+        "im"
+      ],
+      "desc": {
+        "zh": "去中心化通讯协议 Matrix 的官方客户端：端到端加密、可自托管服务器、跨平台。",
+        "en": "The official client for the Matrix decentralized protocol: end-to-end encryption, self-hostable servers, cross-platform."
+      },
+      "why": {
+        "zh": "不想被单一平台锁定：Matrix 是开放标准，可自建服务器、数据自主、端到端加密。适合注重数字主权的用户。",
+        "en": "Don't want to be locked into one platform? Matrix is an open standard—self-build servers, own your data, end-to-end encryption. Great for users valuing digital sovereignty."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "tailscale",
+      "slug": "tailscale",
+      "name": "Tailscale",
+      "category": "network",
+      "license": "MIT（客户端）/ BSD-3（协议）",
+      "pricing": "freemium",
+      "replaces": "传统 VPN（ mesh 网络）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "vpn",
+        "mesh",
+        "组网",
+        "网络"
+      ],
+      "desc": {
+        "zh": "基于 WireGuard 的 mesh 组网工具：设备间安全直连、无需端口转发、配置极简。",
+        "en": "A WireGuard-based mesh networking tool: secure direct device connections, no port forwarding, minimal configuration."
+      },
+      "why": {
+        "zh": "远程访问自家设备的极简方案：无需公网 IP、无需端口转发、设备间自动加密直连。开发者与家庭办公必备。",
+        "en": "The minimal solution for remote access to your devices: no public IP, no port forwarding, automatic encrypted direct connections. Essential for developers and home offices."
+      },
+      "freeLimit": "免费版：100 台设备、3 个用户；付费版解锁更多设备与高级功能。"
+    },
+    {
+      "id": "bitwarden-send",
+      "slug": "bitwarden-send",
+      "name": "Bitwarden Send",
+      "category": "security",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "明文分享密码/敏感信息",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "share",
+        "安全分享",
+        "密码",
+        "加密"
+      ],
+      "desc": {
+        "zh": "Bitwarden 的安全分享功能：端到端加密分享文本/文件，可设过期时间与访问次数。",
+        "en": "Bitwarden's secure sharing feature: end-to-end encrypted text/file sharing with expiration and access limits."
+      },
+      "why": {
+        "zh": "不想用微信发密码的选择：端到端加密、可设过期、链接可撤销。与 Bitwarden 账号集成。",
+        "en": "The alternative to sending passwords via messaging apps: end-to-end encryption, expirable, revocable links. Integrated with Bitwarden accounts."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "gpg",
+      "slug": "gpg",
+      "name": "GnuPG",
+      "category": "security",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "PGP（商业版）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "encryption",
+        "加密",
+        "gpg",
+        "签名",
+        "gnupg"
+      ],
+      "desc": {
+        "zh": "开源加密与签名工具：文件加密、数字签名、密钥管理，OpenPGP 标准的实现。",
+        "en": "An open-source encryption and signing tool: file encryption, digital signatures, key management—the OpenPGP standard implementation."
+      },
+      "why": {
+        "zh": "数据加密的基石工具：文件加密、邮件签名、软件验证。开源可审计，标准兼容（PGP）。",
+        "en": "The cornerstone tool for data encryption: file encryption, email signing, software verification. Open-source for auditing, standard-compatible (PGP)."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "firewall",
+      "slug": "opensnitch",
+      "name": "OpenSnitch",
+      "category": "security",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "系统防火墙（应用级）",
+      "platforms": [
+        "linux"
+      ],
+      "aliases": [
+        "firewall",
+        "防火墙",
+        "网络监控",
+        "安全"
+      ],
+      "desc": {
+        "zh": "应用级防火墙：按应用控制网络访问、弹窗确认、流量日志，Linux 用户的 Little Snitch。",
+        "en": "An application-level firewall: per-app network control, popup confirmation, traffic logs—the Linux Little Snitch."
+      },
+      "why": {
+        "zh": "想知道哪个应用在偷偷联网：OpenSnitch 按应用弹窗确认网络访问，恶意软件无处遁形。",
+        "en": "Want to know which app is phoning home? OpenSnitch prompts per-app network access—malware has nowhere to hide."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "keepassdx",
+      "slug": "keepassdx",
+      "name": "KeePassDX",
+      "category": "security",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "移动端密码管理（KeePass 生态）",
+      "platforms": [
+        "android"
+      ],
+      "aliases": [
+        "password",
+        "密码",
+        "android",
+        "keepass"
+      ],
+      "desc": {
+        "zh": "Android 上的 KeePass 密码管理器：本地数据库、自动填充、开源免费。",
+        "en": "A KeePass password manager for Android: local database, autofill, open-source and free."
+      },
+      "why": {
+        "zh": "KeePassXC 的 Android 伙伴：本地数据库、自动填充、与桌面 KeePass 兼容。移动端密码管理开源选择。",
+        "en": "The Android companion to KeePassXC: local database, autofill, compatible with desktop KeePass. The open-source mobile password management choice."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "pcsx2",
+      "slug": "pcsx2",
+      "name": "PCSX2",
+      "category": "game",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "PS2 实机",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "emulator",
+        "模拟器",
+        "ps2",
+        "playstation"
+      ],
+      "desc": {
+        "zh": "PlayStation 2 模拟器：在 PC 上运行 PS2 游戏，支持高清分辨率、金手指、即时存档。",
+        "en": "A PlayStation 2 emulator: run PS2 games on PC with HD resolution, cheats, and save states."
+      },
+      "why": {
+        "zh": "重温 PS2 经典的较佳方式：大部分游戏可满速运行、支持高清补丁、即时存档。怀旧玩家必备。",
+        "en": "A practical way to revisit PS2 classics: many games run at full speed, HD patches supported, save states. A must for retro gamers."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "retroarch",
+      "slug": "retroarch",
+      "name": "RetroArch",
+      "category": "game",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "多平台模拟器（统一前端）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "emulator",
+        "模拟器",
+        "retro",
+        "前端"
+      ],
+      "desc": {
+        "zh": "统一模拟器前端：200+ 核心覆盖 FC/SFC/GB/PS1/N64 等经典主机，一个界面管所有。",
+        "en": "A unified emulator frontend: 200+ cores covering FC/SFC/GB/PS1/N64 and more—one interface for all."
+      },
+      "why": {
+        "zh": "复古游戏的一站式方案：200+ 核心、统一界面、成就系统、着色器滤镜。老游戏机收藏家的终极选择。",
+        "en": "A versatile retro gaming solution: 200+ cores, unified UI, achievements, shader filters. A practical choice for console collectors."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "scummvm",
+      "slug": "scummvm",
+      "name": "SCUMMVM",
+      "category": "game",
+      "license": "GPL-2.0+",
+      "pricing": "open-source",
+      "replaces": "经典冒险游戏原机",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "emulator",
+        "冒险游戏",
+        "point-click",
+        "retro"
+      ],
+      "desc": {
+        "zh": "经典点击式冒险游戏模拟器：Monkey Island、Broken Sword 等 thousands 款游戏，现代系统兼容。",
+        "en": "A classic point-and-click adventure game engine: Monkey Island, Broken Sword and thousands of games, compatible with modern systems."
+      },
+      "why": {
+        "zh": "经典冒险游戏的重生： thousands 款老游戏在新系统运行、支持高清重制、手机也能玩。叙事游戏爱好者必备。",
+        "en": "Rebirth of classic adventure games: thousands of old games run on modern systems, HD remakes supported, playable on phones. A must for narrative game fans."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "0ad",
+      "slug": "0ad",
+      "name": "0 A.D.",
+      "category": "game",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Age of Empires（开源）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "game",
+        "rts",
+        "即时战略",
+        "策略"
+      ],
+      "desc": {
+        "zh": "开源即时战略游戏：古希腊/罗马/波斯文明、资源管理、多人对战，帝国时代的精神续作。",
+        "en": "An open-source RTS: Greek/Roman/Persian civilizations, resource management, multiplayer—the spiritual successor to Age of Empires."
+      },
+      "why": {
+        "zh": "帝国时代玩家的开源选择：免费、多人对战、持续开发 15 年、模组生态活跃。策略游戏爱好者必备。",
+        "en": "The open-source choice for Age of Empires players: free, multiplayer, developed for 15 years, active mod ecosystem. A must for strategy fans."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "stellarium",
+      "slug": "stellarium",
+      "name": "Stellarium",
+      "category": "edu",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "付费星图软件",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "astronomy",
+        "天文",
+        "星空",
+        "planetarium"
+      ],
+      "desc": {
+        "zh": "开源数字天文馆：实时渲染星空、星座识别、天体信息，天文爱好者的桌面星空。",
+        "en": "An open-source digital planetarium: real-time sky rendering, constellation identification, celestial info—the desktop sky for astronomy lovers."
+      },
+      "why": {
+        "zh": "免费的天文馆：实时星空、60 万+ 星体、行星运动模拟。观星入门与教学的全能工具。",
+        "en": "The free planetarium: real-time sky, 600k+ celestial objects, planetary motion simulation. An all-rounder for stargazing beginners and teaching."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "gcompris",
+      "slug": "gcompris",
+      "name": "GCompris",
+      "category": "edu",
+      "license": "GPL-2.0+",
+      "pricing": "open-source",
+      "replaces": "儿童教育软件（付费）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "education",
+        "儿童",
+        "教育",
+        "kids"
+      ],
+      "desc": {
+        "zh": "开源儿童教育软件：160+ 活动覆盖数学/阅读/科学/逻辑，2-10 岁儿童的免费学习乐园。",
+        "en": "An open-source educational software for kids: 160+ activities covering math/reading/science/logic—a free learning paradise for ages 2-10."
+      },
+      "why": {
+        "zh": "免费儿童教育的全能方案：数学游戏、识字练习、科学实验、逻辑 puzzle。家长放心、孩子喜欢。",
+        "en": "The all-in-one free kids' education solution: math games, literacy practice, science experiments, logic puzzles. Parents relax, kids love it."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "scratch",
+      "slug": "scratch",
+      "name": "Scratch",
+      "category": "edu",
+      "license": "BSD-3-Clause",
+      "pricing": "open-source",
+      "replaces": "编程启蒙教材（付费）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "coding",
+        "编程",
+        "教育",
+        "儿童",
+        "可视化"
+      ],
+      "desc": {
+        "zh": "MIT 开发的可视化编程工具：拖拽积木写程序，游戏/动画/互动故事，编程启蒙广泛使用。",
+        "en": "A visual programming tool by MIT: drag-and-drop blocks to write programs—games/animations/interactive stories, the global standard for coding education."
+      },
+      "why": {
+        "zh": "编程启蒙的广泛使用：免费、可视化、社区生态庞大（数百万作品）。孩子学编程的第一步。",
+        "en": "The global standard for coding education: free, visual, huge community ecosystem (millions of projects). The first step for kids learning to program."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "zotero",
+      "slug": "zotero",
+      "name": "Zotero",
+      "category": "office",
+      "license": "AGPL-3.0（部分开源）",
+      "pricing": "freemium",
+      "replaces": "EndNote / Mendeley",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "aliases": [
+        "reference",
+        "文献",
+        "citation",
+        "academic"
+      ],
+      "desc": {
+        "zh": "开源文献管理工具：收集引用、管理文献、自动生成参考文献，学术写作标配。",
+        "en": "An open-source reference manager: collect citations, manage literature, auto-generate references—the academic writing staple."
+      },
+      "why": {
+        "zh": "学术写作的必备工具：浏览器一键抓取文献、自动格式化引用、与 Word/LibreOffice 集成。免费版够用。",
+        "en": "Essential for academic writing: one-click literature capture from browsers, auto-formatted citations, Word/LibreOffice integration. Free version suffices."
+      },
+      "freeLimit": "免费版：无限笔记与附件（300MB 同步）；付费解锁更大同步空间与高级功能。"
+    },
+    {
+      "id": "calibre",
+      "slug": "calibre",
+      "name": "Calibre",
+      "category": "office",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Amazon Kindle（本地管理）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "ebook",
+        "电子书",
+        "library",
+        "reader"
+      ],
+      "desc": {
+        "zh": "开源电子书管理：库管理、格式转换、推送到设备、阅读统计，电子书爱好者的中枢。",
+        "en": "An open-source ebook manager: library management, format conversion, device pushing, reading stats—the hub for ebook lovers."
+      },
+      "why": {
+        "zh": "电子书管理的终极方案：管理图书馆、转换格式（EPUB/PDF/MOB）、推送到 Kindle/Kobo、去 DRM。",
+        "en": "A practical ebook management solution: manage your library, convert formats (EPUB/PDF/MOB), push to Kindle/Kobo, remove DRM."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "cherrytree",
+      "slug": "cherrytree",
+      "name": "CherryTree",
+      "category": "notes",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "个人 Wiki（轻量）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "notes",
+        "笔记",
+        "层级",
+        "hierarchical"
+      ],
+      "desc": {
+        "zh": "层级笔记软件：树状结构、富文本/代码节点、加密、导出多种格式，轻量个人知识库。",
+        "en": "A hierarchical note tool: tree structure, rich text/code nodes, encryption, multi-format export—a lightweight personal knowledge base."
+      },
+      "why": {
+        "zh": "喜欢树状结构的笔记选择：节点嵌套、代码高亮、密码保护、导出 HTML/PDF。比 Trilium 轻量。",
+        "en": "The note choice for tree-structure lovers: nested nodes, code highlighting, password protection, HTML/PDF export. Lighter than Trilium."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "autohotkey",
+      "slug": "autohotkey",
+      "name": "AutoHotkey",
+      "category": "utilities",
+      "license": "GPL-2.0（v1）/ 自定义（v2）",
+      "pricing": "open-source",
+      "replaces": "重复操作（手动）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "automation",
+        "自动化",
+        "脚本",
+        "快捷键"
+      ],
+      "desc": {
+        "zh": "Windows 自动化脚本工具：自定义快捷键、文本扩展、窗口管理，重复操作一键化。",
+        "en": "A Windows automation scripting tool: custom hotkeys, text expansion, window management—one-click for repetitive tasks."
+      },
+      "why": {
+        "zh": "Windows 自动化的终极工具：重映射键盘、自动填表、批量操作。脚本简单、生态庞大。",
+        "en": "A practical Windows automation tool: remap keyboard, auto-fill forms, batch operations. Simple scripting, huge ecosystem."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "windjview",
+      "slug": "windjview",
+      "name": "Windjview",
+      "category": "utilities",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "系统 CHM 阅读器（增强）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "chm",
+        "reader",
+        "help",
+        "文档"
+      ],
+      "desc": {
+        "zh": "CHM 帮助文件阅读器：标签页、搜索、全文索引，比系统自带阅读器体验好。",
+        "en": "A CHM help file reader: tabs, search, full-text indexing—better experience than the built-in reader."
+      },
+      "why": {
+        "zh": "看 CHM 文档的更好选择：标签页管理、快速搜索、字体渲染好。开发者与文档爱好者的工具。",
+        "en": "A better choice for CHM docs: tab management, fast search, good font rendering. A tool for developers and documentation lovers."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "paint-net",
+      "slug": "paintnet",
+      "name": "Paint.NET",
+      "category": "design",
+      "license": "Proprietary（免费闭源）",
+      "pricing": "free",
+      "replaces": "MS Paint（增强）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "image",
+        "图像",
+        "编辑",
+        "轻量"
+      ],
+      "desc": {
+        "zh": "轻量图像编辑器：图层、历史、特效插件，比 MS Paint 强大得多，比 Photoshop 轻量。",
+        "en": "A lightweight image editor: layers, history, effect plugins—far more powerful than MS Paint, lighter than Photoshop."
+      },
+      "why": {
+        "zh": "MS Paint 的进化版：图层、 unlimited undo、插件生态。快速修图与简单设计的较佳选择。",
+        "en": "The evolved MS Paint: layers, unlimited undo, plugin ecosystem. A solid choice for quick retouching and simple design."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "sweethome3d",
+      "slug": "sweethome3d",
+      "name": "Sweet Home 3D",
+      "category": "design",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "专业室内设计软件（轻量）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "aliases": [
+        "interior",
+        "室内设计",
+        "3d",
+        "home"
+      ],
+      "desc": {
+        "zh": "开源室内设计工具：画户型图、摆放家具、3D 预览，装修规划的全能助手。",
+        "en": "An open-source interior design tool: draw floor plans, place furniture, 3D preview—the all-rounder for renovation planning."
+      },
+      "why": {
+        "zh": "装修规划的免费方案：2D 平面图 + 3D 预览、家具库丰富、易上手。非专业用户的室内设计常见选择。",
+        "en": "The free renovation planning solution: 2D floor plan + 3D preview, rich furniture library, easy to learn. The interior design choice for non-professionals."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "freeduc",
+      "slug": "freeduc",
+      "name": "FreeTube",
+      "category": "media",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "YouTube 官方客户端（隐私增强）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "youtube",
+        "视频",
+        "隐私",
+        "client"
+      ],
+      "desc": {
+        "zh": "隐私优先的 YouTube 客户端：无广告、不追踪、本地存储订阅与历史，桌面端看 YouTube 的隐私选择。",
+        "en": "A privacy-first YouTube client: no ads, no tracking, local subscriptions and history—the privacy choice for desktop YouTube."
+      },
+      "why": {
+        "zh": "不想被 YouTube 追踪的选择：无广告、本地数据、订阅导入。看 YouTube 的隐私增强方案。",
+        "en": "The choice for not being tracked by YouTube: no ads, local data, subscription import. The privacy-enhanced way to watch YouTube."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "cpuz",
+      "slug": "cpuz",
+      "name": "CPU-Z",
+      "category": "system",
+      "license": "Proprietary（免费闭源）",
+      "pricing": "free",
+      "replaces": "硬件检测（专业软件）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "hardware",
+        "硬件",
+        "信息",
+        "检测"
+      ],
+      "desc": {
+        "zh": "硬件信息检测工具：CPU/主板/内存/显卡详情，超频与装机前的必备检测。",
+        "en": "A hardware information tool: CPU/motherboard/memory/GPU details—essential checking before overclocking and building."
+      },
+      "why": {
+        "zh": "装机与超频的必备工具：秒级读取硬件详情、验证 CPU 真伪、查看内存时序。轻量免费。",
+        "en": "Essential for building and overclocking: second-level hardware details, verify CPU authenticity, check memory timings. Lightweight and free."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "mullvad-browser",
+      "slug": "mullvad-browser",
+      "name": "Mullvad Browser",
+      "category": "browser",
+      "license": "MPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Tor Browser（桌面增强）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "browser",
+        "隐私",
+        "tor",
+        " anonymity"
+      ],
+      "desc": {
+        "zh": "注重匿名性的隐私浏览器：基于 Firefox ESR、统一指纹、强制代理，匿名浏览的选择。",
+        "en": "An anonymity-focused privacy browser: Firefox ESR-based, uniform fingerprinting, forced proxy—the choice for anonymous browsing."
+      },
+      "why": {
+        "zh": "比 Tor Browser 更日常的匿名浏览：统一指纹防追踪、强制代理、无需 Tor 网络也能用。隐私极客的选择。",
+        "en": "More everyday anonymity than Tor Browser: uniform fingerprinting against tracking, forced proxy, usable without the Tor network. The choice for privacy geeks."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "wings3d",
+      "slug": "wings3d",
+      "name": "Wings 3D",
+      "category": "edu",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "3D 建模软件（入门）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "3d",
+        "建模",
+        "subdivision",
+        "教育"
+      ],
+      "desc": {
+        "zh": "开源 subdivision 建模工具：细分曲面建模、轻量易用，3D 建模入门的教育选择。",
+        "en": "An open-source subdivision modeling tool: subdivision surface modeling, lightweight and easy—an educational choice for getting into 3D modeling."
+      },
+      "why": {
+        "zh": "3D 建模的入门选择：细分曲面直观、界面简洁、上手快。学生与 3D 初学者的教育工具。",
+        "en": "The entry-level choice for 3D modeling: intuitive subdivision surfaces, clean UI, fast to learn. An educational tool for students and 3D beginners."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "dupeguru",
+      "slug": "dupeguru",
+      "name": "dupeGuru",
+      "category": "utilities",
+      "license": "GPL-3.0（标准版）/ MIT（音乐版）",
+      "pricing": "open-source",
+      "replaces": "付费重复文件工具",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "duplicate",
+        "重复文件",
+        "清理",
+        "disk"
+      ],
+      "desc": {
+        "zh": "开源重复文件清理工具：标准/图片/音乐三种模式，按内容找重复，释放磁盘空间。",
+        "en": "An open-source duplicate file cleaner: standard/image/music modes, find duplicates by content, free disk space."
+      },
+      "why": {
+        "zh": "清理重复文件的免费方案：按内容比对（不只看文件名）、三种模式、预览确认。磁盘清理必备。",
+        "en": "The free duplicate file cleaner: content-based comparison (not just filenames), three modes, preview confirmation. Essential for disk cleanup."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "note-fast",
+      "slug": "notefast",
+      "name": "Focalboard",
+      "category": "notes",
+      "license": "MIT / AGPL-3.0（双许可）",
+      "pricing": "open-source",
+      "replaces": "Notion 数据库（开源看板）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "aliases": [
+        "project",
+        "项目管理",
+        "kanban",
+        "notion"
+      ],
+      "desc": {
+        "zh": "开源看板/项目管理工具（表格、看板、日历视图，可自托管）；官方主仓已归档，下载入口改为 GitHub Releases。",
+        "en": "Open-source kanban/project management (table, board and calendar views; self-hostable); the main repository is archived and the download link now points to GitHub Releases."
+      },
+      "why": {
+        "zh": "想自托管一套类 Notion 数据库看板时仍可参考：表格/看板/日历视图完整、部署简单；但项目已停止积极开发，适合评估或借助社区 fork。",
+        "en": "Still worth a look if you want a self-hosted Notion-style database board: table/board/calendar views and simple deployment. But active development has stopped—evaluate it as-is or look at community forks."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "tor-browser",
+      "slug": "tor-browser",
+      "name": "Tor Browser",
+      "category": "browser",
+      "license": "BSD-3-Clause / MPL-2.0（混合）",
+      "pricing": "open-source",
+      "replaces": "普通浏览器（匿名增强）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "browser",
+        "隐私",
+        "匿名",
+        "tor"
+      ],
+      "desc": {
+        "zh": "匿名浏览浏览器：通过 Tor 网络路由、多层加密、防指纹，匿名浏览的标杆。",
+        "en": "An anonymous browsing browser: routed through the Tor network, multi-layer encryption, anti-fingerprinting—the benchmark for anonymous browsing."
+      },
+      "why": {
+        "zh": "匿名浏览的终极方案：多层路由、全球节点、防追踪。记者与隐私极端需求者的选择。",
+        "en": "A practical anonymous browsing solution: multi-layer routing, global nodes, anti-tracking. A common choice for journalists and extreme privacy needs."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "drawio-desktop",
+      "slug": "drawio-desktop",
+      "name": "DrawIO Desktop",
+      "category": "office",
+      "license": "Apache-2.0",
+      "pricing": "open-source",
+      "replaces": "Visio（桌面版）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "diagram",
+        "图表",
+        "流程图",
+        "desktop"
+      ],
+      "desc": {
+        "zh": "DrawIO 的桌面版：离线流程图绘制、本地文件存储、无需网络。",
+        "en": "The desktop version of DrawIO: offline diagram drawing, local file storage, no network needed."
+      },
+      "why": {
+        "zh": "需要离线画流程图的选择：桌面版无需网络、文件本地存储、与网页版互通。",
+        "en": "The choice for offline diagramming: desktop version needs no network, local file storage, interoperable with web version."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "org-mode",
+      "slug": "org-mode",
+      "name": "Org mode",
+      "category": "notes",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "笔记应用（Emacs 生态）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "notes",
+        "emacs",
+        "markdown",
+        "pkm"
+      ],
+      "desc": {
+        "zh": "Emacs 中的纯文本笔记系统：大纲、任务管理、代码执行、发布系统，极客的知识管理终极方案。",
+        "en": "A plain-text note system in Emacs: outlining, task management, code execution, publishing—the geek's practical knowledge management solution."
+      },
+      "why": {
+        "zh": "Emacs 用户的知识管理终极方案：纯文本、大纲编辑、任务管理、 literate programming。学无止境的选择。",
+        "en": "A practical knowledge management option for Emacs users: plain text, outline editing, task management, literate programming. Well suited to continuous learning."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "darktable",
+      "slug": "darktable",
+      "name": "darktable",
+      "category": "design",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Lightroom（开源）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "photo",
+        "照片",
+        "raw",
+        "管理"
+      ],
+      "desc": {
+        "zh": "开源照片管理与 RAW 处理：非破坏性编辑、色彩管理、批量处理，Lightroom 的开源替代。",
+        "en": "An open-source photo manager and RAW processor: non-destructive editing, color management, batch processing—the open-source Lightroom alternative."
+      },
+      "why": {
+        "zh": "Lightroom 的开源替代：非破坏性编辑、RAW 支持、色彩管理、地点标记。摄影师的免费方案。",
+        "en": "The open-source Lightroom alternative: non-destructive editing, RAW support, color management, geotagging. The free solution for photographers."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "freac",
+      "slug": "freac",
+      "name": "fre:ac",
+      "category": "media",
+      "license": "MPL-2.0",
+      "pricing": "open-source",
+      "replaces": "音频转换工具（付费）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "audio",
+        "转换",
+        "converter",
+        "音乐"
+      ],
+      "desc": {
+        "zh": "开源音频转换与抓取：格式转换、CD 抓取、标签编辑、批量处理，音频文件的通用转换工具。",
+        "en": "An open-source audio converter and ripper: format conversion, CD ripping, tag editing, batch processing—the universal audio conversion station."
+      },
+      "why": {
+        "zh": "音频格式转换的全能选手：MP3/FLAC/OGG/AAC 互转、CD 抓取、批量处理。音乐收藏者的工具。",
+        "en": "The all-rounder for audio format conversion: MP3/FLAC/OGG/AAC conversion, CD ripping, batch processing. A tool for music collectors."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "gpu-z",
+      "slug": "gpuz",
+      "name": "GPU-Z",
+      "category": "system",
+      "license": "Proprietary（免费闭源）",
+      "pricing": "free",
+      "replaces": "硬件检测（显卡专项）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "gpu",
+        "显卡",
+        "硬件",
+        "检测"
+      ],
+      "desc": {
+        "zh": "显卡信息检测工具：GPU 型号/显存/频率/传感器详情，显卡玩家与超频者的检测标配。",
+        "en": "A GPU information tool: GPU model/VRAM/clock/sensor details—the detection staple for GPU enthusiasts and overclockers."
+      },
+      "why": {
+        "zh": "显卡信息的权威检测：秒级读取 GPU 详情、验证显卡真伪、监控温度频率。显卡玩家必备。",
+        "en": "The authoritative GPU information detection: second-level GPU details, verify authenticity, monitor temperature and clocks. Essential for GPU enthusiasts."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "qmplay",
+      "slug": "qmplay",
+      "name": "QMPlay2",
+      "category": "utilities",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "音乐播放器（轻量）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "qmplay2",
+        "video",
+        "audio",
+        "音乐",
+        "视频",
+        "播放器",
+        "youtube"
+      ],
+      "desc": {
+        "zh": "开源跨平台音视频播放器（Qt/FFmpeg）：支持本地与网络媒体、YouTube 播放、音频输出与均衡器。",
+        "en": "Open-source cross-platform audio/video player (Qt/FFmpeg): local and network media, YouTube playback, audio output options and equalizer."
+      },
+      "why": {
+        "zh": "格式覆盖广、资源占用低的老牌轻量播放器：既能当本地音乐播放器，也能处理视频与网络流；适合旧电脑和不想折腾流媒体套件的用户。",
+        "en": "A veteran lightweight player with broad format support and low overhead: works for local music, video and network streams; a good fit for older PCs or anyone avoiding a streaming stack."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "jetbrains-toolbox",
+      "slug": "jetbrains-toolbox",
+      "name": "JetBrains Toolbox",
+      "category": "dev",
+      "license": "Proprietary（免费工具）",
+      "pricing": "free",
+      "replaces": "IDE 手动管理",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "ide",
+        "工具",
+        "jetbrains",
+        "管理"
+      ],
+      "desc": {
+        "zh": "JetBrains IDE 管理工具：统一安装/更新/卸载所有 JetBrains IDE，版本管理省心。",
+        "en": "A JetBrains IDE management tool: unified install/update/uninstall for all JetBrains IDEs—version management made easy."
+      },
+      "why": {
+        "zh": "JetBrains 用户的 IDE 管家：统一管理所有 IDE、自动更新、版本切换。开发者效率工具。",
+        "en": "The IDE manager for JetBrains users: unified management of all IDEs, auto-update, version switching. A developer efficiency tool."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "syncthing-android",
+      "slug": "syncthing-android",
+      "name": "Syncthing-Fork",
+      "category": "network",
+      "license": "MPL-2.0 / GPL-3.0（混合）",
+      "pricing": "open-source",
+      "replaces": "Syncthing（Android 增强）",
+      "platforms": [
+        "android"
+      ],
+      "aliases": [
+        "sync",
+        "同步",
+        "android",
+        "p2p"
+      ],
+      "desc": {
+        "zh": "Syncthing 的 Android 增强版：后台同步、电池优化、Wi-Fi 仅同步，移动端 P2P 同步的完整体验。",
+        "en": "The Android-enhanced Syncthing: background sync, battery optimization, Wi-Fi-only sync—the complete mobile P2P sync experience."
+      },
+      "why": {
+        "zh": "Syncthing 官方 Android 版停更后的较佳选择：后台同步、省电优化、与桌面端完全兼容。",
+        "en": "The solid choice after the official Syncthing Android app was discontinued: background sync, battery optimization, fully compatible with desktop."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "ciphershred",
+      "slug": "ciphershred",
+      "name": "Ciphershred",
+      "category": "security",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "普通删除（安全增强）",
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "aliases": [
+        "shred",
+        "粉碎",
+        "删除",
+        "隐私"
+      ],
+      "desc": {
+        "zh": "安全文件粉碎工具：多次覆写删除、防止恢复，敏感文件彻底清除。",
+        "en": "A secure file shredding tool: multi-pass overwrite deletion, prevents recovery—thorough removal of sensitive files."
+      },
+      "why": {
+        "zh": "不想被恢复的删除：多次覆写、防止数据恢复。敏感文件清理的彻底方案。",
+        "en": "Deletion that can't be recovered: multi-pass overwrite, prevents data recovery. The thorough solution for sensitive file cleanup."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "dosemu",
+      "slug": "dosemu",
+      "name": "DOSEMU",
+      "category": "game",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "DOS 实机 / DOS 虚拟机",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "emulator",
+        "dos",
+        "模拟器",
+        "retro"
+      ],
+      "desc": {
+        "zh": "DOS 游戏模拟器：在 modern 系统运行 DOS 游戏与软件，老游戏兼容性极佳。",
+        "en": "A DOS game emulator: run DOS games and software on modern systems—excellent compatibility with old games."
+      },
+      "why": {
+        "zh": "DOS 游戏重生的钥匙： thousands 款老游戏在新系统运行、配置简单、全平台覆盖。复古游戏必备。",
+        "en": "The key to DOS game revival: thousands of old games run on modern systems, simple config, full platform coverage. Essential for retro gaming."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "litex",
+      "slug": "litex",
+      "name": "LiteX",
+      "category": "edu",
+      "license": "BSD-2-Clause",
+      "pricing": "open-source",
+      "replaces": "FPGA 开发工具（商业）",
+      "platforms": [
+        "linux"
+      ],
+      "aliases": [
+        "fpga",
+        "soc",
+        "hardware",
+        "教育"
+      ],
+      "desc": {
+        "zh": "开源 SoC FPGA 工具链：Python 构建 SoC、支持多款开发板，FPGA 学习与原型设计的开源方案。",
+        "en": "An open-source SoC FPGA toolchain: build SoCs in Python, support multiple dev boards—the open-source solution for FPGA learning and prototyping."
+      },
+      "why": {
+        "zh": "FPGA 学习的开源路径：Python 构建 SoC、免费工具链、社区活跃。电子工程学生的入门选择。",
+        "en": "The open-source path to FPGA learning: build SoCs in Python, free toolchain, active community. The entry-level choice for electronics engineering students."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "floorp",
+      "slug": "floorp",
+      "name": "Floorp",
+      "category": "browser",
+      "license": "MPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Firefox（深度定制）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "browser",
+        "firefox",
+        "定制",
+        "自定义"
+      ],
+      "desc": {
+        "zh": "Firefox 的深度定制版：垂直标签、工作区、丰富自定义，把 Firefox 变成你的专属浏览器。",
+        "en": "A deeply customized Firefox: vertical tabs, workspaces, rich customization—turn Firefox into your own browser."
+      },
+      "why": {
+        "zh": "Firefox 的深度定制选择：垂直标签页、工作区管理、界面自定义。想要 Firefox 内核但体验更现代的用户。",
+        "en": "The deep customization choice for Firefox: vertical tabs, workspace management, UI customization. For users wanting the Firefox core with a more modern experience."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "onlyoffice-desktop",
+      "slug": "onlyoffice-desktop",
+      "name": "OnlyOffice Desktop",
+      "category": "office",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Office 桌面（协作增强）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "office",
+        "桌面",
+        "文档",
+        "协作"
+      ],
+      "desc": {
+        "zh": "OnlyOffice 的桌面套件：文档/表格/演示编辑，与在线版协作互通，离线可用。",
+        "en": "The OnlyOffice desktop suite: document/spreadsheet/presentation editing, interoperable with online collaboration, offline-usable."
+      },
+      "why": {
+        "zh": "需要离线编辑 + 在线协作的选择：桌面版离线可用，与 OnlyOffice 服务器协作互通。",
+        "en": "The choice for offline editing + online collaboration: desktop version works offline, interoperable with OnlyOffice server collaboration."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "hledger",
+      "slug": "hledger",
+      "name": "hledger",
+      "category": "notes",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "记账软件（纯文本）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "finance",
+        "记账",
+        "plain text",
+        "ledger"
+      ],
+      "desc": {
+        "zh": "纯文本记账工具：账本即文本文件、报表强大、脚本化，极简记账爱好者的选择。",
+        "en": "A plain-text accounting tool: ledger as text files, powerful reports, scripting—the choice for minimalism accounting lovers."
+      },
+      "why": {
+        "zh": "记账的极客方案：纯文本账本、版本控制友好、报表灵活。数据完全自己掌控的记账选择。",
+        "en": "The geeky accounting solution: plain-text ledger, version control friendly, flexible reports. The accounting choice with fully self-controlled data."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "fontbase",
+      "slug": "fontbase",
+      "name": "FontBase",
+      "category": "design",
+      "license": "Proprietary（免费版）",
+      "pricing": "freemium",
+      "replaces": "字体手动管理",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "font",
+        "字体",
+        "管理",
+        "design"
+      ],
+      "desc": {
+        "zh": "字体管理工具：预览、激活/停用字体、字体集管理，设计师的字体管家。",
+        "en": "A font management tool: preview, activate/deactivate fonts, font set management—the font manager for designers."
+      },
+      "why": {
+        "zh": "字体太多的救星：按需激活/停用、快速预览、字体集分组。设计师的字体整理工具。",
+        "en": "A savior for too many fonts: activate/deactivate on demand, quick preview, font set grouping. The font organization tool for designers."
+      },
+      "freeLimit": "免费版：基础字体管理（预览/激活/停用）；付费版解锁团队库与高级功能。"
+    },
+    {
+      "id": "musicbee",
+      "slug": "musicbee",
+      "name": "MusicBee",
+      "category": "media",
+      "license": "Proprietary（免费闭源）",
+      "pricing": "free",
+      "replaces": "iTunes / Windows Media Player",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "music",
+        "音乐",
+        "管理",
+        "播放器"
+      ],
+      "desc": {
+        "zh": "免费音乐管理与播放：曲库管理、播放列表、均衡器、格式转换，Windows 音乐爱好者的选择。",
+        "en": "Free music management and playback: library management, playlists, equalizer, format conversion—the choice for Windows music lovers."
+      },
+      "why": {
+        "zh": "Windows 音乐管理的免费标杆：曲库整理、播放列表、格式转换、插件生态。替代 Windows Media Player。",
+        "en": "The free benchmark for Windows music management: library organization, playlists, format conversion, plugin ecosystem. Replaces Windows Media Player."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "partitionwizard",
+      "slug": "partitionwizard",
+      "name": "GParted",
+      "category": "system",
+      "license": "GPL-2.0+",
+      "pricing": "open-source",
+      "replaces": "磁盘分区工具（商业）",
+      "platforms": [
+        "linux"
+      ],
+      "aliases": [
+        "partition",
+        "分区",
+        "磁盘",
+        "linux"
+      ],
+      "desc": {
+        "zh": "开源磁盘分区工具：创建/调整/移动分区、支持多文件系统，Linux 磁盘管理的标准。",
+        "en": "An open-source disk partition tool: create/resize/move partitions, multi-filesystem support—the Linux disk management standard."
+      },
+      "why": {
+        "zh": "Linux 磁盘分区的标准工具：调整分区大小、移动分区、支持 ext4/NTFS/FAT32。Linux 用户必备。",
+        "en": "The standard Linux partition tool: resize partitions, move partitions, support ext4/NTFS/FAT32. Essential for Linux users."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "chromium",
+      "slug": "chromium",
+      "name": "Chromium",
+      "category": "browser",
+      "license": "BSD-3-Clause",
+      "pricing": "open-source",
+      "replaces": "Chrome（开源内核）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "browser",
+        "浏览器",
+        "开源 Chrome"
+      ],
+      "desc": {
+        "zh": "Chrome 的开源内核版本：无 Google 服务捆绑、更新更快、开发者可定制。",
+        "en": "The open-source core of Chrome: no Google service bundling, faster updates, developer-customizable."
+      },
+      "why": {
+        "zh": "想要 Chrome 内核但没有 Google 服务捆绑：Chromium 是纯内核版本，无同步/无 Google 账号绑定，开发者构建。适合技术用户与隐私敏感者。",
+        "en": "Want the Chrome kernel without Google service bundling: Chromium is the pure-kernel version, no sync/no Google account binding, developer builds. For technical and privacy-conscious users."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "vivaldi",
+      "slug": "vivaldi",
+      "name": "Vivaldi",
+      "category": "browser",
+      "license": "Proprietary",
+      "pricing": "free",
+      "replaces": "Chrome（深度定制）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "browser",
+        "浏览器",
+        "customizable"
+      ],
+      "desc": {
+        "zh": "高度可定制的 Chromium 浏览器：标签栈、鼠标手势、快捷键、界面配色全可改。",
+        "en": "A highly customizable Chromium browser: tab stacking, mouse gestures, hotkeys and UI themes all adjustable."
+      },
+      "why": {
+        "zh": "Chrome 太单调、想要深度定制：Vivaldi 的标签管理、手势、键盘快捷键是浏览器里较丰富的，界面配色可完全自定义。闭源但免费。",
+        "en": "Chrome feels plain and you want deep customization: Vivaldi's tab management, gestures and keyboard shortcuts are the richest in browsers, with fully customizable UI themes. Proprietary but free."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "taskwarrior",
+      "slug": "taskwarrior",
+      "name": "Taskwarrior",
+      "category": "notes",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "Todoist（命令行）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "todo",
+        "task",
+        "命令行",
+        "taskwarrior"
+      ],
+      "desc": {
+        "zh": "命令行任务管理：自然语言添加任务、标签、过滤、报告，纯文本存储。",
+        "en": "Command-line task management: natural-language task adding, tags, filtering and reports, plain-text storage."
+      },
+      "why": {
+        "zh": "命令行爱好者的待办管理：自然语言（task add 买牛奶 due:friday）、强大过滤、纯文本不锁定。MIT 许可。",
+        "en": "Task management for CLI lovers: natural language (task add buy milk due:friday), powerful filtering, plain text without lock-in. MIT license."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "gridstudio",
+      "slug": "gridstudio",
+      "name": "GridStudio",
+      "category": "design",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "Figma（网格原型）",
+      "platforms": [
+        "web"
+      ],
+      "aliases": [
+        "design",
+        "grid",
+        "原型",
+        "mockup"
+      ],
+      "desc": {
+        "zh": "开源网格/原型设计工具：类 Figma 的网格布局与原型，网页即用。",
+        "en": "An open-source grid/prototyping tool: Figma-like grid layout and prototyping, works in the browser."
+      },
+      "why": {
+        "zh": "Figma 的开源替代（网格方向）：网页即用、无需账号、网格布局与原型功能。适合轻量原型设计。",
+        "en": "The open-source Figma alternative (grid direction): works in the browser, no account, grid layout and prototyping. For lightweight prototype design."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "losslesscut",
+      "slug": "losslesscut",
+      "name": "LosslessCut",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Premiere（快速剪切）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "video",
+        "剪切",
+        "无损",
+        "losslesscut"
+      ],
+      "desc": {
+        "zh": "无损视频/音频剪切：不重编码直接复制流，秒级剪切、保留原画质。",
+        "en": "Lossless video/audio cutting: copies streams without re-encoding, second-level cutting, preserves original quality."
+      },
+      "why": {
+        "zh": "快速剪视频不重编码：LosslessCut 直接复制媒体流，剪切秒级完成、画质无损。适合运动相机/无人机长视频粗剪。",
+        "en": "Cut video fast without re-encoding: LosslessCut copies media streams directly, second-level cutting with no quality loss. Great for rough-cutting action cam/drone footage."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "czkawka",
+      "slug": "czkawka",
+      "name": "Czkawka",
+      "category": "system",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "dupeGuru（Rust 快速）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "duplicate",
+        "清理",
+        "磁盘",
+        "czkawka"
+      ],
+      "desc": {
+        "zh": "Rust 写的重复文件/相似图片/空文件夹清理：速度快、无广告、完全本地。",
+        "en": "Duplicate file/similar image/empty folder cleaner in Rust: fast, no ads, fully local."
+      },
+      "why": {
+        "zh": "磁盘清理的 Rust -fast 方案：重复文件、相似图片、空文件夹、损坏文件一站式，扫描速度远超 Python 工具，无广告无遥测。",
+        "en": "The Rust-fast disk cleaner: duplicate files, similar images, empty folders and broken files in one, scanning far faster than Python tools, no ads or telemetry."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "wox",
+      "slug": "wox",
+      "name": "Wox",
+      "category": "utilities",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "Alfred（Windows 免费）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "launcher",
+        "启动器",
+        "wox",
+        "alfred"
+      ],
+      "desc": {
+        "zh": "Windows 开源启动器：键盘快捷启动应用/文件/搜索，插件生态。",
+        "en": "An open-source Windows launcher: keyboard-driven app/file/search launching, plugin ecosystem."
+      },
+      "why": {
+        "zh": "Alfred 的 Windows 免费替代：键盘快捷启动、文件搜索、插件扩展（Python/JS）。MIT 许可，单文件无需安装。",
+        "en": "The free Windows Alfred alternative: keyboard launching, file search, plugin extensions (Python/JS). MIT license, single file without installation."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "thorium",
+      "slug": "thorium",
+      "name": "Thorium",
+      "category": "browser",
+      "license": "BSD-3-Clause",
+      "pricing": "open-source",
+      "replaces": "Chrome（性能优化）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "browser",
+        "浏览器",
+        "chromium"
+      ],
+      "desc": {
+        "zh": "性能优化的 Chromium：针对 Apple Silicon 优化、跑分高于 Chrome。",
+        "en": "A performance-optimized Chromium: tuned for Apple Silicon, benchmarks above Chrome."
+      },
+      "why": {
+        "zh": "Mac 上想要比 Chrome 快的浏览器：Thorium 针对 Apple Silicon 深度优化，几何跑分较高。开源免费。",
+        "en": "Want a faster browser than Chrome on Mac: Thorium is deeply optimized for Apple Silicon, strong geometric benchmarks. Open-source and free."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "anki-web",
+      "slug": "anki-web",
+      "name": "AnkiWeb",
+      "category": "edu",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Anki 本地（在线同步）",
+      "platforms": [
+        "web"
+      ],
+      "aliases": [
+        "flashcards",
+        "同步",
+        "anki web",
+        "ankiweb"
+      ],
+      "desc": {
+        "zh": "Anki 的官方在线同步与牌组共享：网页端复习、牌组下载、进度同步。",
+        "en": "Anki's official online sync and deck sharing: web review, deck downloads, progress sync."
+      },
+      "why": {
+        "zh": "Anki 生态的在线部分：网页端复习、牌组共享、多设备进度同步。配合 Anki 桌面/移动端使用。",
+        "en": "The online part of the Anki ecosystem: web review, deck sharing, multi-device progress sync. Used with Anki desktop/mobile."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "waterfox",
+      "slug": "waterfox",
+      "name": "Waterfox",
+      "category": "browser",
+      "license": "MPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Firefox（追求纯净）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "browser",
+        "浏览器",
+        "firefox fork",
+        "waterfox"
+      ],
+      "desc": {
+        "zh": "基于 Firefox 的独立分支：去除遥测与预装、保留完整扩展支持、注重隐私。",
+        "en": "A standalone Firefox fork: removes telemetry and pre-installs, keeps full extension support, privacy-focused."
+      },
+      "why": {
+        "zh": "Firefox 的「纯净版」：移除 Mozilla 遥测与默认 Bing、保留完整扩展生态、支持老式扩展（如旧版 Flash 兼容层）。适合想要 Firefox 内核但反感官方默认项的用户。",
+        "en": "The \"clean\" Firefox: removes Mozilla telemetry and default Bing, keeps the full extension ecosystem and supports legacy extensions. For users who want the Firefox engine but dislike the official defaults."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "collabora",
+      "slug": "collabora",
+      "name": "Collabora Online",
+      "category": "office",
+      "license": "MPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Google Docs / Office 365（协作）",
+      "platforms": [
+        "web",
+        "linux"
+      ],
+      "aliases": [
+        "office",
+        "在线协作",
+        "libreoffice online",
+        "collabora"
+      ],
+      "desc": {
+        "zh": "基于 LibreOffice 的在线协作办公：浏览器里编辑文档/表格/演示，支持自托管。",
+        "en": "Online collaborative office built on LibreOffice: edit documents/spreadsheets/presentations in the browser, self-hostable."
+      },
+      "why": {
+        "zh": "想要 Google Docs 的协作体验但数据自托管：Collabora Online 是 LibreOffice 官方的在线版，可部署在自己的服务器上，适合团队/企业私有化。",
+        "en": "Want the Google Docs collaboration experience but self-hosted: Collabora Online is LibreOffice's official online version, deployable on your own server—ideal for team/enterprise private deployment."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "mypaint",
+      "slug": "mypaint",
+      "name": "MyPaint",
+      "category": "design",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Corel Painter（绘画向）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "painting",
+        "绘画",
+        "数位板",
+        "mypaint"
+      ],
+      "desc": {
+        "zh": "专注绘画的开源位图编辑器：无限画布、笔刷引擎、数位板压感优化。",
+        "en": "A painting-focused open-source bitmap editor: infinite canvas, brush engine, graphics tablet pressure optimization."
+      },
+      "why": {
+        "zh": "专注绘画而非图像处理：无限画布、丰富笔刷库、数位板压感优化、无干扰全屏模式。适合数字绘画与概念草图。",
+        "en": "Focused on painting rather than image processing: infinite canvas, rich brush library, tablet pressure optimization, distraction-free fullscreen. For digital painting and concept sketches."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "kolourpaint",
+      "slug": "kolourpaint",
+      "name": "KolourPaint",
+      "category": "design",
+      "license": "BSD",
+      "pricing": "open-source",
+      "replaces": "Windows 画图",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "aliases": [
+        "paint",
+        "画图",
+        "简单",
+        "kolourpaint"
+      ],
+      "desc": {
+        "zh": "KDE 简单画图程序：绘图工具、选取、线条、自动处理，日常任务友好。",
+        "en": "A simple KDE painting program: drawing tools, selection, lines, auto processing, daily-task friendly."
+      },
+      "why": {
+        "zh": "Windows 画图的开源替代：绘图/选取/线条工具、自动裁剪/反转/缩放、500 级撤销。日常画图任务够用，不臃肿。",
+        "en": "The open-source replacement for Windows Paint: drawing/selection/line tools, auto crop/invert/resize, 500-level undo. Enough for daily drawing tasks, not bloated."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "lmms",
+      "slug": "lmms",
+      "name": "LMMS",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "FL Studio（入门）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "music",
+        "DAW",
+        "音乐制作",
+        "lmms"
+      ],
+      "desc": {
+        "zh": "开源数字音频工作站：钢琴卷帘、音序器、合成器、VST 支持、采样器。",
+        "en": "An open-source digital audio workstation: piano roll, sequencer, synthesizers, VST support, sampler."
+      },
+      "why": {
+        "zh": "音乐制作的开源入门 DAW：钢琴卷帘、节拍音序器、15+ 合成器插件、VST2/SoundFont2 支持、跨平台。适合编曲与 beats 制作。",
+        "en": "The open-source entry DAW for music production: piano roll, beat sequencer, 15+ synthesizer plugins, VST2/SoundFont2 support, cross-platform. For arranging and beat making."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "zrythm",
+      "slug": "zrythm",
+      "name": "Zrythm",
+      "category": "media",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Ardour（现代替代）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "music",
+        "DAW",
+        "音乐",
+        "zrythm"
+      ],
+      "desc": {
+        "zh": "现代开源 DAW：自动化、混音、MIDI 编辑、插件支持，界面现代。",
+        "en": "A modern open-source DAW: automation, mixing, MIDI editing, plugin support, modern interface."
+      },
+      "why": {
+        "zh": "Ardour 的现代替代：自动化、混音、MIDI 编辑、插件支持、界面现代。适合电子音乐制作与混音。",
+        "en": "A modern alternative to Ardour: automation, mixing, MIDI editing, plugin support, modern interface. For electronic music production and mixing."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "ardour",
+      "slug": "ardour",
+      "name": "Ardour",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Pro Tools（开源替代）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "music",
+        "DAW",
+        "录音",
+        "ardour"
+      ],
+      "desc": {
+        "zh": "开源数字音频工作站：多轨录音、混音、自动化、专业级音频处理。",
+        "en": "An open-source digital audio workstation: multi-track recording, mixing, automation, professional-grade audio."
+      },
+      "why": {
+        "zh": "Pro Tools 的开源替代：多轨录音、混音、自动化、专业级音频处理、插件生态。适合录音棚与播客制作。",
+        "en": "The open-source replacement for Pro Tools: multi-track recording, mixing, automation, professional-grade audio, plugin ecosystem. For recording studios and podcast production."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "qtractor",
+      "slug": "qtractor",
+      "name": "Qtractor",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Cakewalk（轻量）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "music",
+        "DAW",
+        "midi",
+        "qtractor"
+      ],
+      "desc": {
+        "zh": "轻量开源 DAW：MIDI 音序、音频剪辑、LADSPA/LV2 插件、Qt 界面。",
+        "en": "A lightweight open-source DAW: MIDI sequencing, audio editing, LADSPA/LV2 plugins, Qt interface."
+      },
+      "why": {
+        "zh": "轻量 DAW 选择：MIDI 音序、音频剪辑、LADSPA/LV2 插件、Qt 界面跨平台。适合 MIDI 编曲与简单录音。",
+        "en": "A lightweight DAW choice: MIDI sequencing, audio editing, LADSPA/LV2 plugins, cross-platform Qt interface. For MIDI arranging and simple recording."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "spectrum",
+      "slug": "spectrum",
+      "name": "Sonic Visualiser",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Audacity（分析向）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "audio analysis",
+        "音频分析",
+        "spectrogram",
+        "sonic visualiser"
+      ],
+      "desc": {
+        "zh": "音频分析与可视化：频谱图、音高检测、标注、音乐学分析。",
+        "en": "Audio analysis and visualization: spectrogram, pitch detection, annotation, musicological analysis."
+      },
+      "why": {
+        "zh": "音频分析的专业工具：频谱图、音高/节奏检测、标注、音乐学分析。适合音乐研究与音频教学。",
+        "en": "A professional audio analysis tool: spectrogram, pitch/rhythm detection, annotation, musicological analysis. For music research and audio teaching."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "firealpaca",
+      "slug": "firealpaca",
+      "name": "FireAlpaca",
+      "category": "design",
+      "license": "Proprietary",
+      "pricing": "free",
+      "replaces": "SAI（免费替代）",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "aliases": [
+        "painting",
+        "绘画",
+        "免费",
+        "firealpaca"
+      ],
+      "desc": {
+        "zh": "免费绘画软件：图层、透视尺、对称、漫画网点，轻量易上手。",
+        "en": "Free painting software: layers, perspective rulers, symmetry, comic screentones, lightweight and easy."
+      },
+      "why": {
+        "zh": "SAI 的免费替代：图层、透视尺、对称、漫画工具、轻量易上手。适合动漫绘画与漫画创作。",
+        "en": "The free alternative to SAI: layers, perspective rulers, symmetry, comic tools, lightweight and easy. For anime drawing and comic creation."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "medibang",
+      "slug": "medibang",
+      "name": "MediBang Paint",
+      "category": "design",
+      "license": "Proprietary",
+      "pricing": "freemium",
+      "replaces": "Clip Studio Paint（免费替代）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "manga",
+        "漫画",
+        "绘画",
+        "medibang paint"
+      ],
+      "desc": {
+        "zh": "免费漫画/插画软件：网点、对话气泡、云端同步、多平台。",
+        "en": "Free manga/illustration software: screentones, speech bubbles, cloud sync, multi-platform."
+      },
+      "why": {
+        "zh": "Clip Studio 的免费替代：网点、对话气泡、云端同步、多平台（含移动）。适合漫画与插画创作。",
+        "en": "The free alternative to Clip Studio: screentones, speech bubbles, cloud sync, multi-platform (including mobile). For manga and illustration creation."
+      },
+      "freeLimit": "免费版：基础工具 + 广告；高级笔刷/云同步/无广告需付费。"
+    },
+    {
+      "id": "tvpaint",
+      "slug": "tvpaint",
+      "name": "TVPaint Animation",
+      "category": "design",
+      "license": "Proprietary",
+      "pricing": "free",
+      "replaces": "Toon Boom Harmony（手绘动画）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "animation",
+        "动画",
+        "手绘",
+        "tvpaint"
+      ],
+      "desc": {
+        "zh": "免费手绘动画软件：帧动画、洋葱皮、画笔引擎，手绘动画专业工具。",
+        "en": "Free hand-drawn animation software: frame animation, onion skin, brush engine, professional hand-drawn animation tool."
+      },
+      "why": {
+        "zh": "Toon Boom 的免费替代（个人版）：帧动画、洋葱皮、专业画笔引擎、手绘动画全流程。适合独立动画与教学。",
+        "en": "The free alternative to Toon Boom (personal version): frame animation, onion skin, professional brush engine, full hand-drawn animation workflow. For independent animation and teaching."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "sequoyah",
+      "slug": "sequoyah",
+      "name": "Sequoyah",
+      "category": "design",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "MS Paint（增强版）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "painting",
+        "绘画",
+        "轻量",
+        "sequoyah"
+      ],
+      "desc": {
+        "zh": "轻量开源绘画：画布、笔刷、图层、导出，简单直接。",
+        "en": "Lightweight open-source painting: canvas, brushes, layers, export, simple and direct."
+      },
+      "why": {
+        "zh": "MS Paint 的开源增强：画布、笔刷、图层、导出，比画图强但保持简单。适合快速涂鸦与示意图。",
+        "en": "The open-source enhancement of MS Paint: canvas, brushes, layers, export, stronger than Paint but stays simple. For quick doodles and diagrams."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "getpaint",
+      "slug": "getpaint",
+      "name": "GetPaint",
+      "category": "design",
+      "license": "Proprietary",
+      "pricing": "free",
+      "replaces": "MS Paint（网页版）",
+      "platforms": [
+        "web"
+      ],
+      "aliases": [
+        "paint",
+        "画图",
+        "简单",
+        "getpaint"
+      ],
+      "desc": {
+        "zh": "网页版画图工具：简单画笔、形状、文字，无需安装。",
+        "en": "A web-based drawing tool: simple brushes, shapes, text, no installation needed."
+      },
+      "why": {
+        "zh": "网页版画图：简单画笔/形状/文字，无需安装、打开即用。适合快速示意图与涂鸦。",
+        "en": "Web-based drawing: simple brushes/shapes/text, no installation, open and use. For quick diagrams and doodles."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "winDirStat",
+      "slug": "windirstat",
+      "name": "WinDirStat",
+      "category": "system",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "TreeSize（开源替代）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "disk",
+        "磁盘",
+        "space",
+        "windirstat"
+      ],
+      "desc": {
+        "zh": "开源磁盘空间分析：树状图可视化、大文件定位、文件类型统计。",
+        "en": "Open-source disk space analysis: treemap visualization, large file location, file type statistics."
+      },
+      "why": {
+        "zh": "磁盘空间分析的开源经典：树状图可视化、大文件定位、文件类型统计、免费。适合找出占用磁盘的大户。",
+        "en": "The open-source classic for disk space analysis: treemap visualization, large file location, file type statistics, free. For finding disk hogs."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "nextcloud",
+      "slug": "nextcloud",
+      "name": "Nextcloud",
+      "category": "network",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Dropbox / Google Drive（自托管）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "cloud",
+        "私有云",
+        "网盘",
+        "nextcloud"
+      ],
+      "desc": {
+        "zh": "自托管私有云：文件同步、日历、联系人、笔记、协作，数据完全掌控。",
+        "en": "A self-hosted private cloud: file sync, calendar, contacts, notes, collaboration, full data control."
+      },
+      "why": {
+        "zh": "Dropbox 的自托管替代：文件同步、日历、联系人、笔记、协作全栈，数据完全自己掌控。适合注重隐私与数据主权的用户/团队。",
+        "en": "The self-hosted Dropbox alternative: file sync, calendar, contacts, notes and collaboration full-stack, with data fully under your control. For privacy-conscious users/teams valuing data sovereignty."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "firejail",
+      "slug": "firejail",
+      "name": "Firejail",
+      "category": "security",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "容器（轻量沙盒）",
+      "platforms": [
+        "linux"
+      ],
+      "aliases": [
+        "sandbox",
+        "沙盒",
+        "隔离",
+        "firejail"
+      ],
+      "desc": {
+        "zh": "Linux 沙盒工具：用 namespaces 隔离应用、限制文件/网络访问，轻量级。",
+        "en": "A Linux sandbox tool: isolates apps using namespaces, limits file/network access, lightweight."
+      },
+      "why": {
+        "zh": "轻量级应用沙盒：用 namespaces 隔离应用、限制文件/网络访问、配置简单。适合运行不可信程序与隐私保护。",
+        "en": "A lightweight application sandbox: isolates apps using namespaces, limits file/network access, simple config. For running untrusted programs and privacy protection."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "warzone2100",
+      "slug": "warzone2100",
+      "name": "Warzone 2100",
+      "category": "game",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Command & Conquer（科幻 RTS）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "rts",
+        "即时战略",
+        "科幻",
+        "warzone 2100"
+      ],
+      "desc": {
+        "zh": "开源科幻即时战略：单位自定义、战役、多人、MOD 支持。",
+        "en": "An open-source sci-fi RTS: unit customization, campaigns, multiplayer, MOD support."
+      },
+      "why": {
+        "zh": "科幻 RTS 的开源经典：单位自定义、战役、多人、MOD 支持。适合科幻策略爱好者。",
+        "en": "The open-source sci-fi RTS classic: unit customization, campaigns, multiplayer, MOD support. For sci-fi strategy fans."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "hedgewars",
+      "slug": "hedgewars",
+      "name": "Hedgewars",
+      "category": "game",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Worms（炮术游戏）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "strategy",
+        "炮术",
+        "回合制",
+        "hedgewars"
+      ],
+      "desc": {
+        "zh": "开源回合制炮术游戏：地形改造、武器策略、多人对战、跨平台。",
+        "en": "An open-source turn-based artillery game: terrain deformation, weapon strategy, multiplayer, cross-platform."
+      },
+      "why": {
+        "zh": "Worms 的开源替代：回合制炮术、地形改造、武器策略、多人对战、跨平台（含移动）。适合休闲策略玩家。",
+        "en": "The open-source Worms alternative: turn-based artillery, terrain deformation, weapon strategy, multiplayer, cross-platform (including mobile). For casual strategy players."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "teeworlds",
+      "slug": "teeworlds",
+      "name": "Teeworlds",
+      "category": "game",
+      "license": "Zlib",
+      "pricing": "open-source",
+      "replaces": "Classic 2D shooters",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "fps",
+        "2d 射击",
+        "多人",
+        "teeworlds"
+      ],
+      "desc": {
+        "zh": "开源 2D 多人射击：钩爪移动、团队竞技、模组生态、轻量。",
+        "en": "An open-source 2D multiplayer shooter: grappling hook movement, team deathmatch, mod ecosystem, lightweight."
+      },
+      "why": {
+        "zh": "轻量 2D 射击：钩爪移动、团队竞技、模组生态、跨平台、免费。适合休闲多人射击。",
+        "en": "A lightweight 2D shooter: grappling hook movement, team deathmatch, mod ecosystem, cross-platform, free. For casual multiplayer shooting."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "xonotic",
+      "slug": "xonotic",
+      "name": "Xonotic",
+      "category": "game",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Quake Live（开源替代）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "fps",
+        "射击",
+        "多人",
+        "xonotic"
+      ],
+      "desc": {
+        "zh": "开源快节奏 FPS：多种武器模式、多人竞技、模组地图、高性能。",
+        "en": "A fast-paced open-source FPS: multiple weapon modes, multiplayer, mod maps, high performance."
+      },
+      "why": {
+        "zh": "Quake Live 的开源替代：快节奏 FPS、多种武器/游戏模式、多人竞技、模组地图、高性能。适合 FPS 爱好者。",
+        "en": "The open-source Quake Live alternative: fast-paced FPS, multiple weapon/game modes, multiplayer, mod maps, high performance. For FPS fans."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "sauerbraten",
+      "slug": "sauerbraten",
+      "name": "Sauerbraten",
+      "category": "game",
+      "license": "Zlib",
+      "pricing": "open-source",
+      "replaces": "Cube engine games",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "fps",
+        "射击",
+        "地图编辑",
+        "sauerbraten"
+      ],
+      "desc": {
+        "zh": "开源 FPS + 即时地图编辑：Cube 引擎、多人竞技、实时建图。",
+        "en": "An open-source FPS + instant map editing: Cube engine, multiplayer, real-time map building."
+      },
+      "why": {
+        "zh": "FPS 与地图编辑一体：Cube 引擎、多人竞技、实时建图（游戏内直接改地图）。适合 FPS 爱好者与地图创作者。",
+        "en": "FPS and map editing in one: Cube engine, multiplayer, real-time map building (edit maps in-game). For FPS fans and map creators."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "gzdoom",
+      "slug": "gzdoom",
+      "name": "GZDoom",
+      "category": "game",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Doom（增强引擎）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "fps",
+        "doom",
+        "引擎",
+        "gzdoom"
+      ],
+      "desc": {
+        "zh": "Doom 的增强引擎：高分辨率、Mod 支持、网络联机、硬件加速。",
+        "en": "An enhanced Doom engine: high resolution, mod support, network play, hardware acceleration."
+      },
+      "why": {
+        "zh": "Doom 的较佳引擎：高分辨率渲染、海量 Mod、网络联机、硬件加速、跨平台。适合 Doom 爱好者与 Mod 玩家。",
+        "en": "A strong Doom engine: high-res rendering, massive mods, network play, hardware acceleration, cross-platform. For Doom fans and mod players."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "dosbox",
+      "slug": "dosbox",
+      "name": "DOSBox",
+      "category": "game",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "官方 DOS（虚拟化）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "emulator",
+        "dos",
+        "模拟器",
+        "dosbox"
+      ],
+      "desc": {
+        "zh": "开源 DOS 模拟器：运行老 DOS 游戏/软件、可调性能、挂载目录。",
+        "en": "An open-source DOS emulator: runs old DOS games/software, adjustable performance, mount directories."
+      },
+      "why": {
+        "zh": "DOS 游戏/软件的较佳模拟器：运行老 DOS 游戏、可调 CPU 周期、挂载目录、跨平台。适合怀旧游戏与老软件。",
+        "en": "A strong DOS emulator: runs old DOS games, adjustable CPU cycles, mount directories, cross-platform. For retro gaming and old software."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "ppsspp",
+      "slug": "ppsspp",
+      "name": "PPSSPP",
+      "category": "game",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "官方 PSP（模拟）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "emulator",
+        "psp",
+        "模拟器",
+        "ppsspp"
+      ],
+      "desc": {
+        "zh": "开源 PSP 模拟器：高清重放、金手指、手柄支持、跨平台（含移动）。",
+        "en": "An open-source PSP emulator: HD remastering, cheat codes, controller support, cross-platform (including mobile)."
+      },
+      "why": {
+        "zh": "PSP 怀旧模拟器选择：高清重放、金手指、手柄适配、跨平台（含移动）、免费开源。需自备游戏镜像。",
+        "en": "The go-to PSP emulator: HD remastering, cheat codes, controller adaptation, cross-platform (including mobile), free and open-source. Bring your own game images."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "melonds",
+      "slug": "melonds",
+      "name": "melonDS",
+      "category": "game",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "官方 NDS（模拟）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "aliases": [
+        "emulator",
+        "nds",
+        "模拟器",
+        "melonds"
+      ],
+      "desc": {
+        "zh": "开源 NDS 模拟器：双屏模拟、金手指、手柄支持、跨平台。",
+        "en": "An open-source NDS emulator: dual-screen simulation, cheat codes, controller support, cross-platform."
+      },
+      "why": {
+        "zh": "NDS 怀旧模拟器：双屏模拟、金手指、手柄适配、跨平台、免费开源。需自备游戏镜像。",
+        "en": "An NDS emulator: dual-screen simulation, cheat codes, controller adaptation, cross-platform, free and open-source. Bring your own game images."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "gpad",
+      "slug": "gpad",
+      "name": "GPad",
+      "category": "utilities",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "JoyToKey（开源替代）",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "gamepad",
+        "手柄",
+        "映射",
+        "gpad"
+      ],
+      "desc": {
+        "zh": "开源手柄映射：把游戏手柄映射为键盘/鼠标，支持多手柄。",
+        "en": "Open-source gamepad mapping: map gamepads to keyboard/mouse, supports multiple gamepads."
+      },
+      "why": {
+        "zh": "JoyToKey 的开源替代：手柄映射为键盘/鼠标、多手柄支持、配置简单。适合用手柄玩键鼠游戏。",
+        "en": "The open-source JoyToKey alternative: map gamepads to keyboard/mouse, multiple gamepad support, simple config. For playing keyboard/mouse games with a gamepad."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "sdl2",
+      "slug": "sdl2",
+      "name": "SDL2",
+      "category": "dev",
+      "license": "Zlib",
+      "pricing": "open-source",
+      "replaces": "商业游戏引擎（底层库）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "game dev",
+        "多媒体",
+        "库",
+        "sdl2"
+      ],
+      "desc": {
+        "zh": "开源跨平台多媒体库：音频、键盘、手柄、OpenGL、游戏开发底层。",
+        "en": "An open-source cross-platform multimedia library: audio, keyboard, gamepad, OpenGL, game dev foundation."
+      },
+      "why": {
+        "zh": "游戏开发的基础库：跨平台音频/输入/OpenGL、轻量、成熟稳定。大量开源游戏用它（如 0 A.D.、Teeworlds）。",
+        "en": "The foundation library for game development: cross-platform audio/input/OpenGL, lightweight, mature and stable. Used by many open-source games (like 0 A.D., Teeworlds)."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "godot",
+      "slug": "godot",
+      "name": "Godot",
+      "category": "dev",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "Unity / Unreal（开源替代）",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "game engine",
+        "游戏引擎",
+        "开源",
+        "godot"
+      ],
+      "desc": {
+        "zh": "开源游戏引擎：2D/3D、场景系统、可视化脚本、轻量跨平台。",
+        "en": "An open-source game engine: 2D/3D, scene system, visual scripting, lightweight cross-platform."
+      },
+      "why": {
+        "zh": "Unity/Unreal 的开源替代：2D/3D 完整支持、场景系统、可视化脚本（GDScript）、轻量（<100MB）、跨平台、MIT 许可。 indie 开发者常见选择。",
+        "en": "The open-source Unity/Unreal alternative: complete 2D/3D support, scene system, visual scripting (GDScript), lightweight (<100MB), cross-platform, MIT license. A common choice for indie developers."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "scribus",
+      "slug": "scribus",
+      "name": "Scribus",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "InDesign / PageMaker",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "dtp",
+        "publishing",
+        "排版"
+      ],
+      "desc": {
+        "zh": "开源桌面排版软件：页面布局、样式、CMYK、PDF/X 输出，适合杂志与书籍排版。",
+        "en": "Open desktop publishing: layout, styles, CMYK, PDF/X output for magazines and books."
+      },
+      "why": {
+        "zh": "免费 DTP 里较完整的一档；出版级 PDF 输出能力。",
+        "en": "A comprehensive free DTP option with publication-grade PDF output."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "rawtherapee",
+      "slug": "rawtherapee",
+      "name": "RawTherapee",
+      "category": "media",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Lightroom / Capture One",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "raw",
+        "photo"
+      ],
+      "desc": {
+        "zh": "开源 RAW 显影：色彩控制极细，批次处理强，适合追求画质的摄影师。",
+        "en": "Open RAW developer with fine color control and batch processing."
+      },
+      "why": {
+        "zh": "色彩科学优秀；画质党免费 RAW 常见选择之一。",
+        "en": "Excellent color science; a top free RAW choice for quality seekers."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "digikam",
+      "slug": "digikam",
+      "name": "digiKam",
+      "category": "media",
+      "license": "GPL-2.0+",
+      "pricing": "open-source",
+      "replaces": "Lightroom / Apple Photos",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "photo manager",
+        "相册"
+      ],
+      "desc": {
+        "zh": "开源照片管理与编辑：人脸识别、地理标签、重复检测、RAW 编辑（集成 ImageMagick/ufraw）。",
+        "en": "Open photo management: face recognition, geo tags, duplicate detection, RAW editing."
+      },
+      "why": {
+        "zh": "管理向功能较全的免费照片库；大规模照片整理利器。",
+        "en": "A comprehensive free photo library; great for organizing large collections."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "shotwell",
+      "slug": "shotwell",
+      "name": "Shotwell",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Google Photos / Flickr",
+      "platforms": [
+        "linux"
+      ],
+      "aliases": [
+        "photo",
+        "gallery"
+      ],
+      "desc": {
+        "zh": "GNOME 简洁照片管理器：导入、编辑、事件视图，上手几乎零成本。",
+        "en": "Simple GNOME photo manager: import, edit, event view, zero learning curve."
+      },
+      "why": {
+        "zh": "Linux 桌面较顺手的照片管理器；轻量快速。",
+        "en": "The smoothest photo manager on Linux; lightweight and fast."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "nomacs",
+      "slug": "nomacs",
+      "name": "nomacs",
+      "category": "media",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Windows 照片 / XnView",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "viewer",
+        "看图"
+      ],
+      "desc": {
+        "zh": "轻量开源看图器：支持 RAW、PSD、SVG 等 100+ 格式，图像叠加对比。",
+        "en": "Lightweight open viewer: RAW, PSD, SVG and 100+ formats, image comparison."
+      },
+      "why": {
+        "zh": "跨平台看图，格式覆盖广；叠加对比功能独有。",
+        "en": "Cross-platform viewing with broad format coverage and unique comparison tools."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "nomacs-pano",
+      "slug": "nomacs-pano",
+      "name": "Hugin",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Photoshop Photomerge",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "panorama",
+        "stitch",
+        "全景"
+      ],
+      "desc": {
+        "zh": "开源全景图拼接：自动识别接点、控制点手动精调、支持 HDR 与鱼眼。",
+        "en": "Open panorama stitching with automatic control points, HDR and fisheye support."
+      },
+      "why": {
+        "zh": "免费全景拼接标准工具；画质与可控性兼备。",
+        "en": "The standard free panorama stitching tool; both quality and control."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "mkvtoolnix",
+      "slug": "mkvtoolnix",
+      "name": "MKVToolNix",
+      "category": "media",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "mkv",
+        "mux"
+      ],
+      "desc": {
+        "zh": "MKV 封装与拆分工具：混流、抽取轨道、章节、软字幕，无损重组。",
+        "en": "MKV multiplexing toolkit: mix streams, extract tracks, chapters, soft subtitles."
+      },
+      "why": {
+        "zh": "处理 MKV 的标准工具；无损拆合轨道。",
+        "en": "The standard MKV toolkit; lossless track splitting and merging."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "iina",
+      "slug": "iina",
+      "name": "IINA",
+      "category": "media",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "VLC",
+      "platforms": [
+        "macos"
+      ],
+      "aliases": [
+        "player",
+        "mac"
+      ],
+      "desc": {
+        "zh": "macOS 原生风格播放器：基于 mpv，触控板手势、画中画、在线字幕一应俱全。",
+        "en": "macOS-native player built on mpv: gestures, PiP, online subtitles."
+      },
+      "why": {
+        "zh": "Mac 上看片的较佳免费方案；体验贴近原生。",
+        "en": "A practical free way to watch videos on Mac with a native feel."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "anytype",
+      "slug": "anytype",
+      "name": "Anytype",
+      "category": "notes",
+      "license": "Any Source Available License",
+      "pricing": "freemium",
+      "replaces": "Notion",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "notion",
+        "local-first"
+      ],
+      "desc": {
+        "zh": "本地优先的 Notion 式对象笔记：端到端加密同步、对象关系、模板生态。",
+        "en": "Local-first Notion-like object notes: E2E sync, object relations, templates."
+      },
+      "why": {
+        "zh": "本地存储+同步架构先进；对象化组织能力强。",
+        "en": "Advanced local-first sync architecture; strong object-based organization."
+      },
+      "freeLimit": "同步与多设备订阅付费；核心功能免费。"
+    },
+    {
+      "id": "zim",
+      "slug": "zim",
+      "name": "Zim",
+      "category": "notes",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "wiki",
+        "desktop"
+      ],
+      "desc": {
+        "zh": "桌面维基风格笔记：页面链接、插件（表格/数学/绘图）、纯文本存储。",
+        "en": "Desktop wiki-style notes: page links, plugins, plain-text storage."
+      },
+      "why": {
+        "zh": "轻量、离线、可移植；适合个人知识库。",
+        "en": "Lightweight, offline and portable; great for a personal knowledge base."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "notesnook",
+      "slug": "notesnook",
+      "name": "Notesnook",
+      "category": "notes",
+      "license": "AGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Standard Notes",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "encrypted",
+        "note"
+      ],
+      "desc": {
+        "zh": "开源端到端加密笔记：富文本+markdown、待办、笔记分享，界面现代。",
+        "en": "Open E2E encrypted notes: rich text + markdown, todos, sharing, modern UI."
+      },
+      "why": {
+        "zh": "免费开源里体验较现代的一档；无广告。",
+        "en": "A modern experience among free open notes; ad-free."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "github-desktop",
+      "slug": "github-desktop",
+      "name": "GitHub Desktop",
+      "category": "dev",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "aliases": [
+        "git",
+        "github"
+      ],
+      "desc": {
+        "zh": "GitHub 官方图形客户端：分支、提交、PR 全流程可视化，新手友好。",
+        "en": "GitHub's official Git client: visual branching, commits, PRs, beginner-friendly."
+      },
+      "why": {
+        "zh": "图形化 Git 较易上手；与 GitHub 深度集成。",
+        "en": "The easiest entry into graphical Git; deeply integrated with GitHub."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "sourcetree",
+      "slug": "sourcetree",
+      "name": "Sourcetree",
+      "category": "dev",
+      "license": "专有（免费）",
+      "pricing": "freemium",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "aliases": [
+        "git",
+        "gui"
+      ],
+      "desc": {
+        "zh": "Atlassian 免费 Git 图形客户端：分支视图、交互式 rebase、多仓库管理。",
+        "en": "Atlassian's free Git GUI: branch views, interactive rebase, multi-repo."
+      },
+      "why": {
+        "zh": "免费图形客户端里功能较全的一档。",
+        "en": "A comprehensive free Git GUI on the market."
+      },
+      "freeLimit": "免费使用；付费版解锁部分企业功能。"
+    },
+    {
+      "id": "sublime-text",
+      "slug": "sublime-text",
+      "name": "Sublime Text",
+      "category": "dev",
+      "license": "专有（无限期试用）",
+      "pricing": "freemium",
+      "replaces": "VS Code",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "editor",
+        "speed"
+      ],
+      "desc": {
+        "zh": "极快轻量代码编辑器：启动秒开、大文件流畅；付费软件但试用不限期。",
+        "en": "Extremely fast lightweight editor: instant start, smooth on large files."
+      },
+      "why": {
+        "zh": "大文件与老机器上的较佳选择之一。",
+        "en": "One of the solid choices for large files and old machines."
+      },
+      "freeLimit": "试用不限期；正式版买断 $99。"
+    },
+    {
+      "id": "notepadpp",
+      "slug": "notepadpp",
+      "name": "Notepad++",
+      "category": "dev",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "记事本",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "text",
+        "editor"
+      ],
+      "desc": {
+        "zh": "Windows 经典轻量文本编辑器：插件丰富、宏录制、大文件支持，启动极快。",
+        "en": "Classic lightweight Windows editor: plugins, macros, large files, instant start."
+      },
+      "why": {
+        "zh": "Windows 上较顺手的记事本替代；纯开源。",
+        "en": "The convenient Notepad replacement on Windows; purely open source."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "htop",
+      "slug": "htop",
+      "name": "htop",
+      "category": "dev",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "任务管理器",
+      "platforms": [
+        "linux"
+      ],
+      "aliases": [
+        "monitor",
+        "process"
+      ],
+      "desc": {
+        "zh": "终端交互式进程监控：树形视图、鼠标操作、颜色标注，Linux 服务器标配。",
+        "en": "Interactive terminal process monitor: tree view, mouse support, color coding."
+      },
+      "why": {
+        "zh": "Linux 运维常用工具；轻量直观。",
+        "en": "The first tool for Linux operations; lightweight and intuitive."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "btop",
+      "slug": "btop",
+      "name": "btop",
+      "category": "dev",
+      "license": "Apache-2.0",
+      "pricing": "open-source",
+      "replaces": "htop",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "monitor",
+        "dashboard"
+      ],
+      "desc": {
+        "zh": "现代化终端监控仪表：CPU/内存/网络/进程一屏全览，支持鼠标与主题。",
+        "en": "Modern terminal dashboard: CPU/memory/network/process at a glance, themable."
+      },
+      "why": {
+        "zh": "比 htop 信息密度更高、界面更现代。",
+        "en": "Higher information density and a more modern interface than htop."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "neofetch",
+      "slug": "neofetch",
+      "name": "Neofetch",
+      "category": "dev",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "info",
+        "terminal"
+      ],
+      "desc": {
+        "zh": "终端显示系统信息：发行版 logo、硬件、shell 等；截图分享常用。",
+        "en": "Terminal system info: distro logo, hardware, shell; great for screenshots."
+      },
+      "why": {
+        "zh": "终端装 X 标配；输出美观可定制。",
+        "en": "The standard for terminal eye candy; beautiful and customizable output."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "wireshark",
+      "slug": "wireshark",
+      "name": "Wireshark",
+      "category": "dev",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "Fiddler / tcpdump",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "packet",
+        "network"
+      ],
+      "desc": {
+        "zh": "开源网络协议分析器：实时抓包、深度解码、过滤器强大，网络排错标准工具。",
+        "en": "Open protocol analyzer: live capture, deep decoding, powerful filters."
+      },
+      "why": {
+        "zh": "网络分析的行业标准；排错、安全、学习必备。",
+        "en": "The industry standard for network analysis; essential for debugging and learning."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "nmap",
+      "slug": "nmap",
+      "name": "Nmap",
+      "category": "dev",
+      "license": "NPSL",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "scanner",
+        "security"
+      ],
+      "desc": {
+        "zh": "网络发现与安全扫描：主机发现、端口扫描、服务识别、脚本引擎（NSE）。",
+        "en": "Network discovery and security scanning: host discovery, ports, service detection, NSE."
+      },
+      "why": {
+        "zh": "网络安全审计的基础工具；合法合规前提下使用。",
+        "en": "The foundational tool for security auditing; use within legal bounds."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "zerotier",
+      "slug": "zerotier",
+      "name": "ZeroTier",
+      "category": "dev",
+      "license": "BUSL-1.1",
+      "pricing": "open-source",
+      "replaces": "Tailscale",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "vpn",
+        "lan"
+      ],
+      "desc": {
+        "zh": "P2P 虚拟组网：设备间像在同一局域网，免费层足够个人使用。",
+        "en": "P2P virtual networking: devices behave like on the same LAN, generous free tier."
+      },
+      "why": {
+        "zh": "远程访问内网设备的免费方案；无需公网 IP。",
+        "en": "A free solution for remote access to LAN devices; no public IP needed."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "hwinfo",
+      "slug": "hwinfo",
+      "name": "HWiNFO",
+      "category": "dev",
+      "license": "专有（免费）",
+      "pricing": "free",
+      "replaces": "—",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "monitor",
+        "sensors"
+      ],
+      "desc": {
+        "zh": "深度硬件信息与传感器监控：温度、功耗、风扇、电压全读数，免费。",
+        "en": "Deep hardware info and sensor monitoring: temps, power, fans, voltages."
+      },
+      "why": {
+        "zh": "装机与超频必备；传感器数据较全。",
+        "en": "Essential for building and overclocking; a comprehensive sensor data."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "crystaldiskinfo",
+      "slug": "crystaldiskinfo",
+      "name": "CrystalDiskInfo",
+      "category": "dev",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "smart",
+        "disk"
+      ],
+      "desc": {
+        "zh": "开源硬盘 S.M.A.R.T. 健康监控：温度、读写量、健康度预警，硬盘寿命一目了然。",
+        "en": "Open S.M.A.R.T. monitor: temps, workload, health alerts for drives."
+      },
+      "why": {
+        "zh": "硬盘健康常用工具；预警及时。",
+        "en": "The first tool for drive health; timely warnings."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "memtest86",
+      "slug": "memtest86",
+      "name": "MemTest86",
+      "category": "dev",
+      "license": "专有（个人免费）",
+      "pricing": "free",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "aliases": [
+        "memory",
+        "test"
+      ],
+      "desc": {
+        "zh": "内存稳定性检测标准工具：U 盘启动全面测试，排查蓝屏、死机根源。",
+        "en": "Standard memory stress test: USB boot, full pattern tests, finds bad RAM."
+      },
+      "why": {
+        "zh": "内存故障排查的常用工具；免费个人使用。",
+        "en": "The only authoritative tool for memory fault diagnosis; free for personal use."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "ventoy",
+      "slug": "ventoy",
+      "name": "Ventoy",
+      "category": "dev",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Rufus",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "aliases": [
+        "usb",
+        "boot"
+      ],
+      "desc": {
+        "zh": "开源多 ISO 启动盘制作：U 盘装一次 Ventoy，ISO 文件直接拖进去就能启动。",
+        "en": "Open multi-ISO bootable USB: install once, drag ISOs, boot directly."
+      },
+      "why": {
+        "zh": "做启动盘革命性工具；一次制作终身受益。",
+        "en": "A revolutionary tool for bootable USBs; make once, use forever."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "rufus",
+      "slug": "rufus",
+      "name": "Rufus",
+      "category": "dev",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "usb",
+        "boot"
+      ],
+      "desc": {
+        "zh": "轻量启动盘制作工具：ISO 写入、分区方案、Windows To Go，免费无广告。",
+        "en": "Lightweight bootable USB tool: ISO writing, partitions, Windows To Go."
+      },
+      "why": {
+        "zh": "Windows 启动盘制作较快较稳的方案。",
+        "en": "A fast and reliable Windows bootable USB tool."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "peazip",
+      "slug": "peazip",
+      "name": "PeaZip",
+      "category": "dev",
+      "license": "LGPL-3.0",
+      "pricing": "open-source",
+      "replaces": "7-Zip",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "aliases": [
+        "archive",
+        "cross"
+      ],
+      "desc": {
+        "zh": "开源跨平台压缩管理器：支持 180+ 格式、分卷、批量、加密，界面比 7-Zip 现代。",
+        "en": "Open cross-platform archive manager: 180+ formats, splits, batch, encryption."
+      },
+      "why": {
+        "zh": "格式覆盖最广的免费压缩工具之一。",
+        "en": "One of the free archivers with the widest format coverage."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "alacritty",
+      "slug": "alacritty",
+      "name": "Alacritty",
+      "category": "dev",
+      "license": "Apache-2.0",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "terminal",
+        "gpu"
+      ],
+      "desc": {
+        "zh": "GPU 加速终端：渲染极快、零配置开箱即用，适合键盘流用户。",
+        "en": "GPU-accelerated terminal: blazing rendering, zero config, keyboard-first."
+      },
+      "why": {
+        "zh": "终端响应速度较快；跨平台一致体验。",
+        "en": "First-tier terminal responsiveness; consistent cross-platform experience."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "kitty",
+      "slug": "kitty",
+      "name": "Kitty",
+      "category": "dev",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "terminal",
+        "tabs"
+      ],
+      "desc": {
+        "zh": "GPU 终端：标签、分屏、图片协议、连字支持，功能与性能兼顾。",
+        "en": "GPU terminal: tabs, splits, image protocol, ligatures, fast."
+      },
+      "why": {
+        "zh": "功能较全的开源终端之一；可显示图片。",
+        "en": "One of the feature-rich open terminals; can display images."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "files",
+      "slug": "files",
+      "name": "Files",
+      "category": "dev",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Windows 资源管理器",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "explorer",
+        "files"
+      ],
+      "desc": {
+        "zh": "现代 Windows 文件管理器：标签页、双栏、云盘集成、Fluent 设计，开源社区维护。",
+        "en": "Modern file explorer: tabs, dual pane, cloud integration, Fluent design."
+      },
+      "why": {
+        "zh": "颜值与效率兼得的资源管理器替代。",
+        "en": "A file explorer alternative balancing looks and efficiency."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "windows-terminal",
+      "slug": "windows-terminal",
+      "name": "Windows Terminal",
+      "category": "dev",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "CMD / PowerShell",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "terminal",
+        "cmd"
+      ],
+      "desc": {
+        "zh": "微软开源现代终端：多标签、分屏、GPU 渲染、主题，Windows 默认终端候选。",
+        "en": "Microsoft's open modern terminal: tabs, splits, GPU rendering, themes."
+      },
+      "why": {
+        "zh": "Windows 终端体验质变；开源免费。",
+        "en": "A qualitative change in the Windows terminal experience; open source and free."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "testdisk",
+      "slug": "testdisk",
+      "name": "TestDisk",
+      "category": "dev",
+      "license": "GPL-2.0+",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "recovery",
+        "partition"
+      ],
+      "desc": {
+        "zh": "开源分区恢复与文件修复：找回丢失分区、修复引导扇区、恢复删除文件。",
+        "en": "Open partition recovery and repair: lost partitions, boot sectors, deleted files."
+      },
+      "why": {
+        "zh": "数据恢复免费王牌；配合 PhotoRec 使用。",
+        "en": "The ace of free data recovery; use with PhotoRec."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "photorec",
+      "slug": "photorec",
+      "name": "PhotoRec",
+      "category": "dev",
+      "license": "GPL-2.0+",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "recovery",
+        "files"
+      ],
+      "desc": {
+        "zh": "开源文件雕刻恢复：按文件特征从磁盘 carving，无视文件系统损坏，恢复照片文档利器。",
+        "en": "Open file carving recovery: signature-based recovery regardless of filesystem state."
+      },
+      "why": {
+        "zh": "照片与文档恢复成功率高；完全免费。",
+        "en": "High success rate for photo and document recovery; fully free."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "cpulimit",
+      "slug": "cpulimit",
+      "name": "cpulimit",
+      "category": "dev",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "linux"
+      ],
+      "aliases": [
+        "cpu",
+        "limit"
+      ],
+      "desc": {
+        "zh": "限制进程 CPU 占用率：防止编译/下载占满核心，轻量易用的 Linux 工具。",
+        "en": "Cap a process CPU usage: keep builds/downloads from hogging cores."
+      },
+      "why": {
+        "zh": "简单有效的 CPU 限流方案。",
+        "en": "A simple and effective CPU throttling solution."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "motrix",
+      "slug": "motrix",
+      "name": "Motrix",
+      "category": "dev",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "IDM / Thunder",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "download",
+        "aria2"
+      ],
+      "desc": {
+        "zh": "开源全能下载器：HTTP/FTP/BitTorrent/Magnet，界面清爽，aria2 内核。",
+        "en": "Open all-in-one downloader: HTTP/FTP/BT/Magnet, clean UI, aria2 core."
+      },
+      "why": {
+        "zh": "免费无广告下载器；界面现代。",
+        "en": "A free ad-free downloader with a modern interface."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "transmission",
+      "slug": "transmission",
+      "name": "Transmission",
+      "category": "network",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "aliases": [
+        "torrent",
+        "light"
+      ],
+      "desc": {
+        "zh": "极简开源 BT 客户端：守护进程模式、远程 Web 界面，NAS 与服务器常见选择。",
+        "en": "Minimal open torrent client: daemon mode, remote web UI, great for NAS."
+      },
+      "why": {
+        "zh": "轻量省资源；服务器场景标配。",
+        "en": "Lightweight and resource-friendly; standard for servers."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "filezilla",
+      "slug": "filezilla",
+      "name": "FileZilla",
+      "category": "network",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "WinSCP",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "ftp",
+        "sftp"
+      ],
+      "desc": {
+        "zh": "开源 FTP/SFTP 客户端：站点管理、断点续传、队列，跨平台一致。",
+        "en": "Open FTP/SFTP client: site manager, resume, queue, cross-platform."
+      },
+      "why": {
+        "zh": "FTP 传输免费标准；稳定可靠。",
+        "en": "The free standard for FTP transfer; stable and reliable."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "winscp",
+      "slug": "winscp",
+      "name": "WinSCP",
+      "category": "network",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "FileZilla",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "ftp",
+        "sftp",
+        "windows"
+      ],
+      "desc": {
+        "zh": "Windows 开源 SFTP/SCP/WebDAV 客户端：图形拖拽、脚本自动化、密钥管理。",
+        "en": "Windows open SFTP client: drag-drop, scripting, key management."
+      },
+      "why": {
+        "zh": "Windows 上 SFTP 体验较好的一档；支持脚本。",
+        "en": "A strong SFTP experience on Windows; scripting supported."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "rclone",
+      "slug": "rclone",
+      "name": "rclone",
+      "category": "network",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "cloud",
+        "sync"
+      ],
+      "desc": {
+        "zh": "命令行云存储同步：70+ 云盘互转、挂载、加密、批量传输，云盘瑞士军刀。",
+        "en": "Command-line cloud sync: 70+ providers, mount, crypt, batch transfer."
+      },
+      "why": {
+        "zh": "云盘管理自动化必备；免费开源。",
+        "en": "Essential for cloud automation; free and open source."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "openvpn",
+      "slug": "openvpn",
+      "name": "OpenVPN",
+      "category": "network",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "vpn",
+        "ssl"
+      ],
+      "desc": {
+        "zh": "老牌开源 VPN：TLS/SSL 加密、穿越 NAT 能力强、全平台客户端成熟。",
+        "en": "Established open VPN: TLS/SSL, NAT traversal, mature clients."
+      },
+      "why": {
+        "zh": "兼容性较好的一档；企业环境常用。",
+        "en": "The widely compatible option; common in enterprises."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "proxychains",
+      "slug": "proxychains",
+      "name": "ProxyChains",
+      "category": "network",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "aliases": [
+        "proxy",
+        "chain"
+      ],
+      "desc": {
+        "zh": "强制程序走代理：支持多级代理链与 UDP，命令行工具代理化方案。",
+        "en": "Force programs through proxies: multi-hop chains, UDP support."
+      },
+      "why": {
+        "zh": "给任意命令行工具加代理的通用方案。",
+        "en": "A universal solution for proxying command-line tools."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "seahorse",
+      "slug": "seahorse",
+      "name": "Seahorse",
+      "category": "security",
+      "license": "GPL-2.0+",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "linux"
+      ],
+      "aliases": [
+        "gpg",
+        "keys"
+      ],
+      "desc": {
+        "zh": "GNOME 密钥管理前端：GPG 密钥、密码存储、智能卡，图形化操作。",
+        "en": "GNOME key management front-end: GPG keys, passwords, smart cards."
+      },
+      "why": {
+        "zh": "给 GPG 一个体面的图形界面。",
+        "en": "Gives GPG a decent graphical interface."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "clamav",
+      "slug": "clamav",
+      "name": "ClamAV",
+      "category": "security",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "antivirus",
+        "scanner"
+      ],
+      "desc": {
+        "zh": "开源杀毒引擎：邮件网关、文件服务器扫描、命令行查杀，开源安全基石。",
+        "en": "Open antivirus engine: mail gateways, file servers, CLI scanning."
+      },
+      "why": {
+        "zh": "服务器与邮件场景免费杀毒标准。",
+        "en": "The free antivirus standard for servers and mail gateways."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "rkhunter",
+      "slug": "rkhunter",
+      "name": "rkhunter",
+      "category": "security",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "linux"
+      ],
+      "aliases": [
+        "rootkit",
+        "audit"
+      ],
+      "desc": {
+        "zh": "Linux 后门与 rootkit 检查：比对校验和、检查隐藏文件与进程、日志扫描。",
+        "en": "Linux rootkit checker: checksums, hidden files/processes, log scan."
+      },
+      "why": {
+        "zh": "服务器安全巡检免费工具。",
+        "en": "A free tool for server security patrols; clear output."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "lynis",
+      "slug": "lynis",
+      "name": "Lynis",
+      "category": "security",
+      "license": "GPL-3.0（部分 BSD）",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "linux"
+      ],
+      "aliases": [
+        "audit",
+        "hardening"
+      ],
+      "desc": {
+        "zh": "Linux/Unix 安全审计工具：系统加固检查、合规扫描、建议报告，一键体检。",
+        "en": "Security audit for Linux/Unix: hardening checks, compliance scans, reports."
+      },
+      "why": {
+        "zh": "服务器安全自查较快方式；输出清晰。",
+        "en": "A fast way to self-audit server security; clear reports."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "greenshot",
+      "slug": "greenshot",
+      "name": "Greenshot",
+      "category": "utilities",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows"
+      ],
+      "aliases": [
+        "screenshot"
+      ],
+      "desc": {
+        "zh": "轻量开源截图工具：区域/窗口截图、简单标注、快速保存，启动快。",
+        "en": "Lightweight open screenshotter: region/window capture, simple annotation."
+      },
+      "why": {
+        "zh": "简单需求的较快方案；免费无广告。",
+        "en": "A fast option for simple needs; free with no ads."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "cpufetch",
+      "slug": "cpufetch",
+      "name": "CPU-X",
+      "category": "utilities",
+      "license": "GPL-2.0+",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "linux"
+      ],
+      "aliases": [
+        "hardware",
+        "info"
+      ],
+      "desc": {
+        "zh": "Linux 硬件信息工具：CPU、内存、主板、传感器，界面简洁输出完整。",
+        "en": "Linux hardware inspector: CPU, memory, board, sensors, concise output."
+      },
+      "why": {
+        "zh": "Linux 上 neofetch 的深度补充。",
+        "en": "A deep complement to neofetch on Linux."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "ungoogled-chromium",
+      "slug": "ungoogled-chromium",
+      "name": "Ungoogled Chromium",
+      "category": "browser",
+      "license": "BSD-3.0",
+      "pricing": "open-source",
+      "replaces": "Chrome",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "chromium",
+        "privacy"
+      ],
+      "desc": {
+        "zh": "去除谷歌服务的 Chromium 构建：无集成、无遥测，适合注重隐私的开发者。",
+        "en": "Chromium build without Google integration: no integrations, no telemetry."
+      },
+      "why": {
+        "zh": "纯净 Chromium 体验；开发者友好。",
+        "en": "A pure Chromium experience; developer-friendly."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "step",
+      "slug": "step",
+      "name": "STEP",
+      "category": "edu",
+      "license": "GPL-2.0+",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "physics",
+        "simulation"
+      ],
+      "desc": {
+        "zh": "开源物理交互模拟：力学、电磁、光学实验可拖拽交互，理解抽象概念。",
+        "en": "Open interactive physics: mechanics, EM, optics experiments you can drag."
+      },
+      "why": {
+        "zh": "物理概念可视化教学利器；免费。",
+        "en": "A powerful tool for visualizing physics concepts; free."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "pencil",
+      "slug": "pencil",
+      "name": "Pencil",
+      "category": "design",
+      "license": "开源（EPL）",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "mockup",
+        "wireframe"
+      ],
+      "desc": {
+        "zh": "开源线框图与原型工具：拖拽组件、低保真设计，适合早期产品草图。",
+        "en": "Open wireframing and prototyping: drag components, low-fidelity sketches."
+      },
+      "why": {
+        "zh": "免费原型工具；轻量够用。",
+        "en": "A free prototyping tool; lightweight and sufficient."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "jabref",
+      "slug": "jabref",
+      "name": "JabRef",
+      "category": "notes",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "bibtex",
+        "latex"
+      ],
+      "desc": {
+        "zh": "开源 BibTeX 文献管理：LaTeX 工作流集成、去重、分组，开发者学术常用。",
+        "en": "Open BibTeX manager: LaTeX integration, dedup, grouping."
+      },
+      "why": {
+        "zh": "LaTeX 用户文献管理标准；开源免费。",
+        "en": "The standard reference manager for LaTeX users; open source and free."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "gsmartcontrol",
+      "slug": "gsmartcontrol",
+      "name": "GSmartControl",
+      "category": "system",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "CrystalDiskInfo",
+      "platforms": [
+        "linux"
+      ],
+      "aliases": [
+        "smart",
+        "disk",
+        "硬盘"
+      ],
+      "desc": {
+        "zh": "开源硬盘 S.M.A.R.T. 图形前端：健康状态、温度、自检，Linux 桌面标配。",
+        "en": "Open S.M.A.R.T. GUI front-end: health, temps, self-tests; Linux desktop standard."
+      },
+      "why": {
+        "zh": "给 smartmontools 一个体面的图形界面；免费开源。",
+        "en": "A proper GUI for smartmontools; free and open source."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "smartmontools",
+      "slug": "smartmontools",
+      "name": "smartmontools",
+      "category": "system",
+      "license": "GPL-2.0",
+      "pricing": "open-source",
+      "replaces": "—",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "smart",
+        "cli",
+        "硬盘"
+      ],
+      "desc": {
+        "zh": "命令行硬盘 S.M.A.R.T. 监控与自检：跨平台、脚本化、服务器巡检标配。",
+        "en": "Command-line S.M.A.R.T. monitor and self-tests: cross-platform, scriptable."
+      },
+      "why": {
+        "zh": "服务器硬盘健康巡检标准；配合 cron 自动报警。",
+        "en": "The standard for server drive health checks; pair with cron for alerts."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "excalidraw",
+      "slug": "excalidraw",
+      "name": "Excalidraw",
+      "category": "utilities",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "Miro / Lucidchart",
+      "platforms": [
+        "web"
+      ],
+      "aliases": [
+        "whiteboard",
+        "diagram",
+        "手绘",
+        "白板"
+      ],
+      "desc": {
+        "zh": "开源手绘风格白板：即时协作、无需登录、导出 PNG/SVG，画图较快路径。",
+        "en": "Open hand-drawn whiteboard: instant collaboration, no login, PNG/SVG export."
+      },
+      "why": {
+        "zh": "画流程图/草图较快工具；免费无需注册。",
+        "en": "A fast way to sketch diagrams; free, no signup."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "todoist",
+      "slug": "todoist",
+      "name": "Todoist",
+      "category": "utilities",
+      "license": "Proprietary",
+      "pricing": "freemium",
+      "replaces": "Microsoft To Do",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "aliases": [
+        "todo",
+        "task",
+        "gtd",
+        "任务"
+      ],
+      "desc": {
+        "zh": "跨平台任务管理：自然语言添加、项目、标签、过滤器，免费版满足个人。",
+        "en": "Cross-platform task manager: natural language, projects, labels, filters."
+      },
+      "why": {
+        "zh": "任务管理免费常见选择之一；自然语言输入高效。",
+        "en": "One of the free task managers; natural-language input is efficient."
+      },
+      "freeLimit": "免费版 5 个项目；高级功能（过滤器/日历）订阅。"
+    },
+    {
+      "id": "figjam",
+      "slug": "figjam",
+      "name": "FigJam",
+      "category": "utilities",
+      "license": "Proprietary",
+      "pricing": "freemium",
+      "replaces": "Miro",
+      "platforms": [
+        "web"
+      ],
+      "aliases": [
+        "whiteboard",
+        "collab",
+        "brainstorm"
+      ],
+      "desc": {
+        "zh": "Figma 旗下协作白板：头脑风暴、流程图、投票，免费版够用。",
+        "en": "Figma's collaborative whiteboard: brainstorming, diagrams, voting."
+      },
+      "why": {
+        "zh": "设计团队白板常见选择；与 Figma 无缝协作。",
+        "en": "The whiteboard of choice for design teams; seamless with Figma."
+      },
+      "freeLimit": "免费版 3 个协作白板。"
+    },
+    {
+      "id": "cursor",
+      "slug": "cursor",
+      "name": "Cursor",
+      "category": "utilities",
+      "license": "Proprietary",
+      "pricing": "freemium",
+      "replaces": "VS Code",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "ai",
+        "editor",
+        "code",
+        "编程"
+      ],
+      "desc": {
+        "zh": "AI 代码编辑器：基于 VS Code，内置 AI 补全/重构/聊天，个人免费版够用。",
+        "en": "AI code editor built on VS Code: completion, refactor, chat; free tier."
+      },
+      "why": {
+        "zh": "AI 编程体验较好的一档；VS Code 插件可迁移。",
+        "en": "A solid AI coding experience; VS Code extensions migrate over."
+      },
+      "freeLimit": "免费版 AI 请求数有限；Pro 订阅 $20/月。"
+    },
+    {
+      "id": "notefast-app",
+      "slug": "notefast-app",
+      "name": "NoteFast",
+      "category": "utilities",
+      "license": "MIT",
+      "pricing": "open-source",
+      "replaces": "云端 AI 笔记服务",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "aliases": [
+        "notefast",
+        "notes",
+        "knowledge base",
+        "笔记",
+        "知识库",
+        "markdown",
+        "RAG",
+        "MCP"
+      ],
+      "desc": {
+        "zh": "AI 原生的自托管 Markdown 知识库：自动索引与关联笔记，支持混合检索、带引用 RAG 对话、MCP，单文件 SQLite 存储。",
+        "en": "An AI-native, self-hosted Markdown knowledge base: automatic indexing and linking, hybrid search, cited RAG chat and MCP, stored in a single SQLite file."
+      },
+      "why": {
+        "zh": "想把个人笔记交给 AI 检索、又不愿把数据放到云端：NoteFast 可本地运行，提供 Windows/macOS 客户端与 Docker 版，并开放 MCP 给外部 Agent。",
+        "en": "For people who want AI retrieval over personal notes without handing data to a cloud: NoteFast runs locally with Windows/macOS clients, a Docker option and MCP access for external agents."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "qcubed",
+      "slug": "qcubed",
+      "name": "QCubed",
+      "category": "media",
+      "license": "GPL-3.0",
+      "pricing": "open-source",
+      "replaces": "Audacity",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "aliases": [
+        "audio",
+        "edit",
+        "音频"
+      ],
+      "desc": {
+        "zh": "开源轻量音频编辑器：剪辑、效果、批量处理，基于 Qt，跨平台。",
+        "en": "Open lightweight audio editor: cut, effects, batch processing, Qt-based, cross-platform."
+      },
+      "why": {
+        "zh": "比 Audacity 轻快；日常剪辑够用。",
+        "en": "Lighter than Audacity; enough for everyday editing."
+      },
+      "freeLimit": null
+    },
+    {
+      "id": "pdf24",
+      "slug": "pdf24",
+      "name": "PDF24",
+      "category": "office",
+      "license": "Proprietary（免费）",
+      "pricing": "free",
+      "replaces": "Adobe Acrobat",
+      "platforms": [
+        "windows",
+        "web"
+      ],
+      "aliases": [
+        "pdf",
+        "merge",
+        "split",
+        "压缩"
+      ],
+      "desc": {
+        "zh": "免费 PDF 工具集：合并、分割、压缩、转换、OCR，网页版+桌面版，无水印。",
+        "en": "Free PDF toolkit: merge, split, compress, convert, OCR; web + desktop, no watermark."
+      },
+      "why": {
+        "zh": "日常 PDF 处理免费全能；无水印是最大优势。",
+        "en": "A free all-rounder for everyday PDFs; no watermark is the big win."
+      },
+      "freeLimit": null
+    }
+  ]
+}

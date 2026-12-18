@@ -1,0 +1,16 @@
+{
+  "name": "软件库 · 热门软件的免费开源替代 | netcn.org",
+  "short_name": "软件库",
+  "description": "对照热门软件，推荐免费、开源的替代品；按分类、平台与收费模式筛选。",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "id": "/",
+  "display": "standalone",
+  "background_color": "#fafbfc",
+  "theme_color": "#7c3aed",
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

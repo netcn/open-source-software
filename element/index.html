@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-nc-lang="zh">
+<head>
+<meta charset="utf-8"><script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#7c3aed">
+<title>Element · Element Matrix 通讯 | 软件库</title>
+<meta name="description" content="去中心化通讯协议 Matrix 的官方客户端：端到端加密、可自托管服务器、跨平台。">
+<link rel="canonical" href="https://soft.netcn.org/element/">
+<meta property="og:title" content="Element · 软件库">
+<meta property="og:description" content="去中心化通讯协议 Matrix 的官方客户端：端到端加密、可自托管服务器、跨平台。">
+<meta property="og:url" content="https://soft.netcn.org/element/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="软件库">
+<meta property="og:image" content="https://soft.netcn.org/assets/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Element · 软件库">
+<meta name="twitter:description" content="去中心化通讯协议 Matrix 的官方客户端：端到端加密、可自托管服务器、跨平台。">
+<meta name="twitter:image" content="https://soft.netcn.org/assets/icon-512.png">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Element","description":"去中心化通讯协议 Matrix 的官方客户端：端到端加密、可自托管服务器、跨平台。","url":"https://soft.netcn.org/element/","downloadUrl":"https://element.io/","operatingSystem":"Windows, macOS, Linux, Android, iOS, Web","applicationCategory":"UtilitiesApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+<link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+<script src="/shell/shell.js?v=20261218a2" defer></script>
+<style>
+
+/* ===== 软件库主题：紫色系（区别于其他站）+ 暗色适配 ===== */
+:root{--soft-ac:#7c3aed;--soft-ac2:#a78bfa;--soft-soft:rgba(124,58,237,.09)}
+[data-theme="dark"]{--soft-ac:#a78bfa;--soft-ac2:#c4b5fd;--soft-soft:rgba(167,139,250,.14)}
+.soft-main{max-width:1080px;margin:0 auto;padding:14px 16px 64px}
+.soft-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.soft-count{font-size:12.5px;color:var(--nc-ink3);margin:0;text-align:left;white-space:nowrap}
+/* 三级筛选条：复用二级 .nc-subnav 的视觉（药丸、横滚、渐隐、暗色），额外加分组标签 */
+.soft-subnav3 .nc-subnav-inner{align-items:center;gap:4px}
+.soft-subnav3 .soft-subnav-label{flex:0 0 auto;padding:0 2px;color:var(--nc-ink3);font-size:11px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.soft-subnav3 .soft-subnav-sep{flex:0 0 auto;width:1px;height:16px;background:var(--nc-line);margin:0 6px}
+.soft-subnav3 .soft-plat-btn,.soft-subnav3 .soft-prat-btn{position:relative;flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;padding:6px 10px;border:1px solid transparent;border-radius:999px;background:transparent;color:var(--nc-ink2);font-size:12px;font-weight:650;line-height:normal;white-space:nowrap;cursor:pointer;font-family:inherit;transition:color .16s,background .16s}
+.soft-subnav3 .soft-plat-btn::after,.soft-subnav3 .soft-prat-btn::after{content:'';position:absolute;left:0;right:0;top:-8px;bottom:-8px}
+.soft-subnav3 .soft-plat-btn:hover,.soft-subnav3 .soft-prat-btn:hover{color:var(--nc-ac);background:var(--nc-soft)}
+.soft-subnav3 .soft-plat-btn:focus-visible,.soft-subnav3 .soft-prat-btn:focus-visible{outline:2px solid var(--nc-ac);outline-offset:2px}
+.soft-subnav3 .soft-plat-btn.on,.soft-subnav3 .soft-prat-btn.on{color:#fff;background:var(--nc-ac);border-color:var(--nc-ac)}
+[data-theme="dark"] .soft-subnav3 .soft-plat-btn.on,[data-theme="dark"] .soft-subnav3 .soft-prat-btn.on,
+.dark .soft-subnav3 .soft-plat-btn.on,.dark .soft-subnav3 .soft-prat-btn.on{color:#07111f}
+@media (prefers-reduced-motion:reduce){.soft-subnav3 .soft-plat-btn,.soft-subnav3 .soft-prat-btn{transition:none}}
+/* 卡片网格 */
+.soft-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:14px}
+.soft-card{display:flex;flex-direction:column;padding:18px;border:1px solid var(--nc-line);border-radius:16px;text-decoration:none;color:inherit;background:var(--nc-card);box-shadow:0 1px 2px rgba(16,24,40,.04);transition:all .18s;position:relative;overflow:hidden}
+[data-theme="dark"] .soft-card,.dark .soft-card{box-shadow:none}
+.soft-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--soft-ac),var(--soft-ac2));opacity:0;transition:opacity .18s}
+.soft-card:hover{border-color:var(--soft-ac);box-shadow:0 8px 24px rgba(124,58,237,.12);transform:translateY(-2px)}
+.soft-card:hover::before{opacity:1}
+.soft-card.hide{display:none}
+.soft-card-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.soft-card-ic{width:38px;height:38px;border-radius:10px;background:var(--soft-soft);display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0}
+.soft-card h3{margin:0;font-size:16.5px;font-weight:800;letter-spacing:-.01em}
+.soft-card .soft-replaces{font-size:12px;color:var(--nc-ink3);margin-bottom:8px}
+.soft-card p{margin:0 0 12px;font-size:13px;color:var(--nc-ink2);line-height:1.6;flex:1}
+.soft-meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--nc-ink3);align-items:center}
+.soft-plat{display:inline-flex;align-items:center;gap:3px}
+.soft-license{display:inline-block;padding:2px 8px;border-radius:6px;background:var(--soft-soft);color:var(--soft-ac);font-weight:700;font-size:11.5px}
+/* 收费徽标：暗色自适应 */
+.soft-pricing{display:inline-flex;align-items:center;gap:3px;padding:2px 8px;border-radius:6px;font-weight:700;font-size:11.5px}
+.soft-pricing[data-pricing="open-source"]{background:rgba(16,185,129,.14);color:#059669}
+[data-theme="dark"] .soft-pricing[data-pricing="open-source"]{color:#34d399}
+.soft-pricing[data-pricing="free"]{background:rgba(59,130,246,.14);color:#2563eb}
+[data-theme="dark"] .soft-pricing[data-pricing="free"]{color:#60a5fa}
+.soft-pricing[data-pricing="freemium"]{background:rgba(168,85,247,.14);color:#9333ea}
+[data-theme="dark"] .soft-pricing[data-pricing="freemium"]{color:#c084fc}
+.soft-free-limit{font-size:12px;color:var(--nc-ink3);margin:8px 0 0;line-height:1.5;padding-top:8px;border-top:1px dashed var(--nc-line)}
+/* 详情页 */
+.soft-detail{max-width:760px;margin:0 auto}
+.soft-detail-head{padding:20px 0 8px}
+.soft-detail-head h1{font-size:26px;margin:0 0 6px;letter-spacing:-.02em}
+.soft-detail-head .soft-replaces{color:var(--nc-ink3);font-size:14px}
+.soft-section{margin:22px 0}
+.soft-section h2{font-size:17px;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--nc-line)}
+.soft-section p{font-size:14.5px;line-height:1.8;color:var(--nc-ink);margin:0 0 10px}
+.soft-tips{background:var(--soft-soft);border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.7}
+.soft-official{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;background:var(--soft-ac);color:#fff;text-decoration:none;font-weight:700;font-size:14px;margin-top:10px;transition:opacity .16s}
+.soft-official:hover{opacity:.9}
+.soft-back{display:inline-block;margin:16px 0;font-size:13.5px;color:var(--nc-ink2);text-decoration:none}
+.soft-back:hover{color:var(--soft-ac)}
+.soft-cat-head{padding:16px 0 4px}
+.soft-cat-head h1{font-size:24px;margin:0 0 4px;letter-spacing:-.02em}
+.soft-cat-head p{color:var(--nc-ink2);font-size:14px;margin:0}
+.soft-empty{text-align:center;color:var(--nc-ink3);font-size:14px;padding:32px 0;display:none}
+/* 对比/指南/专题 */
+.soft-table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}
+.soft-table th,.soft-table td{border:1px solid var(--nc-line);padding:8px 10px;text-align:left;vertical-align:top}
+.soft-table th{background:var(--soft-soft);font-weight:700}
+.soft-verdict{background:var(--soft-soft);border-left:3px solid var(--soft-ac);border-radius:8px;padding:12px 16px;font-size:14.5px;line-height:1.7;margin:12px 0}
+.soft-note{margin:10px 0;padding:12px 14px;border:1px solid var(--nc-line);border-radius:10px;font-size:13.5px;line-height:1.6}
+.soft-note b{display:block;margin-bottom:4px;color:var(--soft-ac)}
+.soft-list-item{display:flex;gap:10px;align-items:flex-start;margin:10px 0;padding:12px 14px;border:1px solid var(--nc-line);border-radius:10px}
+.soft-list-item a{color:var(--soft-ac);text-decoration:none;font-weight:700}
+.soft-faq{margin:12px 0}
+.soft-faq dt{font-weight:700;font-size:14px;margin:12px 0 4px}
+.soft-faq dd{margin:0 0 10px;font-size:13.5px;line-height:1.6;color:var(--nc-ink2)}
+@media (max-width:760px){.soft-subnav3 .nc-subnav-inner{padding:6px var(--ui-gutter,14px)}.soft-subnav3 .soft-plat-btn,.soft-subnav3 .soft-prat-btn{padding:5px 9px;font-size:11px}}
+@media (max-width:560px){.soft-grid{grid-template-columns:1fr}.soft-table{font-size:12px}.soft-table th,.soft-table td{padding:6px 8px}.soft-main{padding:12px 12px 48px}}
+
+/* soft-content-sections */
+.soft-section{margin:22px 0}
+.soft-section h2{font-size:18px;line-height:1.4;margin:0 0 10px}
+.soft-section>p{font-size:14.5px;line-height:1.75;color:var(--nc-ink2);margin:0}
+.soft-fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 20px}
+.soft-fit{border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.7;border:1px solid var(--nc-line);background:var(--soft-soft);color:var(--nc-ink2)}
+.soft-fit b{display:block;color:var(--nc-ink);margin-bottom:4px}
+.soft-fit p{margin:0}
+.soft-criteria,.soft-steps{padding-left:20px;margin:0;font-size:14px;line-height:1.75;color:var(--nc-ink2);display:grid;gap:6px}
+.soft-pitfalls{display:grid;gap:10px}
+.soft-pitfall{border:1px solid var(--nc-line);border-left:3px solid #d97706;border-radius:10px;padding:10px 12px;background:var(--soft-soft);font-size:13.5px;line-height:1.65;color:var(--nc-ink2)}
+.soft-pitfall b{display:block;color:var(--nc-ink);margin-bottom:2px;font-size:13px}
+.soft-pitfall p{margin:0}
+.soft-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.soft-table-wrap .soft-table{min-width:640px}
+.soft-list-main{display:flex;flex-direction:column;gap:3px;min-width:0}
+.soft-list-item-alt{flex-direction:column;align-items:stretch;gap:8px}
+.soft-alt-line{font-size:12.5px;color:var(--nc-ink3);line-height:1.65;border-top:1px dashed var(--nc-line);padding-top:7px}
+.soft-alt-line a{color:var(--nc-ink);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+@media (max-width:560px){.soft-fit-grid{grid-template-columns:1fr}.soft-section h2{font-size:16px}}
+/* 首页入口条 + 指南/对比/清单入口页 */
+/* 首页工具条：左侧总数 + 右侧指南/对比/清单入口；移动端总数一行、三入口三列等宽 */
+.soft-home-bar{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:8px 0 2px}
+.soft-home-hubs{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.soft-hub-link{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--nc-line);border-radius:10px;background:var(--nc-card);color:var(--nc-ink);text-decoration:none;font-size:13.5px;line-height:1.2;transition:border-color .16s,box-shadow .16s}
+.soft-hub-link:hover{border-color:var(--soft-ac);box-shadow:0 4px 14px rgba(124,58,237,.10)}
+.soft-hub-link b{font-weight:700;color:var(--soft-ac)}
+.soft-hub-link span{color:var(--nc-ink3);font-size:12px}
+.soft-hub-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:12px}
+.soft-hub-card{display:block;padding:16px 18px;border:1px solid var(--nc-line);border-radius:14px;background:var(--nc-card);color:inherit;text-decoration:none;transition:border-color .16s,transform .16s,box-shadow .16s}
+.soft-hub-card:hover{border-color:var(--soft-ac);box-shadow:0 8px 22px rgba(124,58,237,.10);transform:translateY(-2px)}
+.soft-hub-card h3{margin:0 0 6px;font-size:15.5px;line-height:1.45;letter-spacing:-.01em}
+.soft-hub-card p{margin:0;font-size:13px;line-height:1.65;color:var(--nc-ink2)}
+@media (max-width:560px){
+  .soft-hub-list{grid-template-columns:1fr}
+  .soft-home-bar{align-items:stretch;gap:8px;margin:6px 0 0}
+  .soft-home-hubs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%}
+  .soft-hub-link{flex-direction:column;align-items:flex-start;gap:2px;padding:7px 8px;min-width:0;font-size:12.5px}
+  .soft-hub-link b{font-size:12.5px;white-space:nowrap}
+  .soft-hub-link span{font-size:10.5px;white-space:nowrap}
+}
+
+</style>
+</head>
+<body>
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="soft" aria-label="netcn 站点">
+<a class="nc-brand" href="/"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt"><span class="soft-bi" data-zh="软件库" data-en="Software">软件库</span></span></a>
+<nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="/" data-nc-to="soft" aria-current="page">软件库</a><a href="https://tools.netcn.org/" data-nc-to="tools">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+<div class="nc-search has-icon"><span class="search-icon" aria-hidden="true">⌕</span><input type="search" id="ncSearch" placeholder="搜索软件，如 浏览器、笔记…" data-zh="搜索软件，如 浏览器、笔记…" data-en="Search software, e.g. browser, notes…" aria-label="搜索软件" role="combobox" aria-expanded="false" aria-controls="ncSuggest" aria-autocomplete="list" autocomplete="off"></div>
+<div class="nc-tools"><button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button><button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button></div>
+</nav>
+<nav class="nc-subnav" aria-label="软件分类"><div class="nc-subnav-inner">
+<a href="/" data-cat=""><span class="soft-bi" data-zh="全部" data-en="All">全部</span></a>
+<a href="/browser/" data-cat="browser"><span class="soft-bi" data-zh="浏览器" data-en="Browsers">浏览器</span></a>
+<a href="/office/" data-cat="office"><span class="soft-bi" data-zh="办公与效率" data-en="Office &amp; Productivity">办公与效率</span></a>
+<a href="/notes/" data-cat="notes"><span class="soft-bi" data-zh="笔记与知识管理" data-en="Notes &amp; Knowledge">笔记与知识管理</span></a>
+<a href="/design/" data-cat="design"><span class="soft-bi" data-zh="图像与设计" data-en="Image &amp; Design">图像与设计</span></a>
+<a href="/media/" data-cat="media"><span class="soft-bi" data-zh="影音与媒体" data-en="Media">影音与媒体</span></a>
+<a href="/dev/" data-cat="dev"><span class="soft-bi" data-zh="开发工具" data-en="Developer Tools">开发工具</span></a>
+<a href="/system/" data-cat="system"><span class="soft-bi" data-zh="系统工具" data-en="System Tools">系统工具</span></a>
+<a href="/network/" data-cat="network" aria-current="page"><span class="soft-bi" data-zh="网络与通信" data-en="Network &amp; Communication">网络与通信</span></a>
+<a href="/security/" data-cat="security"><span class="soft-bi" data-zh="安全与隐私" data-en="Security &amp; Privacy">安全与隐私</span></a>
+<a href="/utilities/" data-cat="utilities"><span class="soft-bi" data-zh="实用工具" data-en="Utilities">实用工具</span></a>
+<a href="/game/" data-cat="game"><span class="soft-bi" data-zh="游戏" data-en="Games">游戏</span></a>
+<a href="/edu/" data-cat="edu"><span class="soft-bi" data-zh="教育与学习" data-en="Education">教育与学习</span></a>
+</div></nav>
+<nav class="nc-subnav soft-subnav3" aria-label="平台与收费筛选"><div class="nc-subnav-inner">
+<span class="soft-subnav-label"><span class="soft-bi" data-zh="平台" data-en="Platform">平台</span></span><button type="button" class="soft-plat-btn" data-platform="windows" aria-pressed="false">🪟 <span class="soft-bi" data-zh="Windows" data-en="Windows">Windows</span></button><button type="button" class="soft-plat-btn" data-platform="macos" aria-pressed="false">🍎 <span class="soft-bi" data-zh="macOS" data-en="macOS">macOS</span></button><button type="button" class="soft-plat-btn" data-platform="linux" aria-pressed="false">🐧 <span class="soft-bi" data-zh="Linux" data-en="Linux">Linux</span></button><button type="button" class="soft-plat-btn" data-platform="android" aria-pressed="false">🤖 <span class="soft-bi" data-zh="Android" data-en="Android">Android</span></button><button type="button" class="soft-plat-btn" data-platform="ios" aria-pressed="false"> <span class="soft-bi" data-zh="iOS" data-en="iOS">iOS</span></button><button type="button" class="soft-plat-btn" data-platform="web" aria-pressed="false">🌐 <span class="soft-bi" data-zh="网页版" data-en="Web">网页版</span></button>
+<span class="soft-subnav-sep" aria-hidden="true"></span>
+<span class="soft-subnav-label"><span class="soft-bi" data-zh="收费" data-en="Pricing">收费</span></span><button type="button" class="soft-prat-btn" data-pricing="open-source" aria-pressed="false">🔓 <span class="soft-bi" data-zh="开源" data-en="Open-source">开源</span></button><button type="button" class="soft-prat-btn" data-pricing="free" aria-pressed="false">🆓 <span class="soft-bi" data-zh="免费软件" data-en="Free">免费软件</span></button><button type="button" class="soft-prat-btn" data-pricing="freemium" aria-pressed="false">💎 <span class="soft-bi" data-zh="免费增值" data-en="Freemium">免费增值</span></button>
+</div></nav>
+<main id="main" class="soft-main">
+
+<a class="soft-back" href="/network/">← <span class="soft-bi" data-zh="返回 网络与通信" data-en="Back to Network &amp; Communication">返回 网络与通信</span></a>
+<article class="soft-detail">
+<header class="soft-detail-head">
+<h1>Element</h1>
+<div class="soft-replaces"><span class="soft-bi" data-zh="替代：Slack / Discord（去中心化）" data-en="Replaces: Slack / Discord (decentralized)">替代：Slack / Discord（去中心化）</span></div>
+<div class="soft-meta" style="margin-top:10px"><span class="soft-pricing" data-pricing="open-source" title="源码开放（OSI 许可），可自由使用与查看源码。">🔓 <span class="soft-bi" data-zh="开源" data-en="Open-source">开源</span></span><span class="soft-license"><span class="soft-bi" data-zh="AGPL-3.0" data-en="AGPL-3.0">AGPL-3.0</span></span><span class="soft-plat" data-platform="windows">🪟 <span class="soft-bi" data-zh="Windows" data-en="Windows">Windows</span></span><span class="soft-plat" data-platform="macos">🍎 <span class="soft-bi" data-zh="macOS" data-en="macOS">macOS</span></span><span class="soft-plat" data-platform="linux">🐧 <span class="soft-bi" data-zh="Linux" data-en="Linux">Linux</span></span><span class="soft-plat" data-platform="android">🤖 <span class="soft-bi" data-zh="Android" data-en="Android">Android</span></span><span class="soft-plat" data-platform="ios"> <span class="soft-bi" data-zh="iOS" data-en="iOS">iOS</span></span><span class="soft-plat" data-platform="web">🌐 <span class="soft-bi" data-zh="网页版" data-en="Web">网页版</span></span></div>
+<a class="soft-official" href="https://element.io/" rel="noopener" target="_blank"><span class="soft-bi" data-zh="官方下载" data-en="Official download">官方下载</span> ↗</a>
+</header>
+<section class="soft-section">
+<h2><span class="soft-bi" data-zh="简介" data-en="Overview">简介</span></h2>
+<p><span class="soft-bi" data-zh="去中心化通讯协议 Matrix 的官方客户端：端到端加密、可自托管服务器、跨平台。" data-en="The official client for the Matrix decentralized protocol: end-to-end encryption, self-hostable servers, cross-platform.">去中心化通讯协议 Matrix 的官方客户端：端到端加密、可自托管服务器、跨平台。</span></p>
+</section>
+<section class="soft-section">
+<h2><span class="soft-bi" data-zh="为什么推荐" data-en="Why we recommend it">为什么推荐</span></h2>
+<p><span class="soft-bi" data-zh="不想被单一平台锁定：Matrix 是开放标准，可自建服务器、数据自主、端到端加密。适合注重数字主权的用户。" data-en="Don't want to be locked into one platform? Matrix is an open standard—self-build servers, own your data, end-to-end encryption. Great for users valuing digital sovereignty.">不想被单一平台锁定：Matrix 是开放标准，可自建服务器、数据自主、端到端加密。适合注重数字主权的用户。</span></p>
+</section>
+
+<section class="soft-section">
+<h2><span class="soft-bi" data-zh="使用提示" data-en="Tips">使用提示</span></h2>
+<div class="soft-tips"><span class="soft-bi" data-zh="需选择 homeserver（可自建）；生态不如 Slack 丰富。" data-en="Requires choosing a homeserver (self-buildable); ecosystem less rich than Slack.">需选择 homeserver（可自建）；生态不如 Slack 丰富。</span></div>
+</section>
+
+<section class="soft-section">
+<h2><span class="soft-bi" data-zh="常见问题" data-en="FAQ">常见问题</span></h2>
+<dl class="soft-faq"><dt><span class="soft-bi" data-zh="Element Matrix 通讯和Slack / Discord（去中心化）怎么选？" data-en="Element or Slack / Discord (decentralized)?">Element Matrix 通讯和Slack / Discord（去中心化）怎么选？</span></dt><dd><span class="soft-bi" data-zh="看需求：Element的优势在下方「为什么推荐」；Slack / Discord（去中心化）胜在生态成熟。两者若都免费，先试Element Matrix 通讯，不合用再换。" data-en="It depends: Element's strengths are under 'Why we recommend it'; Slack / Discord (decentralized) wins on ecosystem maturity. If both are free, try Element first and switch if it doesn't fit.">看需求：Element的优势在下方「为什么推荐」；Slack / Discord（去中心化）胜在生态成熟。两者若都免费，先试Element Matrix 通讯，不合用再换。</span></dd><dt><span class="soft-bi" data-zh="Element Matrix 通讯商用要付费吗？" data-en="Does commercial use of Element cost money?">Element Matrix 通讯商用要付费吗？</span></dt><dd><span class="soft-bi" data-zh="不用。Element是开源软件（AGPL-3.0），个人和商用都免费；注意部分开源许可要求保留声明或公开衍生代码。" data-en="No. Element is open source (AGPL-3.0), free for both personal and commercial use; note some licenses require keeping notices or open-sourcing derivatives.">不用。Element是开源软件（AGPL-3.0），个人和商用都免费；注意部分开源许可要求保留声明或公开衍生代码。</span></dd><dt><span class="soft-bi" data-zh="用Element Matrix 通讯要注意什么？" data-en="What should I watch out for with Element?">用Element Matrix 通讯要注意什么？</span></dt><dd><span class="soft-bi" data-zh="需选择 homeserver（可自建）；生态不如 Slack 丰富。" data-en="Requires choosing a homeserver (self-buildable); ecosystem less rich than Slack.">需选择 homeserver（可自建）；生态不如 Slack 丰富。</span></dd></dl>
+</section>
+</article>
+</main>
+<footer class="nc-foot"><nav class="nc-foot-nav" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="/" data-nc-to="soft" aria-current="page">软件库</a><a href="https://tools.netcn.org/" data-nc-to="tools">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+<span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+<a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+<span class="nc-foot-site"><span class="soft-bi" data-zh="开源软件 · 持续收录" data-en="Open-source software · growing">开源软件 · 持续收录</span></span></footer>
+<script>
+
+/* 双语切换：监听壳层语言事件，切换 data-zh/data-en（与 sky 站同模式） */
+(function(){
+  function apply(l){
+    document.querySelectorAll('[data-zh][data-en]').forEach(function(e){
+      e.textContent = (l === 'en') ? e.getAttribute('data-en') : e.getAttribute('data-zh');
+    });
+  }
+  document.addEventListener('ncn:lang', function(e){ apply((e.detail && e.detail.lang) || document.documentElement.getAttribute('data-nc-lang') || 'zh'); });
+  apply(document.documentElement.getAttribute('data-nc-lang') || 'zh');
+})();
+/* 顶栏搜索 + 分类子导航 + 平台/收费筛选（首页前端过滤；分类/详情点子导航 = 跳分类页） */
+(function(){
+  var searchEl = document.getElementById('ncSearch');
+  var allSubInners = [].slice.call(document.querySelectorAll('.nc-subnav-inner'));
+  var subInner = document.querySelector('.nc-subnav:not(.soft-subnav3) .nc-subnav-inner');
+  var subLinks = subInner ? subInner.querySelectorAll('a[data-cat]') : [];
+  var hasSearch = !!searchEl;
+
+  /* ---- 子导航横滚边缘渐隐（二级分类 + 三级筛选都生效） ---- */
+  function fadeSubFor(inner){
+    if (!inner) return;
+    var max = inner.scrollWidth - inner.clientWidth;
+    inner.classList.toggle('can-right', max > 2 && inner.scrollLeft < max - 2);
+  }
+  allSubInners.forEach(function(inner){
+    inner.addEventListener('scroll', function(){ fadeSubFor(inner); }, { passive: true });
+  });
+  if (allSubInners.length){
+    window.addEventListener('resize', function(){ allSubInners.forEach(fadeSubFor); });
+    allSubInners.forEach(fadeSubFor);
+  }
+
+  /* ---- 联想下拉 ---- */
+  var suggest = null, sgItems = [], sgActive = -1;
+  function closeSuggest(){
+    if (!suggest) return;
+    suggest.classList.remove('open');
+    if (searchEl) searchEl.setAttribute('aria-expanded', 'false');
+    sgActive = -1;
+  }
+  function moveActive(delta){
+    if (!sgItems.length) return;
+    sgActive = (sgActive + delta + sgItems.length) % sgItems.length;
+    sgItems.forEach(function(it, i){ it.classList.toggle('active', i === sgActive); });
+  }
+  function pickSuggest(i){
+    if (i < 0 || i >= sgItems.length) return;
+    var v = sgItems[i].getAttribute('data-val');
+    if (searchEl) searchEl.value = v;
+    closeSuggest();
+    applyFilter();
+  }
+  function buildSuggest(){
+    if (!hasSearch) return;
+    suggest = document.createElement('div');
+    suggest.className = 'nc-search-suggest';
+    suggest.id = 'ncSuggest';
+    suggest.setAttribute('role', 'listbox');
+    searchEl.parentNode.appendChild(suggest);
+  }
+  function renderSuggest(){
+    if (!hasSearch || !suggest) return;
+    var q = (searchEl.value || '').trim().toLowerCase();
+    if (q.length < 2){ closeSuggest(); return; }
+    var lang = document.documentElement.getAttribute('data-nc-lang');
+    var en = lang === 'en';
+    var seen = {}, out = [];
+    cards.forEach(function(c){
+      var name = c.getAttribute('data-name') || '';
+      if (name.indexOf(q) < 0) return;
+      var cat = c.getAttribute('data-cat') || '';
+      var key = name + '|' + cat;
+      if (seen[key]) return;
+      seen[key] = 1;
+      var h3 = c.querySelector('h3');
+      var label = h3 ? h3.textContent : name;
+      var catZh = '', catEn = '';
+      for (var li = 0; li < subLinks.length; li++){
+        if (subLinks[li].getAttribute('data-cat') === cat){
+          var sp = subLinks[li].querySelector('.soft-bi');
+          if (sp){ catZh = sp.getAttribute('data-zh') || ''; catEn = sp.getAttribute('data-en') || ''; }
+          break;
+        }
+      }
+      /* 前缀优先：名称以 q 开头排前（0），子串匹配排后（1） */
+      out.push({ label: label, cat: en ? catEn : catZh, val: name, prefix: name.indexOf(q) === 0 ? 0 : 1 });
+    });
+    out.sort(function(a, b){ return a.prefix - b.prefix; });
+    out = out.slice(0, 8);
+    if (!out.length){
+      suggest.innerHTML = '<div class="nc-sg-empty">' + (en ? 'No match' : '没有匹配') + '</div>';
+    } else {
+      suggest.innerHTML = out.map(function(o, i){
+        return '<div class="nc-sg-item" role="option" id="ncsg-' + i + '" data-val="' + o.val.replace(/"/g, '&quot;') + '"><b>' + o.label + '</b>' + (o.cat ? ' · ' + o.cat : '') + '</div>';
+      }).join('');
+    }
+    sgItems = [].slice.call(suggest.querySelectorAll('.nc-sg-item'));
+    sgItems.forEach(function(it, i){
+      it.addEventListener('mousedown', function(e){ e.preventDefault(); pickSuggest(i); });
+    });
+    suggest.classList.add('open');
+    searchEl.setAttribute('aria-expanded', 'true');
+    sgActive = -1;
+  }
+
+  /* ---- 筛选 ---- */
+  var platBtns = document.querySelectorAll('.soft-plat-btn');
+  var pricBtns = document.querySelectorAll('.soft-prat-btn');
+  var cards = document.querySelectorAll('.soft-card[data-platforms]');
+  var countEl = document.querySelector('.soft-count');
+  var emptyEl = document.querySelector('.soft-empty');
+  var hasFilter = cards.length > 0;
+  var homeCat = (function(){
+    var p = location.pathname.replace(/index\.html$/, '');
+    return p === '/' || p === '';
+  })();
+
+  function readUrl(){
+    var sp = new URLSearchParams(location.search);
+    return { q: sp.get('q') || '', cat: sp.get('cat') || '', plat: sp.get('plat') || '', price: sp.get('price') || '' };
+  }
+  function writeUrl(){
+    var plats = [], prics = [];
+    platBtns.forEach(function(b){ if (b.classList.contains('on')) plats.push(b.getAttribute('data-platform')); });
+    pricBtns.forEach(function(b){ if (b.classList.contains('on')) prics.push(b.getAttribute('data-pricing')); });
+    var activeSub = subInner ? subInner.querySelector('a[aria-current="page"]') : null;
+    var cat = (homeCat && activeSub) ? activeSub.getAttribute('data-cat') : '';
+    var q = hasSearch ? (searchEl.value || '').trim() : '';
+    var sp = new URLSearchParams();
+    if (q) sp.set('q', q);
+    if (cat) sp.set('cat', cat);
+    if (plats.length) sp.set('plat', plats.join(','));
+    if (prics.length) sp.set('price', prics.join(','));
+    var qs = sp.toString();
+    try { history.replaceState(null, '', qs ? ('?' + qs) : location.pathname); } catch (e) {}
+  }
+  function applyFilter(){
+    if (!hasFilter) return;
+    var plats = [], prics = [];
+    platBtns.forEach(function(b){ if (b.classList.contains('on')) plats.push(b.getAttribute('data-platform')); });
+    pricBtns.forEach(function(b){ if (b.classList.contains('on')) prics.push(b.getAttribute('data-pricing')); });
+    var activeSub = subInner ? subInner.querySelector('a[aria-current="page"]') : null;
+    var cat = activeSub ? activeSub.getAttribute('data-cat') : '';
+    var q = hasSearch ? (searchEl.value || '').trim().toLowerCase() : '';
+    var shown = 0;
+    cards.forEach(function(c){
+      var cp = (c.getAttribute('data-platforms') || '').split(' ');
+      var okP = !plats.length || plats.every(function(p){ return cp.indexOf(p) >= 0; });
+      var okR = !prics.length || prics.indexOf(c.getAttribute('data-pricing')) >= 0;
+      var okC = !cat || c.getAttribute('data-cat') === cat;
+      var okQ = !q || (c.getAttribute('data-name') || '').indexOf(q) >= 0;
+      var ok = okP && okR && okC && okQ;
+      c.classList.toggle('hide', !ok);
+      if (ok) shown++;
+    });
+    var filtering = plats.length || prics.length || cat || q;
+    var en = document.documentElement.getAttribute('data-nc-lang') === 'en';
+    if (countEl) countEl.textContent = en
+      ? ((filtering ? 'Showing ' : '') + shown + (filtering ? ' apps' : ' apps'))
+      : ((filtering ? '筛选出 ' : '共 ') + shown + ' 个' + (filtering ? '' : '软件'));
+    if (emptyEl) emptyEl.style.display = shown ? 'none' : 'block';
+    writeUrl();
+  }
+  document.addEventListener('ncn:lang', function(){ if (hasFilter) applyFilter(); });
+
+  if (hasSearch) buildSuggest();
+
+  /* 子导航：首页前端过滤（单选，不跳转）；非首页跳分类页（浏览器默认导航） */
+  subLinks.forEach(function(a){
+    a.addEventListener('click', function(e){
+      if (!homeCat) return;
+      e.preventDefault();
+      subLinks.forEach(function(x){ x.removeAttribute('aria-current'); x.classList.remove('is-active'); });
+      a.setAttribute('aria-current', 'page');
+      a.classList.add('is-active');
+      applyFilter();
+    });
+  });
+
+  platBtns.forEach(function(b){ b.addEventListener('click', function(){ b.classList.toggle('on'); b.setAttribute('aria-pressed', b.classList.contains('on') ? 'true' : 'false'); applyFilter(); }); });
+  pricBtns.forEach(function(b){ b.addEventListener('click', function(){ b.classList.toggle('on'); b.setAttribute('aria-pressed', b.classList.contains('on') ? 'true' : 'false'); applyFilter(); }); });
+
+  if (hasSearch){
+    searchEl.addEventListener('input', function(){ applyFilter(); renderSuggest(); });
+    searchEl.addEventListener('focus', function(){ if ((searchEl.value || '').trim().length >= 2) renderSuggest(); });
+    searchEl.addEventListener('keydown', function(e){
+      var open = suggest && suggest.classList.contains('open');
+      if (e.key === 'ArrowDown' && open){ e.preventDefault(); moveActive(1); }
+      else if (e.key === 'ArrowUp' && open){ e.preventDefault(); moveActive(-1); }
+      else if (e.key === 'Enter' && open && sgActive >= 0){ e.preventDefault(); pickSuggest(sgActive); }
+      else if (e.key === 'Escape'){ closeSuggest(); }
+    });
+    document.addEventListener('click', function(e){
+      if (searchEl.contains(e.target)) return;
+      if (suggest && suggest.contains(e.target)) return;
+      closeSuggest();
+    });
+  }
+
+  /* 进入页面：读 URL 初值并应用（首页才做前端过滤） */
+  if (hasFilter){
+    var init = readUrl();
+    if (init.q && searchEl) searchEl.value = init.q;
+    if (init.plat) init.plat.split(',').forEach(function(p){ var b = document.querySelector('.soft-plat-btn[data-platform="' + p + '"]'); if (b){ b.classList.add('on'); b.setAttribute('aria-pressed', 'true'); } });
+    if (init.price) init.price.split(',').forEach(function(p){ var b = document.querySelector('.soft-prat-btn[data-pricing="' + p + '"]'); if (b){ b.classList.add('on'); b.setAttribute('aria-pressed', 'true'); } });
+    if (homeCat && init.cat && subLinks.length){
+      var target = null;
+      subLinks.forEach(function(a){ if (a.getAttribute('data-cat') === init.cat) target = a; });
+      if (target){ subLinks.forEach(function(a){ a.removeAttribute('aria-current'); a.classList.remove('is-active'); }); target.setAttribute('aria-current', 'page'); target.classList.add('is-active'); }
+    }
+    applyFilter();
+  }
+  /* 首页无 URL 参数：默认激活「全部」药丸（data-cat=""），保证子导航有当前态反馈 */
+  if (hasFilter && homeCat && !readUrl().cat && subLinks.length){
+    var allPill = null;
+    subLinks.forEach(function(a){ if ((a.getAttribute('data-cat') || '') === '') allPill = a; });
+    if (allPill){ allPill.setAttribute('aria-current', 'page'); allPill.classList.add('is-active'); }
+  }
+})();
+
+</script>
+</body>
+</html>

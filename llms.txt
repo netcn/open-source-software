@@ -1,0 +1,33 @@
+# 软件库 (soft.netcn.org)
+
+> netcn 第 8 站：热门软件的免费/开源替代推荐。收录开源软件、免费软件与免费增值软件（不收纯付费），
+> 每条含原创推荐语、许可/平台/收费标注、官方下载链接。中英双语。
+
+## 站点结构
+
+- 首页：https://soft.netcn.org/（平台 + 收费模式 + 分类筛选）
+- 分类页：https://soft.netcn.org/<category>/（12 个分类）
+- 条目页：https://soft.netcn.org/<slug>/（软件详情）
+- 对比页：https://soft.netcn.org/compare/<topic>/（同类软件横向对比）
+- 选型指南：https://soft.netcn.org/guides/<slug>/（场景化推荐组合）
+- 专题清单：https://soft.netcn.org/lists/<slug>/（主题聚合）
+
+## 分类
+
+- 浏览器 (Browsers): https://soft.netcn.org/browser/ — 上网入口：隐私保护、扩展生态与跨设备同步。
+- 办公与效率 (Office & Productivity): https://soft.netcn.org/office/ — 文档、表格、演示与日常办公协作。
+- 笔记与知识管理 (Notes & Knowledge): https://soft.netcn.org/notes/ — 笔记、知识库、任务管理与个人信息管理。
+- 图像与设计 (Image & Design): https://soft.netcn.org/design/ — 图像编辑、矢量绘图、3D 建模与界面设计。
+- 影音与媒体 (Media): https://soft.netcn.org/media/ — 播放器、视频转码、录屏直播与音频编辑。
+- 开发工具 (Developer Tools): https://soft.netcn.org/dev/ — 代码编辑器、终端、API 调试与版本控制。
+- 系统工具 (System Tools): https://soft.netcn.org/system/ — 压缩、虚拟机、磁盘、驱动与系统增强。
+- 网络与通信 (Network & Communication): https://soft.netcn.org/network/ — 下载、远程桌面、邮件与即时通信。
+- 安全与隐私 (Security & Privacy): https://soft.netcn.org/security/ — 密码管理、加密、防火墙与隐私保护。
+- 实用工具 (Utilities): https://soft.netcn.org/utilities/ — 截图、翻译、剪贴板、文件管理等日常小工具。
+- 游戏 (Games): https://soft.netcn.org/game/ — 开源游戏、模拟器与游戏辅助工具。
+- 教育与学习 (Education): https://soft.netcn.org/edu/ — 学习工具、词典、编程教育与科学计算。
+
+## 许可
+
+- 站点内容：CC BY 4.0（署名 netcn.org）
+- 第三方软件：保留原许可，只链官方下载，不自托管安装包

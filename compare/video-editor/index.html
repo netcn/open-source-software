@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-nc-lang="zh">
+<head>
+<meta charset="utf-8"><script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#7c3aed">
+<title>视频剪辑软件怎么选 · 软件库</title>
+<meta name="description" content="开源剪辑、轻量上手、直播录屏、专业调色——四类需求对应四种工具。先想清楚项目复杂度，再选。">
+<link rel="canonical" href="https://soft.netcn.org/compare/video-editor/">
+<meta property="og:title" content="视频剪辑软件怎么选 · 软件库">
+<meta property="og:description" content="开源剪辑、轻量上手、直播录屏、专业调色——四类需求对应四种工具。先想清楚项目复杂度，再选。">
+<meta property="og:url" content="https://soft.netcn.org/compare/video-editor/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="软件库">
+<meta property="og:image" content="https://soft.netcn.org/assets/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="视频剪辑软件怎么选 · 软件库">
+<meta name="twitter:description" content="开源剪辑、轻量上手、直播录屏、专业调色——四类需求对应四种工具。先想清楚项目复杂度，再选。">
+<meta name="twitter:image" content="https://soft.netcn.org/assets/icon-512.png">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@context":"https://schema.org","@type":"Article","headline":"视频剪辑软件怎么选 对比","description":"开源剪辑、轻量上手、直播录屏、专业调色——四类需求对应四种工具。先想清楚项目复杂度，再选。","url":"https://soft.netcn.org/compare/video-editor/","inLanguage":"zh-CN","about":[{"@type":"SoftwareApplication","name":"Kdenlive","url":"https://soft.netcn.org/kdenlive/"},{"@type":"SoftwareApplication","name":"Shotcut","url":"https://soft.netcn.org/shotcut/"},{"@type":"SoftwareApplication","name":"OBS Studio","url":"https://soft.netcn.org/obs-studio/"},{"@type":"SoftwareApplication","name":"DaVinci Resolve","url":"https://soft.netcn.org/davinci-resolve/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"DaVinci Resolve 免费版够用吗？","acceptedAnswer":{"@type":"Answer","text":"免费版包含大多数剪辑与调色功能，但部分高级特效、降噪和多人协作需 Studio 版；商业发布前查看官网功能表和许可条款。"}},{"@type":"Question","name":"OBS 只是录屏软件吗？","acceptedAnswer":{"@type":"Answer","text":"它还能做直播推流、窗口/摄像头合成和场景切换；剪辑长视频仍建议配合时间线编辑器，不必用 OBS 硬剪。"}},{"@type":"Question","name":"旧电脑剪视频总卡怎么办？","acceptedAnswer":{"@type":"Answer","text":"使用代理文件、降低预览分辨率、关闭后台程序并保持固态硬盘至少 15% 富余；仍卡顿则改用 1080p 素材或 Shotcut 轻量项目。"}}]}]}</script>
+
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+<link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+<script src="/shell/shell.js?v=20261218a2" defer></script>
+<style>
+
+/* ===== 软件库主题：紫色系（区别于其他站）+ 暗色适配 ===== */
+:root{--soft-ac:#7c3aed;--soft-ac2:#a78bfa;--soft-soft:rgba(124,58,237,.09)}
+[data-theme="dark"]{--soft-ac:#a78bfa;--soft-ac2:#c4b5fd;--soft-soft:rgba(167,139,250,.14)}
+.soft-main{max-width:1080px;margin:0 auto;padding:14px 16px 64px}
+.soft-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.soft-count{font-size:12.5px;color:var(--nc-ink3);margin:0;text-align:left;white-space:nowrap}
+/* 三级筛选条：复用二级 .nc-subnav 的视觉（药丸、横滚、渐隐、暗色），额外加分组标签 */
+.soft-subnav3 .nc-subnav-inner{align-items:center;gap:4px}
+.soft-subnav3 .soft-subnav-label{flex:0 0 auto;padding:0 2px;color:var(--nc-ink3);font-size:11px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.soft-subnav3 .soft-subnav-sep{flex:0 0 auto;width:1px;height:16px;background:var(--nc-line);margin:0 6px}
+.soft-subnav3 .soft-plat-btn,.soft-subnav3 .soft-prat-btn{position:relative;flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;padding:6px 10px;border:1px solid transparent;border-radius:999px;background:transparent;color:var(--nc-ink2);font-size:12px;font-weight:650;line-height:normal;white-space:nowrap;cursor:pointer;font-family:inherit;transition:color .16s,background .16s}
+.soft-subnav3 .soft-plat-btn::after,.soft-subnav3 .soft-prat-btn::after{content:'';position:absolute;left:0;right:0;top:-8px;bottom:-8px}
+.soft-subnav3 .soft-plat-btn:hover,.soft-subnav3 .soft-prat-btn:hover{color:var(--nc-ac);background:var(--nc-soft)}
+.soft-subnav3 .soft-plat-btn:focus-visible,.soft-subnav3 .soft-prat-btn:focus-visible{outline:2px solid var(--nc-ac);outline-offset:2px}
+.soft-subnav3 .soft-plat-btn.on,.soft-subnav3 .soft-prat-btn.on{color:#fff;background:var(--nc-ac);border-color:var(--nc-ac)}
+[data-theme="dark"] .soft-subnav3 .soft-plat-btn.on,[data-theme="dark"] .soft-subnav3 .soft-prat-btn.on,
+.dark .soft-subnav3 .soft-plat-btn.on,.dark .soft-subnav3 .soft-prat-btn.on{color:#07111f}
+@media (prefers-reduced-motion:reduce){.soft-subnav3 .soft-plat-btn,.soft-subnav3 .soft-prat-btn{transition:none}}
+/* 卡片网格 */
+.soft-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:14px}
+.soft-card{display:flex;flex-direction:column;padding:18px;border:1px solid var(--nc-line);border-radius:16px;text-decoration:none;color:inherit;background:var(--nc-card);box-shadow:0 1px 2px rgba(16,24,40,.04);transition:all .18s;position:relative;overflow:hidden}
+[data-theme="dark"] .soft-card,.dark .soft-card{box-shadow:none}
+.soft-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--soft-ac),var(--soft-ac2));opacity:0;transition:opacity .18s}
+.soft-card:hover{border-color:var(--soft-ac);box-shadow:0 8px 24px rgba(124,58,237,.12);transform:translateY(-2px)}
+.soft-card:hover::before{opacity:1}
+.soft-card.hide{display:none}
+.soft-card-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.soft-card-ic{width:38px;height:38px;border-radius:10px;background:var(--soft-soft);display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0}
+.soft-card h3{margin:0;font-size:16.5px;font-weight:800;letter-spacing:-.01em}
+.soft-card .soft-replaces{font-size:12px;color:var(--nc-ink3);margin-bottom:8px}
+.soft-card p{margin:0 0 12px;font-size:13px;color:var(--nc-ink2);line-height:1.6;flex:1}
+.soft-meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--nc-ink3);align-items:center}
+.soft-plat{display:inline-flex;align-items:center;gap:3px}
+.soft-license{display:inline-block;padding:2px 8px;border-radius:6px;background:var(--soft-soft);color:var(--soft-ac);font-weight:700;font-size:11.5px}
+/* 收费徽标：暗色自适应 */
+.soft-pricing{display:inline-flex;align-items:center;gap:3px;padding:2px 8px;border-radius:6px;font-weight:700;font-size:11.5px}
+.soft-pricing[data-pricing="open-source"]{background:rgba(16,185,129,.14);color:#059669}
+[data-theme="dark"] .soft-pricing[data-pricing="open-source"]{color:#34d399}
+.soft-pricing[data-pricing="free"]{background:rgba(59,130,246,.14);color:#2563eb}
+[data-theme="dark"] .soft-pricing[data-pricing="free"]{color:#60a5fa}
+.soft-pricing[data-pricing="freemium"]{background:rgba(168,85,247,.14);color:#9333ea}
+[data-theme="dark"] .soft-pricing[data-pricing="freemium"]{color:#c084fc}
+.soft-free-limit{font-size:12px;color:var(--nc-ink3);margin:8px 0 0;line-height:1.5;padding-top:8px;border-top:1px dashed var(--nc-line)}
+/* 详情页 */
+.soft-detail{max-width:760px;margin:0 auto}
+.soft-detail-head{padding:20px 0 8px}
+.soft-detail-head h1{font-size:26px;margin:0 0 6px;letter-spacing:-.02em}
+.soft-detail-head .soft-replaces{color:var(--nc-ink3);font-size:14px}
+.soft-section{margin:22px 0}
+.soft-section h2{font-size:17px;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--nc-line)}
+.soft-section p{font-size:14.5px;line-height:1.8;color:var(--nc-ink);margin:0 0 10px}
+.soft-tips{background:var(--soft-soft);border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.7}
+.soft-official{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;background:var(--soft-ac);color:#fff;text-decoration:none;font-weight:700;font-size:14px;margin-top:10px;transition:opacity .16s}
+.soft-official:hover{opacity:.9}
+.soft-back{display:inline-block;margin:16px 0;font-size:13.5px;color:var(--nc-ink2);text-decoration:none}
+.soft-back:hover{color:var(--soft-ac)}
+.soft-cat-head{padding:16px 0 4px}
+.soft-cat-head h1{font-size:24px;margin:0 0 4px;letter-spacing:-.02em}
+.soft-cat-head p{color:var(--nc-ink2);font-size:14px;margin:0}
+.soft-empty{text-align:center;color:var(--nc-ink3);font-size:14px;padding:32px 0;display:none}
+/* 对比/指南/专题 */
+.soft-table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}
+.soft-table th,.soft-table td{border:1px solid var(--nc-line);padding:8px 10px;text-align:left;vertical-align:top}
+.soft-table th{background:var(--soft-soft);font-weight:700}
+.soft-verdict{background:var(--soft-soft);border-left:3px solid var(--soft-ac);border-radius:8px;padding:12px 16px;font-size:14.5px;line-height:1.7;margin:12px 0}
+.soft-note{margin:10px 0;padding:12px 14px;border:1px solid var(--nc-line);border-radius:10px;font-size:13.5px;line-height:1.6}
+.soft-note b{display:block;margin-bottom:4px;color:var(--soft-ac)}
+.soft-list-item{display:flex;gap:10px;align-items:flex-start;margin:10px 0;padding:12px 14px;border:1px solid var(--nc-line);border-radius:10px}
+.soft-list-item a{color:var(--soft-ac);text-decoration:none;font-weight:700}
+.soft-faq{margin:12px 0}
+.soft-faq dt{font-weight:700;font-size:14px;margin:12px 0 4px}
+.soft-faq dd{margin:0 0 10px;font-size:13.5px;line-height:1.6;color:var(--nc-ink2)}
+@media (max-width:760px){.soft-subnav3 .nc-subnav-inner{padding:6px var(--ui-gutter,14px)}.soft-subnav3 .soft-plat-btn,.soft-subnav3 .soft-prat-btn{padding:5px 9px;font-size:11px}}
+@media (max-width:560px){.soft-grid{grid-template-columns:1fr}.soft-table{font-size:12px}.soft-table th,.soft-table td{padding:6px 8px}.soft-main{padding:12px 12px 48px}}
+
+/* soft-content-sections */
+.soft-section{margin:22px 0}
+.soft-section h2{font-size:18px;line-height:1.4;margin:0 0 10px}
+.soft-section>p{font-size:14.5px;line-height:1.75;color:var(--nc-ink2);margin:0}
+.soft-fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 20px}
+.soft-fit{border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.7;border:1px solid var(--nc-line);background:var(--soft-soft);color:var(--nc-ink2)}
+.soft-fit b{display:block;color:var(--nc-ink);margin-bottom:4px}
+.soft-fit p{margin:0}
+.soft-criteria,.soft-steps{padding-left:20px;margin:0;font-size:14px;line-height:1.75;color:var(--nc-ink2);display:grid;gap:6px}
+.soft-pitfalls{display:grid;gap:10px}
+.soft-pitfall{border:1px solid var(--nc-line);border-left:3px solid #d97706;border-radius:10px;padding:10px 12px;background:var(--soft-soft);font-size:13.5px;line-height:1.65;color:var(--nc-ink2)}
+.soft-pitfall b{display:block;color:var(--nc-ink);margin-bottom:2px;font-size:13px}
+.soft-pitfall p{margin:0}
+.soft-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.soft-table-wrap .soft-table{min-width:640px}
+.soft-list-main{display:flex;flex-direction:column;gap:3px;min-width:0}
+.soft-list-item-alt{flex-direction:column;align-items:stretch;gap:8px}
+.soft-alt-line{font-size:12.5px;color:var(--nc-ink3);line-height:1.65;border-top:1px dashed var(--nc-line);padding-top:7px}
+.soft-alt-line a{color:var(--nc-ink);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+@media (max-width:560px){.soft-fit-grid{grid-template-columns:1fr}.soft-section h2{font-size:16px}}
+/* 首页入口条 + 指南/对比/清单入口页 */
+/* 首页工具条：左侧总数 + 右侧指南/对比/清单入口；移动端总数一行、三入口三列等宽 */
+.soft-home-bar{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:8px 0 2px}
+.soft-home-hubs{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.soft-hub-link{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--nc-line);border-radius:10px;background:var(--nc-card);color:var(--nc-ink);text-decoration:none;font-size:13.5px;line-height:1.2;transition:border-color .16s,box-shadow .16s}
+.soft-hub-link:hover{border-color:var(--soft-ac);box-shadow:0 4px 14px rgba(124,58,237,.10)}
+.soft-hub-link b{font-weight:700;color:var(--soft-ac)}
+.soft-hub-link span{color:var(--nc-ink3);font-size:12px}
+.soft-hub-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:12px}
+.soft-hub-card{display:block;padding:16px 18px;border:1px solid var(--nc-line);border-radius:14px;background:var(--nc-card);color:inherit;text-decoration:none;transition:border-color .16s,transform .16s,box-shadow .16s}
+.soft-hub-card:hover{border-color:var(--soft-ac);box-shadow:0 8px 22px rgba(124,58,237,.10);transform:translateY(-2px)}
+.soft-hub-card h3{margin:0 0 6px;font-size:15.5px;line-height:1.45;letter-spacing:-.01em}
+.soft-hub-card p{margin:0;font-size:13px;line-height:1.65;color:var(--nc-ink2)}
+@media (max-width:560px){
+  .soft-hub-list{grid-template-columns:1fr}
+  .soft-home-bar{align-items:stretch;gap:8px;margin:6px 0 0}
+  .soft-home-hubs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%}
+  .soft-hub-link{flex-direction:column;align-items:flex-start;gap:2px;padding:7px 8px;min-width:0;font-size:12.5px}
+  .soft-hub-link b{font-size:12.5px;white-space:nowrap}
+  .soft-hub-link span{font-size:10.5px;white-space:nowrap}
+}
+
+</style>
+</head>
+<body>
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="soft" aria-label="netcn 站点">
+<a class="nc-brand" href="/"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt"><span class="soft-bi" data-zh="软件库" data-en="Software">软件库</span></span></a>
+<nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="/" data-nc-to="soft" aria-current="page">软件库</a><a href="https://tools.netcn.org/" data-nc-to="tools">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+<div class="nc-search has-icon"><span class="search-icon" aria-hidden="true">⌕</span><input type="search" id="ncSearch" placeholder="搜索软件，如 浏览器、笔记…" data-zh="搜索软件，如 浏览器、笔记…" data-en="Search software, e.g. browser, notes…" aria-label="搜索软件" role="combobox" aria-expanded="false" aria-controls="ncSuggest" aria-autocomplete="list" autocomplete="off"></div>
+<div class="nc-tools"><button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button><button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button></div>
+</nav>
+<nav class="nc-subnav" aria-label="软件分类"><div class="nc-subnav-inner">
+<a href="/" data-cat="" aria-current="page"><span class="soft-bi" data-zh="全部" data-en="All">全部</span></a>
+<a href="/browser/" data-cat="browser"><span class="soft-bi" data-zh="浏览器" data-en="Browsers">浏览器</span></a>
+<a href="/office/" data-cat="office"><span class="soft-bi" data-zh="办公与效率" data-en="Office &amp; Productivity">办公与效率</span></a>
+<a href="/notes/" data-cat="notes"><span class="soft-bi" data-zh="笔记与知识管理" data-en="Notes &amp; Knowledge">笔记与知识管理</span></a>
+<a href="/design/" data-cat="design"><span class="soft-bi" data-zh="图像与设计" data-en="Image &amp; Design">图像与设计</span></a>
+<a href="/media/" data-cat="media"><span class="soft-bi" data-zh="影音与媒体" data-en="Media">影音与媒体</span></a>
+<a href="/dev/" data-cat="dev"><span class="soft-bi" data-zh="开发工具" data-en="Developer Tools">开发工具</span></a>
+<a href="/system/" data-cat="system"><span class="soft-bi" data-zh="系统工具" data-en="System Tools">系统工具</span></a>
+<a href="/network/" data-cat="network"><span class="soft-bi" data-zh="网络与通信" data-en="Network &amp; Communication">网络与通信</span></a>
+<a href="/security/" data-cat="security"><span class="soft-bi" data-zh="安全与隐私" data-en="Security &amp; Privacy">安全与隐私</span></a>
+<a href="/utilities/" data-cat="utilities"><span class="soft-bi" data-zh="实用工具" data-en="Utilities">实用工具</span></a>
+<a href="/game/" data-cat="game"><span class="soft-bi" data-zh="游戏" data-en="Games">游戏</span></a>
+<a href="/edu/" data-cat="edu"><span class="soft-bi" data-zh="教育与学习" data-en="Education">教育与学习</span></a>
+</div></nav>
+<nav class="nc-subnav soft-subnav3" aria-label="平台与收费筛选"><div class="nc-subnav-inner">
+<span class="soft-subnav-label"><span class="soft-bi" data-zh="平台" data-en="Platform">平台</span></span><button type="button" class="soft-plat-btn" data-platform="windows" aria-pressed="false">🪟 <span class="soft-bi" data-zh="Windows" data-en="Windows">Windows</span></button><button type="button" class="soft-plat-btn" data-platform="macos" aria-pressed="false">🍎 <span class="soft-bi" data-zh="macOS" data-en="macOS">macOS</span></button><button type="button" class="soft-plat-btn" data-platform="linux" aria-pressed="false">🐧 <span class="soft-bi" data-zh="Linux" data-en="Linux">Linux</span></button><button type="button" class="soft-plat-btn" data-platform="android" aria-pressed="false">🤖 <span class="soft-bi" data-zh="Android" data-en="Android">Android</span></button><button type="button" class="soft-plat-btn" data-platform="ios" aria-pressed="false"> <span class="soft-bi" data-zh="iOS" data-en="iOS">iOS</span></button><button type="button" class="soft-plat-btn" data-platform="web" aria-pressed="false">🌐 <span class="soft-bi" data-zh="网页版" data-en="Web">网页版</span></button>
+<span class="soft-subnav-sep" aria-hidden="true"></span>
+<span class="soft-subnav-label"><span class="soft-bi" data-zh="收费" data-en="Pricing">收费</span></span><button type="button" class="soft-prat-btn" data-pricing="open-source" aria-pressed="false">🔓 <span class="soft-bi" data-zh="开源" data-en="Open-source">开源</span></button><button type="button" class="soft-prat-btn" data-pricing="free" aria-pressed="false">🆓 <span class="soft-bi" data-zh="免费软件" data-en="Free">免费软件</span></button><button type="button" class="soft-prat-btn" data-pricing="freemium" aria-pressed="false">💎 <span class="soft-bi" data-zh="免费增值" data-en="Freemium">免费增值</span></button>
+</div></nav>
+<main id="main" class="soft-main">
+
+<a class="soft-back" href="/compare/">← <span class="soft-bi" data-zh="软件对比" data-en="Software comparisons">软件对比</span></a>
+<section class="soft-cat-head">
+<h1><span class="soft-bi" data-zh="视频剪辑软件怎么选" data-en="Which video editor should you pick">视频剪辑软件怎么选</span></h1>
+<p><span class="soft-bi" data-zh="开源剪辑、轻量上手、直播录屏、专业调色——四类需求对应四种工具。先想清楚项目复杂度，再选。" data-en="Open-source editing, quick starts, streaming/recording, professional grading—four needs, four tools. Know your project complexity first.">开源剪辑、轻量上手、直播录屏、专业调色——四类需求对应四种工具。先想清楚项目复杂度，再选。</span></p>
+</section>
+<div class="soft-verdict"><b><span class="soft-bi" data-zh="一句话结论：" data-en="Bottom line: ">一句话结论：</span></b><span class="soft-bi" data-zh="日常剪辑选 Kdenlive 或 Shotcut；直播录屏选 OBS；专业调色与高端项目选 DaVinci Resolve（免费版够用）。" data-en="Everyday editing: Kdenlive or Shotcut. Streaming/recording: OBS. Professional grading and high-end projects: DaVinci Resolve (free tier is enough).">日常剪辑选 Kdenlive 或 Shotcut；直播录屏选 OBS；专业调色与高端项目选 DaVinci Resolve（免费版够用）。</span></div>
+
+<h2><span class="soft-bi" data-zh="适合谁，不适合谁" data-en="Who it fits—and who it does not">适合谁，不适合谁</span></h2>
+<div class="soft-fit-grid">
+<div class="soft-fit soft-fit-yes"><b><span class="soft-bi" data-zh="适合" data-en="Best for">适合</span></b><p><span class="soft-bi" data-zh="预算为零、剪映式时间线需求可选 Shotcut 或 Kdenlive；录屏和直播导播选 OBS Studio；需要好莱坞级调色和剪辑且硬件足够可选 DaVinci Resolve 免费版。" data-en="For zero-budget timeline editing choose Shotcut or Kdenlive, OBS Studio for screen recording and live production, and DaVinci Resolve free for pro color and editing if hardware allows.">预算为零、剪映式时间线需求可选 Shotcut 或 Kdenlive；录屏和直播导播选 OBS Studio；需要好莱坞级调色和剪辑且硬件足够可选 DaVinci Resolve 免费版。</span></p></div>
+<div class="soft-fit soft-fit-no"><b><span class="soft-bi" data-zh="不适合" data-en="Avoid if">不适合</span></b><p><span class="soft-bi" data-zh="4K 多轨剪辑对显卡、内存和硬盘要求很高，旧电脑建议先用代理文件或 1080p 素材；复杂商业项目需核对软件许可和插件授权。" data-en="4K multicam editing demands GPU, RAM and fast storage; use proxies or 1080p on older machines, and check licenses and plugin terms for commercial work.">4K 多轨剪辑对显卡、内存和硬盘要求很高，旧电脑建议先用代理文件或 1080p 素材；复杂商业项目需核对软件许可和插件授权。</span></p></div>
+</div>
+<div class="soft-section"><h2><span class="soft-bi" data-zh="对比维度" data-en="Comparison matrix">对比维度</span></h2>
+<div class="soft-table-wrap"><table class="soft-table">
+<thead><tr><th><span class="soft-bi" data-zh="维度" data-en="Dimension">维度</span></th><th><a href="/kdenlive/">Kdenlive</a></th><th><a href="/shotcut/">Shotcut</a></th><th><a href="/obs-studio/">OBS Studio</a></th><th><a href="/davinci-resolve/">DaVinci Resolve</a></th></tr></thead>
+<tbody><tr><th><span class="soft-bi" data-zh="收费模式" data-en="Pricing">收费模式</span></th><td>开源 GPL-2.0+</td><td>开源 GPL-3.0</td><td>开源 GPL-2.0</td><td>免费增值（免费版强）</td></tr><tr><th><span class="soft-bi" data-zh="平台" data-en="Platforms">平台</span></th><td>Win/macOS/Linux</td><td>Win/macOS/Linux</td><td>Win/macOS/Linux</td><td>Win/macOS/Linux</td></tr><tr><th><span class="soft-bi" data-zh="强项" data-en="Strengths">强项</span></th><td>多轨、转场、调色、代理剪辑</td><td>格式支持广、上手快</td><td>直播推流、场景源、插件生态</td><td>专业调色、Fusion 合成、音频后期</td></tr><tr><th><span class="soft-bi" data-zh="学习曲线" data-en="Learning curve">学习曲线</span></th><td>中等</td><td>低</td><td>中等（编码需调优）</td><td>高</td></tr><tr><th><span class="soft-bi" data-zh="收费模式" data-en="Pricing">收费模式</span></th><td><span class="soft-bi" data-zh="开源" data-en="Open-source">开源</span></td><td><span class="soft-bi" data-zh="开源" data-en="Open-source">开源</span></td><td><span class="soft-bi" data-zh="开源" data-en="Open-source">开源</span></td><td><span class="soft-bi" data-zh="免费增值" data-en="Freemium">免费增值</span></td></tr><tr><th><span class="soft-bi" data-zh="许可" data-en="License">许可</span></th><td><span class="soft-bi" data-zh="GPL-2.0" data-en="GPL-2.0">GPL-2.0</span></td><td><span class="soft-bi" data-zh="GPL-3.0" data-en="GPL-3.0">GPL-3.0</span></td><td><span class="soft-bi" data-zh="GPL-2.0" data-en="GPL-2.0">GPL-2.0</span></td><td><span class="soft-bi" data-zh="Proprietary（免费增值）" data-en="Proprietary (freemium)">Proprietary（免费增值）</span></td></tr><tr><th><span class="soft-bi" data-zh="平台" data-en="Platforms">平台</span></th><td><span class="soft-bi" data-zh="Windows、macOS、Linux" data-en="Windows, macOS, Linux">Windows、macOS、Linux</span></td><td><span class="soft-bi" data-zh="Windows、macOS、Linux" data-en="Windows, macOS, Linux">Windows、macOS、Linux</span></td><td><span class="soft-bi" data-zh="Windows、macOS、Linux" data-en="Windows, macOS, Linux">Windows、macOS、Linux</span></td><td><span class="soft-bi" data-zh="Windows、macOS、Linux" data-en="Windows, macOS, Linux">Windows、macOS、Linux</span></td></tr><tr><th><span class="soft-bi" data-zh="隐私与数据" data-en="Privacy &amp; data">隐私与数据</span></th><td><span class="soft-bi" data-zh="开源可审计，可优先选择本地/自托管" data-en="Open source and auditable; prefer local or self-hosted use">开源可审计，可优先选择本地/自托管</span></td><td><span class="soft-bi" data-zh="开源可审计，可优先选择本地/自托管" data-en="Open source and auditable; prefer local or self-hosted use">开源可审计，可优先选择本地/自托管</span></td><td><span class="soft-bi" data-zh="开源可审计，可优先选择本地/自托管" data-en="Open source and auditable; prefer local or self-hosted use">开源可审计，可优先选择本地/自托管</span></td><td><span class="soft-bi" data-zh="闭源或在线服务，使用前查看隐私政策" data-en="Proprietary or online; review its privacy policy first">闭源或在线服务，使用前查看隐私政策</span></td></tr></tbody>
+</table></div></div>
+<div class="soft-section"><h2><span class="soft-bi" data-zh="逐项说明" data-en="Item notes">逐项说明</span></h2><div class="soft-note"><b>Kdenlive</b><span class="soft-bi" data-zh="Kdenlive 是免费剪辑里较接近商业体验的一档：多轨、转场、调色、代理剪辑都有，社区活跃。大项目注意保存频率（MLT 引擎稳定性依赖版本）。" data-en="Kdenlive is the closest free editor to a commercial experience: multitrack, transitions, color, proxy editing, active community. Save often on big projects (MLT stability depends on version).">Kdenlive 是免费剪辑里较接近商业体验的一档：多轨、转场、调色、代理剪辑都有，社区活跃。大项目注意保存频率（MLT 引擎稳定性依赖版本）。</span></div><div class="soft-note"><b>Shotcut</b><span class="soft-bi" data-zh="Shotcut 对新手较友好：界面简洁、格式支持广（FFmpeg 底层）、启动快。高级特效较少，复杂项目建议 Kdenlive。" data-en="Shotcut is a beginner-friendly: simple UI, broad format support (FFmpeg core), fast start. Fewer advanced effects—use Kdenlive for complex projects.">Shotcut 对新手较友好：界面简洁、格式支持广（FFmpeg 底层）、启动快。高级特效较少，复杂项目建议 Kdenlive。</span></div><div class="soft-note"><b>OBS Studio</b><span class="soft-bi" data-zh="OBS 不是剪辑软件，是直播/录屏标准：场景、源、滤镜、插件生态完整。剪辑用 Kdenlive/Shotcut，推流用 OBS。" data-en="OBS isn't an editor—it's the streaming/recording standard: scenes, sources, filters, plugins. Edit in Kdenlive/Shotcut, stream with OBS.">OBS 不是剪辑软件，是直播/录屏标准：场景、源、滤镜、插件生态完整。剪辑用 Kdenlive/Shotcut，推流用 OBS。</span></div><div class="soft-note"><b>DaVinci Resolve</b><span class="soft-bi" data-zh="DaVinci Resolve 免费版功能已很强（调色、Fusion、音频），专业项目常见选择。学习曲线陡，建议跟官方教程走一遍。" data-en="DaVinci Resolve's free tier is already powerful (color, Fusion, audio)—the pick for professional projects. Steep curve; follow the official tutorial first.">DaVinci Resolve 免费版功能已很强（调色、Fusion、音频），专业项目常见选择。学习曲线陡，建议跟官方教程走一遍。</span></div></div>
+
+<h2><span class="soft-bi" data-zh="推荐路径" data-en="Recommended workflow">推荐路径</span></h2>
+<ol class="soft-steps"><li><span class="soft-bi" data-zh="整理素材并按项目建文件夹：原始素材、音频、字幕和导出分开。" data-en="Organize originals, audio, subtitles and exports in separate project folders.">整理素材并按项目建文件夹：原始素材、音频、字幕和导出分开。</span></li><li><span class="soft-bi" data-zh="确定分辨率、帧率和色彩空间，先用低分辨率代理剪辑。" data-en="Set resolution, frame rate and color space, and edit with proxies first.">确定分辨率、帧率和色彩空间，先用低分辨率代理剪辑。</span></li><li><span class="soft-bi" data-zh="完成粗剪后加字幕、配音和简单调色，导出前检查音量峰值与画面安全区。" data-en="After rough cut add subtitles, voice and basic color, then check audio peaks and title-safe areas before export.">完成粗剪后加字幕、配音和简单调色，导出前检查音量峰值与画面安全区。</span></li></ol>
+<div class="soft-section">
+<h2><span class="soft-bi" data-zh="常见问题" data-en="FAQ">常见问题</span></h2><dl class="soft-faq"><dt><span class="soft-bi" data-zh="DaVinci Resolve 免费版够用吗？" data-en="Is DaVinci Resolve free sufficient?">DaVinci Resolve 免费版够用吗？</span></dt><dd><span class="soft-bi" data-zh="免费版包含大多数剪辑与调色功能，但部分高级特效、降噪和多人协作需 Studio 版；商业发布前查看官网功能表和许可条款。" data-en="The free version covers many editing and color tools, while some advanced effects, noise reduction and collaboration need Studio; check the official feature list and license.">免费版包含大多数剪辑与调色功能，但部分高级特效、降噪和多人协作需 Studio 版；商业发布前查看官网功能表和许可条款。</span></dd><dt><span class="soft-bi" data-zh="OBS 只是录屏软件吗？" data-en="Is OBS only a screen recorder?">OBS 只是录屏软件吗？</span></dt><dd><span class="soft-bi" data-zh="它还能做直播推流、窗口/摄像头合成和场景切换；剪辑长视频仍建议配合时间线编辑器，不必用 OBS 硬剪。" data-en="It also does live streaming, scene compositing and camera capture; use a timeline editor for long-form cutting.">它还能做直播推流、窗口/摄像头合成和场景切换；剪辑长视频仍建议配合时间线编辑器，不必用 OBS 硬剪。</span></dd><dt><span class="soft-bi" data-zh="旧电脑剪视频总卡怎么办？" data-en="How can an old PC edit video smoothly?">旧电脑剪视频总卡怎么办？</span></dt><dd><span class="soft-bi" data-zh="使用代理文件、降低预览分辨率、关闭后台程序并保持固态硬盘至少 15% 富余；仍卡顿则改用 1080p 素材或 Shotcut 轻量项目。" data-en="Use proxies, lower preview resolution, close background apps and keep 15% SSD free; if still slow, edit 1080p or lighter Shotcut projects.">使用代理文件、降低预览分辨率、关闭后台程序并保持固态硬盘至少 15% 富余；仍卡顿则改用 1080p 素材或 Shotcut 轻量项目。</span></dd></dl></div>
+</main>
+<footer class="nc-foot"><nav class="nc-foot-nav" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="/" data-nc-to="soft" aria-current="page">软件库</a><a href="https://tools.netcn.org/" data-nc-to="tools">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+<span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+<a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+<span class="nc-foot-site"><span class="soft-bi" data-zh="开源软件 · 持续收录" data-en="Open-source software · growing">开源软件 · 持续收录</span></span></footer>
+<script>
+
+/* 双语切换：监听壳层语言事件，切换 data-zh/data-en（与 sky 站同模式） */
+(function(){
+  function apply(l){
+    document.querySelectorAll('[data-zh][data-en]').forEach(function(e){
+      e.textContent = (l === 'en') ? e.getAttribute('data-en') : e.getAttribute('data-zh');
+    });
+  }
+  document.addEventListener('ncn:lang', function(e){ apply((e.detail && e.detail.lang) || document.documentElement.getAttribute('data-nc-lang') || 'zh'); });
+  apply(document.documentElement.getAttribute('data-nc-lang') || 'zh');
+})();
+/* 顶栏搜索 + 分类子导航 + 平台/收费筛选（首页前端过滤；分类/详情点子导航 = 跳分类页） */
+(function(){
+  var searchEl = document.getElementById('ncSearch');
+  var allSubInners = [].slice.call(document.querySelectorAll('.nc-subnav-inner'));
+  var subInner = document.querySelector('.nc-subnav:not(.soft-subnav3) .nc-subnav-inner');
+  var subLinks = subInner ? subInner.querySelectorAll('a[data-cat]') : [];
+  var hasSearch = !!searchEl;
+
+  /* ---- 子导航横滚边缘渐隐（二级分类 + 三级筛选都生效） ---- */
+  function fadeSubFor(inner){
+    if (!inner) return;
+    var max = inner.scrollWidth - inner.clientWidth;
+    inner.classList.toggle('can-right', max > 2 && inner.scrollLeft < max - 2);
+  }
+  allSubInners.forEach(function(inner){
+    inner.addEventListener('scroll', function(){ fadeSubFor(inner); }, { passive: true });
+  });
+  if (allSubInners.length){
+    window.addEventListener('resize', function(){ allSubInners.forEach(fadeSubFor); });
+    allSubInners.forEach(fadeSubFor);
+  }
+
+  /* ---- 联想下拉 ---- */
+  var suggest = null, sgItems = [], sgActive = -1;
+  function closeSuggest(){
+    if (!suggest) return;
+    suggest.classList.remove('open');
+    if (searchEl) searchEl.setAttribute('aria-expanded', 'false');
+    sgActive = -1;
+  }
+  function moveActive(delta){
+    if (!sgItems.length) return;
+    sgActive = (sgActive + delta + sgItems.length) % sgItems.length;
+    sgItems.forEach(function(it, i){ it.classList.toggle('active', i === sgActive); });
+  }
+  function pickSuggest(i){
+    if (i < 0 || i >= sgItems.length) return;
+    var v = sgItems[i].getAttribute('data-val');
+    if (searchEl) searchEl.value = v;
+    closeSuggest();
+    applyFilter();
+  }
+  function buildSuggest(){
+    if (!hasSearch) return;
+    suggest = document.createElement('div');
+    suggest.className = 'nc-search-suggest';
+    suggest.id = 'ncSuggest';
+    suggest.setAttribute('role', 'listbox');
+    searchEl.parentNode.appendChild(suggest);
+  }
+  function renderSuggest(){
+    if (!hasSearch || !suggest) return;
+    var q = (searchEl.value || '').trim().toLowerCase();
+    if (q.length < 2){ closeSuggest(); return; }
+    var lang = document.documentElement.getAttribute('data-nc-lang');
+    var en = lang === 'en';
+    var seen = {}, out = [];
+    cards.forEach(function(c){
+      var name = c.getAttribute('data-name') || '';
+      if (name.indexOf(q) < 0) return;
+      var cat = c.getAttribute('data-cat') || '';
+      var key = name + '|' + cat;
+      if (seen[key]) return;
+      seen[key] = 1;
+      var h3 = c.querySelector('h3');
+      var label = h3 ? h3.textContent : name;
+      var catZh = '', catEn = '';
+      for (var li = 0; li < subLinks.length; li++){
+        if (subLinks[li].getAttribute('data-cat') === cat){
+          var sp = subLinks[li].querySelector('.soft-bi');
+          if (sp){ catZh = sp.getAttribute('data-zh') || ''; catEn = sp.getAttribute('data-en') || ''; }
+          break;
+        }
+      }
+      /* 前缀优先：名称以 q 开头排前（0），子串匹配排后（1） */
+      out.push({ label: label, cat: en ? catEn : catZh, val: name, prefix: name.indexOf(q) === 0 ? 0 : 1 });
+    });
+    out.sort(function(a, b){ return a.prefix - b.prefix; });
+    out = out.slice(0, 8);
+    if (!out.length){
+      suggest.innerHTML = '<div class="nc-sg-empty">' + (en ? 'No match' : '没有匹配') + '</div>';
+    } else {
+      suggest.innerHTML = out.map(function(o, i){
+        return '<div class="nc-sg-item" role="option" id="ncsg-' + i + '" data-val="' + o.val.replace(/"/g, '&quot;') + '"><b>' + o.label + '</b>' + (o.cat ? ' · ' + o.cat : '') + '</div>';
+      }).join('');
+    }
+    sgItems = [].slice.call(suggest.querySelectorAll('.nc-sg-item'));
+    sgItems.forEach(function(it, i){
+      it.addEventListener('mousedown', function(e){ e.preventDefault(); pickSuggest(i); });
+    });
+    suggest.classList.add('open');
+    searchEl.setAttribute('aria-expanded', 'true');
+    sgActive = -1;
+  }
+
+  /* ---- 筛选 ---- */
+  var platBtns = document.querySelectorAll('.soft-plat-btn');
+  var pricBtns = document.querySelectorAll('.soft-prat-btn');
+  var cards = document.querySelectorAll('.soft-card[data-platforms]');
+  var countEl = document.querySelector('.soft-count');
+  var emptyEl = document.querySelector('.soft-empty');
+  var hasFilter = cards.length > 0;
+  var homeCat = (function(){
+    var p = location.pathname.replace(/index\.html$/, '');
+    return p === '/' || p === '';
+  })();
+
+  function readUrl(){
+    var sp = new URLSearchParams(location.search);
+    return { q: sp.get('q') || '', cat: sp.get('cat') || '', plat: sp.get('plat') || '', price: sp.get('price') || '' };
+  }
+  function writeUrl(){
+    var plats = [], prics = [];
+    platBtns.forEach(function(b){ if (b.classList.contains('on')) plats.push(b.getAttribute('data-platform')); });
+    pricBtns.forEach(function(b){ if (b.classList.contains('on')) prics.push(b.getAttribute('data-pricing')); });
+    var activeSub = subInner ? subInner.querySelector('a[aria-current="page"]') : null;
+    var cat = (homeCat && activeSub) ? activeSub.getAttribute('data-cat') : '';
+    var q = hasSearch ? (searchEl.value || '').trim() : '';
+    var sp = new URLSearchParams();
+    if (q) sp.set('q', q);
+    if (cat) sp.set('cat', cat);
+    if (plats.length) sp.set('plat', plats.join(','));
+    if (prics.length) sp.set('price', prics.join(','));
+    var qs = sp.toString();
+    try { history.replaceState(null, '', qs ? ('?' + qs) : location.pathname); } catch (e) {}
+  }
+  function applyFilter(){
+    if (!hasFilter) return;
+    var plats = [], prics = [];
+    platBtns.forEach(function(b){ if (b.classList.contains('on')) plats.push(b.getAttribute('data-platform')); });
+    pricBtns.forEach(function(b){ if (b.classList.contains('on')) prics.push(b.getAttribute('data-pricing')); });
+    var activeSub = subInner ? subInner.querySelector('a[aria-current="page"]') : null;
+    var cat = activeSub ? activeSub.getAttribute('data-cat') : '';
+    var q = hasSearch ? (searchEl.value || '').trim().toLowerCase() : '';
+    var shown = 0;
+    cards.forEach(function(c){
+      var cp = (c.getAttribute('data-platforms') || '').split(' ');
+      var okP = !plats.length || plats.every(function(p){ return cp.indexOf(p) >= 0; });
+      var okR = !prics.length || prics.indexOf(c.getAttribute('data-pricing')) >= 0;
+      var okC = !cat || c.getAttribute('data-cat') === cat;
+      var okQ = !q || (c.getAttribute('data-name') || '').indexOf(q) >= 0;
+      var ok = okP && okR && okC && okQ;
+      c.classList.toggle('hide', !ok);
+      if (ok) shown++;
+    });
+    var filtering = plats.length || prics.length || cat || q;
+    var en = document.documentElement.getAttribute('data-nc-lang') === 'en';
+    if (countEl) countEl.textContent = en
+      ? ((filtering ? 'Showing ' : '') + shown + (filtering ? ' apps' : ' apps'))
+      : ((filtering ? '筛选出 ' : '共 ') + shown + ' 个' + (filtering ? '' : '软件'));
+    if (emptyEl) emptyEl.style.display = shown ? 'none' : 'block';
+    writeUrl();
+  }
+  document.addEventListener('ncn:lang', function(){ if (hasFilter) applyFilter(); });
+
+  if (hasSearch) buildSuggest();
+
+  /* 子导航：首页前端过滤（单选，不跳转）；非首页跳分类页（浏览器默认导航） */
+  subLinks.forEach(function(a){
+    a.addEventListener('click', function(e){
+      if (!homeCat) return;
+      e.preventDefault();
+      subLinks.forEach(function(x){ x.removeAttribute('aria-current'); x.classList.remove('is-active'); });
+      a.setAttribute('aria-current', 'page');
+      a.classList.add('is-active');
+      applyFilter();
+    });
+  });
+
+  platBtns.forEach(function(b){ b.addEventListener('click', function(){ b.classList.toggle('on'); b.setAttribute('aria-pressed', b.classList.contains('on') ? 'true' : 'false'); applyFilter(); }); });
+  pricBtns.forEach(function(b){ b.addEventListener('click', function(){ b.classList.toggle('on'); b.setAttribute('aria-pressed', b.classList.contains('on') ? 'true' : 'false'); applyFilter(); }); });
+
+  if (hasSearch){
+    searchEl.addEventListener('input', function(){ applyFilter(); renderSuggest(); });
+    searchEl.addEventListener('focus', function(){ if ((searchEl.value || '').trim().length >= 2) renderSuggest(); });
+    searchEl.addEventListener('keydown', function(e){
+      var open = suggest && suggest.classList.contains('open');
+      if (e.key === 'ArrowDown' && open){ e.preventDefault(); moveActive(1); }
+      else if (e.key === 'ArrowUp' && open){ e.preventDefault(); moveActive(-1); }
+      else if (e.key === 'Enter' && open && sgActive >= 0){ e.preventDefault(); pickSuggest(sgActive); }
+      else if (e.key === 'Escape'){ closeSuggest(); }
+    });
+    document.addEventListener('click', function(e){
+      if (searchEl.contains(e.target)) return;
+      if (suggest && suggest.contains(e.target)) return;
+      closeSuggest();
+    });
+  }
+
+  /* 进入页面：读 URL 初值并应用（首页才做前端过滤） */
+  if (hasFilter){
+    var init = readUrl();
+    if (init.q && searchEl) searchEl.value = init.q;
+    if (init.plat) init.plat.split(',').forEach(function(p){ var b = document.querySelector('.soft-plat-btn[data-platform="' + p + '"]'); if (b){ b.classList.add('on'); b.setAttribute('aria-pressed', 'true'); } });
+    if (init.price) init.price.split(',').forEach(function(p){ var b = document.querySelector('.soft-prat-btn[data-pricing="' + p + '"]'); if (b){ b.classList.add('on'); b.setAttribute('aria-pressed', 'true'); } });
+    if (homeCat && init.cat && subLinks.length){
+      var target = null;
+      subLinks.forEach(function(a){ if (a.getAttribute('data-cat') === init.cat) target = a; });
+      if (target){ subLinks.forEach(function(a){ a.removeAttribute('aria-current'); a.classList.remove('is-active'); }); target.setAttribute('aria-current', 'page'); target.classList.add('is-active'); }
+    }
+    applyFilter();
+  }
+  /* 首页无 URL 参数：默认激活「全部」药丸（data-cat=""），保证子导航有当前态反馈 */
+  if (hasFilter && homeCat && !readUrl().cat && subLinks.length){
+    var allPill = null;
+    subLinks.forEach(function(a){ if ((a.getAttribute('data-cat') || '') === '') allPill = a; });
+    if (allPill){ allPill.setAttribute('aria-current', 'page'); allPill.classList.add('is-active'); }
+  }
+})();
+
+</script>
+</body>
+</html>
